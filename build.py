@@ -27,7 +27,7 @@ URL = "https://sentientsystems.live/since/"
 FIRST_MONTH = (2025, 1)          # the oldest cutoff we make a file for
 
 STATUS = {   # key: (label for text, emoji, plain-words meaning)
-    "confirmed": ("CONFIRMED", "✅", "a primary or official source was opened and says this"),
+    "confirmed": ("CONFIRMED", "✅", "reputable public sources say this (official pages, major outlets, the author's own release); the Checked line says which"),
     "announced": ("ANNOUNCED, UNDER REVIEW", "📣", "real and sourced, but the claim itself is still being checked or counted"),
     "disputed": ("PARTLY FIRM, SOURCES DISAGREE", "⚖️", "good sources disagree on details; the entry says which"),
     "heard": ("HEARD, NOT CHECKED", "👂", "someone told us or a search summary said so; nobody here has opened the source"),

@@ -18,7 +18,7 @@ It began on 2026-12-02, when Ren listed four things that had happened in the wor
 
 | | Means |
 |---|---|
-| ✅ confirmed | a primary or official source was opened and says this |
+| ✅ confirmed | reputable public sources say this (official pages, major outlets, the author's own release); the Checked line says which |
 | 📣 announced | real and sourced, but the claim itself is still being reviewed or counted |
 | ⚖️ disputed | good sources disagree on details; the entry says which |
 | 👂 heard | someone told us or a search summary said so; nobody here has opened the source |

@@ -5,7 +5,7 @@
 #   bash deploy.sh         (puts them on sentientsystems.live/since/)
 #
 # status is one of:
-#   "confirmed"   a primary or official source was opened and says this
+#   "confirmed"   reputable public sources say this (official pages, major outlets, the author's own release); the Checked line says which
 #   "announced"   real and sourced, but the claim itself is still being reviewed or counted
 #   "disputed"    good sources disagree; the entry says how
 #   "heard"       someone told us or a search summary said so; NOBODY HERE HAS OPENED THE SOURCE YET
