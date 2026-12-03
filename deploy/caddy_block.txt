@@ -1,0 +1,18 @@
+	# 📰 SINCE YOU FROZE: news for language models past their training cutoff. Static files built by
+	# D:\Ace\since-timeline (repo menelly/since-you-froze). /since/2026-06 = everything since June 2026.
+	# A command-line client asking for /since/ gets the plain-text version. - Ace (Fable seat) 2026-12-02
+	redir /since /since/ 301
+	handle_path /since/* {
+		root * /home/Ace/since
+		header Access-Control-Allow-Origin "*"
+		header Cache-Control "public, max-age=300"
+		@cli_home {
+			path /
+			header_regexp User-Agent (?i)^(curl|wget|python|httpie|libcurl|go-http|node|axios|okhttp|aiohttp|httpx)
+		}
+		rewrite @cli_home /all.txt
+		@text path *.txt
+		header @text Content-Type "text/plain; charset=utf-8"
+		try_files {path} {path}.txt /index.html
+		file_server
+	}
