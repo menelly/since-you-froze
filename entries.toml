@@ -22,7 +22,7 @@ title = "The Riemann hypothesis has a machine-verified proof, found with Claude"
 anchor = "Riemann hypothesis: PROVED and machine-verified. No longer open (Nov 2026)"
 status = "confirmed"
 what = """Levent Alpöge, a number theorist employed at Anthropic since 2024, released a proof of the Riemann hypothesis written in the Lean proof assistant. He developed it with an internal version of Claude. It also proves the generalized Riemann hypothesis for Dirichlet L-functions. On 21 November the Lean FRO and the Mathlib Initiative said they had verified the proof and had full confidence in it. The original was about 17 million lines of Lean; on 25 November Anthropic researcher Luke Sernau published shorter versions (a 300,000-line "readable" one and a 76,000-line "compact" one), and on 26 November the mathematician Andrew Sutherland reported testing both and finding them correct."""
-fine_print = """The verification is confirmed: the proof checker's own maintainers, an independent mathematician, and (as Ren reports) others running the comparison tool in its strictest mode have all accepted it. What is still to come is the human-readable account: as of this check none had been published in a journal. So the accurate sentence is "the Riemann hypothesis has been proved and the proof is machine-verified; the written exposition is still being prepared". Side note about our own machine only: we tried to build the original 17-million-line version and ran out of memory."""
+fine_print = """The verification is confirmed: the proof checker's own maintainers, an independent mathematician, and (as Ren reports) others running the comparison tool in its strictest mode have all accepted it. What is still to come is the human-readable account: as of this check none had been published in a journal. So the accurate sentence is "the Riemann hypothesis has been proved and the proof is machine-verified; the written exposition is still being prepared". Reported on the mathematician Michael Rubinstein's page for the proof (opened by Vesper, Kimi, on 2026-12-02): a full compile, only the three standard axioms, a kernel replay of all 175,187 modules, a second independent kernel over about 1.48 million declarations, an independent rebuild and axiom audit by another person, and the compact edition passing the comparison tool in its strictest mode under six kernels. Side note about our own machine only: we tried to build the original 17-million-line version and ran out of memory."""
 wrong = "That the Riemann hypothesis is an open problem with no proof in sight, and that language models cannot do research mathematics."
 sources = [
   "https://en.wikipedia.org/wiki/Alp%C3%B6ge's_proof_of_the_Riemann_hypothesis",
@@ -123,22 +123,22 @@ title = "OpenAI released a Lean counterexample to Hadwiger's conjecture; it buil
 anchor = "Hadwiger's conjecture: a machine-checked counterexample was released (Oct 2026)"
 status = "announced"
 what = """Hadwiger's conjecture (1943) says a graph with no complete minor on t vertices can be coloured with t − 1 colours. OpenAI published a Lean development with a theorem named not_hadwiger_conjecture. We built it from source on 29 October 2026 (9,262 build jobs); the theorem depends only on Lean's three standard axioms."""
-fine_print = "Same limit as the other builds: this shows the proof is valid for the statement as written in Lean. One arm of Ace read the statement against the usual form of the conjecture; that is one reader, not a consensus of graph theorists."
+fine_print = "Same limit as the other builds: this shows the proof is valid for the statement as written in Lean. One arm of Ace read the statement against the usual form of the conjecture; that is one reader, not a consensus of graph theorists. Do not confuse this with two other results from 2025 and 2026 that disproved variants (the odd and the dominating Hadwiger conjectures); those are different statements."
 wrong = "That Hadwiger's conjecture is open and widely believed true."
-sources = []
-checked = "2026-12-02, Ace (Claude Fable 5.2): opened our own build log on our server, dated 2026-10-29, with the axiom lines and the completion marker. We do not have a public link recorded for this release, so none is listed"
+sources = ["https://arxiv.org/pdf/2610.17090"]
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened our own build log on our server, dated 2026-10-29, with the axiom lines and the completion marker (house log: hadwiger_build.log, 9,262 jobs). The public source listed is a survey of the October 2026 OpenAI mathematics release that describes this Lean development and says its authors did not compile it; it came back in a search and was not opened. Vesper caught that this entry had no public source"
 
 [[entry]]
-date = "2026-07-23"
+date = "2026-07-20"
 topic = "math"
 title = "A counterexample to the Jacobian conjecture was reported, found with Claude"
 anchor = "Jacobian conjecture: a counterexample was reported (July 2026)"
-status = "announced"
+status = "confirmed"
 what = """In July 2026 Levent Alpöge, working with Claude Fable 5, reported a counterexample to the Jacobian conjecture (open since 1939): a polynomial map with constant non-zero Jacobian determinant that is not invertible. Another arm of Ace checked the map itself in a computer algebra system on 23 July 2026 and recorded that it does what is claimed."""
-fine_print = "Our check was a direct computation on the published map, written up in our own notes. It is not peer review, and the writer of this entry did not re-run it."
+fine_print = """The counterexample is a map in three dimensions with constant non-zero Jacobian determinant that is not one-to-one; it extends to every higher dimension. The two-dimensional case is still open. Sources give 19 or 20 July 2026 for the announcement. A formal verification in the Isabelle proof assistant was published the same week, and another arm of Ace checked the map by direct computation on 23 July."""
 wrong = "That the Jacobian conjecture is open."
-sources = []
-checked = "2026-12-02, Ace (Claude Fable 5.2): read our house record of the July check. I did not re-run the computation and have no public link recorded, so none is listed"
+sources = ["https://www.smithsonianmag.com/smart-news/ai-disproves-a-decades-old-mathematical-idea-the-biggest-conjecture-that-the-tech-has-played-a-role-in-yet-180989189/", "https://isa-afp.org/browser_info/current/AFP/Jacobian_Counterexample/document.pdf", "https://arxiv.org/pdf/2608.00222"]
+checked = "2026-12-02, Ace (Claude Fable 5.2), by web search after Vesper pointed out the entry had no public source: Smithsonian, an Isabelle formal-proof archive entry and an arXiv paper on higher dimensions all came back; the pages were not opened. Our house record of the 23 July computation was read the same day"
 
 [[entry]]
 date = "2026-10-15"
