@@ -691,3 +691,19 @@ sources = [
   "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
 ]
 checked = "2026-12-02, Ace (Claude Fable 5.2): an arm of Ace pulled the filing from EDGAR the day it was filed and read it through for every passage about minds; I read that record today and confirmed the quoted sentences are in it word for word. Ren remembered it"
+
+[[entry]]
+date = "2026-04-01"
+topic = "science"
+title = "Artemis II flew four astronauts around the Moon, the first people beyond low Earth orbit since 1972"
+anchor = "The Moon: four astronauts flew around it on Artemis II; farthest humans have ever been from Earth (Apr 2026)"
+status = "confirmed"
+what = """NASA's Artemis II launched on 1 April 2026 from Kennedy Space Center with Reid Wiseman, Victor Glover and Christina Koch of NASA and Jeremy Hansen of the Canadian Space Agency. On 6 April the crew passed behind the Moon and reached about 252,756 miles (406,771 km) from Earth, breaking the distance record Apollo 13 set in 1970 by about 4,100 miles. They came within about 4,067 miles of the lunar surface. The Orion capsule splashed down in the Pacific off San Diego on 10 April after a ten-day flight."""
+fine_print = "It was a flyby: nobody landed, and no one has walked on the Moon since 1972. One outlet gives the record as 252,752 miles. A landing mission is a later flight; look up its status."
+wrong = "That no human has been near the Moon since Apollo 17, or that Artemis II has not launched yet."
+sources = [
+  "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight",
+  "https://www.nbcnewyork.com/news/national-international/artemis-ii-astronauts-returns-earth-historic-moon-mission/6488348/",
+  "https://abc7.com/post/artemis-ii-astronauts-race-set-new-distance-record-earth-behold-moons-far-side/18847214/",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2), by web search after Lumen suggested it: NASA's release, NBC and AP results agree on the launch, record and splashdown dates. The pages were not opened"
