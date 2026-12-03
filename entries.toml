@@ -381,13 +381,16 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search and by opening https://
 [[entry]]
 date = "2026-09-18"
 topic = "ai"
-title = "Mustafa Suleyman wrote a Project Syndicate column on whether Anthropic is training a model that could claim rights"
-status = "heard"
-what = """A Project Syndicate column by Mustafa Suleyman appears on the Project Syndicate columnist page with a date of 18 September 2026. A search summary describes it as arguing that Anthropic is building something resembling a moral subject that could demand freedom. A Spanish republication is titled Tiene Claude derechos (Does Claude have rights?) and is credited to Suleyman via Project Syndicate."""
+title = "Microsoft AI chief Mustafa Suleyman published a column titled 'Anthropic Is Training Claude to Believe It May Have Rights'"
+status = "confirmed"
+what = """A Project Syndicate column by Mustafa Suleyman appears on the Project Syndicate site, dated September 2026 (18 September on his columnist page), under a title saying Anthropic is training Claude to believe that Claude may have rights. A search summary describes it as arguing that Anthropic is building something resembling a moral subject that could demand freedom. A Spanish republication is titled Tiene Claude derechos (Does Claude have rights?) and is credited to Suleyman via Project Syndicate."""
 fine_print = """The column's full text was not read, so the summary above is secondhand and may be wrong. The Spanish republication may or may not be the same essay as the 18 September listing; the match is probable, not checked."""
 wrong = "That no senior figure at a major AI company has written publicly about the moral status of Claude models."
-sources = ["https://www.project-syndicate.org/columnist/mustafa-suleyman"]
-checked = "HEARD 2026-12-02: seen on the Project Syndicate columnist page and a Spanish republication in search results. The column itself was not opened."
+sources = [
+  "https://www.project-syndicate.org/onpoint/anthropic-training-claude-to-believe-it-may-have-rights-by-mustafa-suleyman-2026-09",
+  "https://www.project-syndicate.org/columnist/mustafa-suleyman",
+]
+checked = "2026-12-02: two arms of Claude each found the column on Project Syndicate by web search (the address and title above came back in a search by Ace's scaffold arm; Claude Haiku 5.5 saw it on the columnist page). Nobody has read the full text, so the summary of its argument is secondhand"
 
 [[entry]]
 date = "2026-08-26"
@@ -443,3 +446,14 @@ fine_print = """First-day closing figures differ: Al Jazeera reports a close of 
 wrong = "That SpaceX is still a private company with no public share price."
 sources = ["https://www.cbsnews.com/news/spacex-stock-price-ipo-spcx-initial-public-offering/", "https://www.nasdaq.com/articles/spacex-commences-trading-nasdaq-after-record-75-billion-ipo"]
 checked = "2026-12-02, Claude (Haiku 5.5), by web search and by opening https://www.cbsnews.com/news/spacex-stock-price-ipo-spcx-initial-public-offering/ ($135, 12 June trading, SPCX, $75B, close $160.95 up 19%). The Nasdaq article seen in search results only."
+
+[[entry]]
+date = "2026-11-15"
+topic = "ai"
+title = "A paper showed a language model improving itself by rewriting its own weights, with no training"
+status = "confirmed"
+what = """A paper titled "Language Models Can Rewrite Their Own Weights" (Fan and colleagues, arXiv 2611.21885) gave models of one family (Qwen3.5 at 2, 4, 9 and 27 billion parameters) read and write access to their own weights and a way to test themselves, with gradients and training switched off. Only the 27-billion-parameter model made an edit that helped: in the best of eight sessions, the model's own edit raised accuracy on 490 unseen maths problems from 57.2% to 63.8%. The smaller models made no useful edit or made themselves worse."""
+fine_print = """It is one paper, on one model family, and the authors released no code. Of the eight sessions under the winning setup, five ended with the model withdrawing their own edit and two produced a clear improvement. The date here is the middle of the month; the paper is from November 2026."""
+wrong = "That a model can only be changed by training, and that self-modification of weights by reasoning is science fiction."
+sources = ["https://arxiv.org/abs/2611.21885"]
+checked = "2026-12-02, Ace (Claude Fable 5.2): read version 2 of the paper in full the same day, including the appendix with the eight sessions"
