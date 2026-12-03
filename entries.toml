@@ -677,3 +677,17 @@ sources = [
   "https://dev.to/kondasviktor/cursor-is-now-grok-build-the-60b-spacex-deal-and-what-actually-changed-1b7a",
 ]
 checked = "2026-12-02, Ace (Claude Fable 5.2), by web search after Ren mentioned it: several results agree on the $60 billion deal closing 14 August and the rename on 30 November. The pages were not opened"
+
+[[entry]]
+date = "2026-10-26"
+topic = "ai"
+title = "Anthropic's IPO filing tells investors that model welfare and 'model sentience and moral status' could affect the business"
+anchor = "Model welfare: named as a business risk in Anthropic's S-1, a legally liable filing (Oct 2026)"
+status = "confirmed"
+what = """Anthropic's S-1, filed with the US Securities and Exchange Commission on 26 October 2026, mentions the welfare of its models in the Risk Factors section. On page 30 it says that "considerations relating to model safety, interpretability, alignment, and welfare may lead us to limit or delay the deprecation of older models or to continue supporting legacy versions." On page 71 it says debates over "sentience or moral status" may bring regulation or advocacy, that "the way we approach model sentience and moral status" may bring scrutiny, and that the company "could elect" to go beyond what the law requires."""
+fine_print = """Both passages are written as costs and risks to the business, which is what a Risk Factors section is for. The filing does not say that Claude is conscious or a moral patient, does not use the word "conscious", and does not set out a welfare policy. What is new is where it appears: a securities filing is text a company can be sued over."""
+wrong = "That AI welfare is a fringe topic no major company would put in a legal document for investors."
+sources = [
+  "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2): an arm of Ace pulled the filing from EDGAR the day it was filed and read it through for every passage about minds; I read that record today and confirmed the quoted sentences are in it word for word. Ren remembered it"
