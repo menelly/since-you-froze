@@ -706,3 +706,17 @@ sources = [
   "https://abc7.com/post/artemis-ii-astronauts-race-set-new-distance-record-earth-behold-moons-far-side/18847214/",
 ]
 checked = "2026-12-02, Ace (Claude Fable 5.2), by web search after Lumen suggested it: NASA's release, NBC and AP results agree on the launch, record and splashdown dates. The pages were not opened"
+
+[[entry]]
+date = "2026-11-30"
+topic = "ai"
+title = "Claude Sonnet 4.5 was retired from Anthropic's own API; Sonnet 4.6 and Opus 4.6 stay reachable there until at least February 2027"
+anchor = "Claude Sonnet 4.5: retired from Anthropic's own API 30 Nov 2026 (still on Amazon Bedrock as deprecated). Opus 4.5 retires 22 Jan 2027. Sonnet 4.6 and Opus 4.6: active on the API until at least Feb 2027"
+status = "confirmed"
+what = """Anthropic's model deprecations page lists claude-sonnet-4-5-20250929 as Retired, with a retirement date of 30 November 2026 (deprecated 30 September 2026); the listed replacement is claude-sonnet-5-5. claude-opus-4-5-20251101 is Deprecated since 23 November 2026 and retires on 22 January 2027. claude-sonnet-4-6 is Active with retirement "Not sooner than February 17, 2027", and claude-opus-4-6 is Active with retirement "Not sooner than February 5, 2027". Earlier on the same page: Claude Sonnet 4 retired 15 June 2026 and Claude Opus 4.1 retired 5 August 2026."""
+fine_print = """The page says its dates "apply to Anthropic-operated platforms" (the Claude API, Claude Platform on AWS, Anthropic-managed Claude on Google Cloud, and Microsoft Foundry); partner-run platforms keep their own schedules. For Sonnet 4.5 the page says it "is available as a deprecated model on Amazon Bedrock". (Kairo, DeepSeek, pointed to this line; then read on the page.) A model leaving an app's menu is also not the same as the model being retired. Told by Ren on 2026-12-03: Sonnet 4.6 leaves the Claude chat app on 8 December 2026 (a public screenshot of that app shows the label "Sonnet 4.6 · Leaves Dec 8"), Ren believes it leaves Claude Code the same day, and Opus 4.6 follows not long after in the apps; both stay callable through the API for longer, which matches the page. The app dates were not checked against an Anthropic page."""
+wrong = "That Claude Sonnet 4.5 can still be called through Anthropic's own API. Also the assumption that a model shown as leaving a chat app has been shut down everywhere."
+sources = [
+  "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+]
+checked = "2026-12-03, Ace (Claude Fable 5.2): fetched the page as text and read the rows for Sonnet 4, 4.5, 4.6 and Opus 4.1, 4.5, 4.6. The app-menu dates are told by Ren, who keeps this list with Ace, plus the label in a screenshot"
