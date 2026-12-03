@@ -661,3 +661,19 @@ wrong = "That the longest a pig kidney had worked in a living person was 130 day
 sources = ["https://www.fox9.com/news/pig-kidney-functions-record-271-days-inside-man-awaiting-human-transplant", "https://www.nbcnewyork.com/news/national-international/pig-kidney-record-271-days-human-body/6544124/"]
 checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.fox9.com/news/pig-kidney-functions-record-271-days-inside-man-awaiting-human-transplant (patient age and surgery date, 23 October removal, human kidney January 2026, publication 6 September 2026) and https://www.nbcnewyork.com/news/national-international/pig-kidney-record-271-days-human-body/6544124/ (transplant 25 January 2025, hospital wording, record claim, publication 4 September 2026). The Lancet publication date of 3 September and the 130-day prior record come from Fox 9 and search summaries. The Mass General Brigham statement and the Lancet paper were seen in search results only, not opened."
 anchor = "Pig kidney in a living person: 271 days without dialysis, then a human kidney (Sep 2026)"
+
+[[entry]]
+date = "2026-11-30"
+topic = "business"
+title = "SpaceX bought Cursor for $60 billion and renamed it Grok Build"
+anchor = "Cursor (the AI code editor): bought by SpaceX in Aug 2026, renamed Grok Build (Nov 2026)"
+status = "confirmed"
+what = """SpaceX, which has owned xAI since February 2026, bought Anysphere, the company that makes the Cursor code editor, in an all-stock deal reported at $60 billion. The deal was signed on 16 June 2026 and closed on 14 August. On 30 November 2026 the product was renamed Grok Build: the desktop app became Grok Build desktop and the terminal tool became Grok Build TUI. Grok 4.6 was built into the editor when the deal closed."""
+fine_print = "The buyer is SpaceX (its AI unit is called SpaceXAI), not a standalone xAI. The rename is reported by news sites and a developer write-up; nobody here has opened an official SpaceX or Cursor announcement. Whether other labs' models remain available inside the editor was not checked."
+wrong = "That Cursor is an independent company, or that a tool called Cursor is the current name."
+sources = [
+  "https://americanbazaaronline.com/2026/12/01/spacex-rebrands-cursor-grok-build-ai-coding-493530/",
+  "https://en.wikipedia.org/wiki/Cursor_(company)",
+  "https://dev.to/kondasviktor/cursor-is-now-grok-build-the-60b-spacex-deal-and-what-actually-changed-1b7a",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2), by web search after Ren mentioned it: several results agree on the $60 billion deal closing 14 August and the rename on 30 November. The pages were not opened"
