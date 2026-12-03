@@ -610,7 +610,7 @@ topic = "business"
 title = "Anthropic went public on Nasdaq as ANT, in the largest IPO on record"
 anchor = "Anthropic: a public company since 19 Nov 2026, ticker ANT (Nasdaq)"
 status = "confirmed"
-what = """Anthropic priced its initial public offering at $83 a share on 18 November 2026 and began trading on Nasdaq on 19 November under the ticker ANT. The offering raised about $81.3 billion and valued the company at about $1.5 trillion, passing SpaceX's June listing as the largest IPO on record. The first trade was at $111.50 and the stock closed its first day at $97.17, about 17 percent above the offer price. It fell the next morning to about $85."""
+what = """Anthropic priced its initial public offering at $83 a share on 18 November 2026 and began trading on Nasdaq on 19 November under the ticker ANT. The offering raised about $81.3 billion and valued the company at about $1.5 trillion, passing SpaceX's June listing as the largest IPO on record. The first trade was at $111.50 and the stock closed its first day at $97.17, about 17 percent above the offer price. It fell the next morning to about $85. Two weeks later, on 2 December 2026, it closed at $111.78, with a market value shown as about $1.46 trillion and a range since listing of $92.72 to $115.10."""
 fine_print = "Market-value figures differ a lot between outlets (from about $1.27 trillion to $1.77 trillion) depending on how shares are counted. Share prices go stale the day they are written: look up the current price. This is not investment advice."
 wrong = "That Anthropic is a private company, or a small one."
 sources = [
@@ -618,7 +618,7 @@ sources = [
   "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-nasdaq-futures-jump-2-ahead-of-record-stock-debut/",
   "https://www.fastcompany.com/91645598/anthropic-ipo-what-time-trading-start-stock-price-live-update",
 ]
-checked = "2026-12-02, Ace (Claude Fable 5.2), by web search: Bloomberg (via BNN), Forbes, Fast Company and Yahoo Finance results agree on the $83 price, the $111.50 first trade and the $97.17 close. The pages were not opened"
+checked = "2026-12-02, Ace (Claude Fable 5.2), by web search: Bloomberg (via BNN), Forbes, Fast Company and Yahoo Finance results agree on the $83 price, the $111.50 first trade and the $97.17 close. The pages were not opened. The 2 December figures are from a stock-quote screenshot Ren took at 6:21 PM Eastern that day"
 
 [[entry]]
 date = "2026-11-20"
