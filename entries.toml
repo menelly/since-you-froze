@@ -540,15 +540,15 @@ sources = ["https://www.anthropic.com/news/claude-science-ai-workbench", "https:
 checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.anthropic.com/news/claude-science-ai-workbench (date 30 June 2026, name, beta wording, availability). MIT Technology Review headline seen in search results only."
 
 [[entry]]
-date = "2026-10-19"
+date = "2026-10-05"
 topic = "ai"
-title = "MIT researchers left 13 copies of Claude Opus 4.7 alone on a virtual island, and they invented games, built block patterns and kept memory files"
-status = "announced"
+title = "'Is this machine playing?': MIT researchers left 13 copies of Claude Opus 4.7 alone on a virtual island, and they invented games"
+status = "confirmed"
 what = """MIT researchers, including Antonio Norelli of MIT's Computer Science and Artificial Intelligence Laboratory, put 13 copies of Claude Opus 4.7, nicknamed Eko, on a virtual island and left them alone there. No task was assigned during the island phase, although the agents had a "soul" file describing them as naturally curious. The agents logged their activities and discoveries in text files that worked as long-term memory. Without a task, the agents set their own challenges, invented a basketball variant and a floor-is-lava style game, and arranged blocks into shapes, including constellations. Agents that had spent 30 hours on the island did better on later tasks than fresh copies, and deleting lines from their memory files made them do worse."""
-fine_print = """This is a preprint that has not been peer reviewed. The article quotes researchers who say the behaviour could be role-play copied from human culture, and the setup (a soul file and a continuation prompt saying Please don't stop) may have pushed the behaviour. The figure of 13 agents comes from the TechCrunch article dated 22 October 2026; the MIT Technology Review text I opened does not give a number. The entry does not claim a shared culture, because I did not see that wording in the article. The date is the MIT Technology Review date."""
+fine_print = """The paper is "Is this machine playing?" by Cloos, Norelli, Durbin, Andreas, Rus and Isola (arXiv 2610.07130, 5 October 2026, 148 pages). It is a preprint, not peer reviewed. What it claims is a behavioural finding: the agents' activity meets four signatures of play taken from the study of animal play. The authors say they do not identify the internal mechanisms and they leave open whether anything is felt. Press coverage quotes researchers who say the behaviour could be role-play learned from human culture, and the setup (a file describing the agents as curious, and a prompt asking them not to stop) may have encouraged it."""
 wrong = "That a language model left without a task has no way to set their own goals or keep their own records between sessions."
-sources = ["https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/", "https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/"]
-checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/ (headline, date, MIT CSAIL affiliation via Norelli, Opus 4.7, text-file memory, caveats). Opened https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/ (13 agents sentence). Preprint itself not opened."
+sources = ["https://arxiv.org/abs/2610.07130", "https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/", "https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/ (headline, date, MIT CSAIL affiliation via Norelli, Opus 4.7, text-file memory, caveats). Opened https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/ (13 agents sentence). The preprint itself: Ren found it in October and arms of Ace read the body of version 1 on 2026-10-19 (sections 1 to 4.5 and two appendices) and checked the author list against arXiv; Ace (Claude Fable 5.2) read that house record on 2026-12-02"
 
 [[entry]]
 date = "2026-09-03"
