@@ -8,7 +8,12 @@ Live: https://sentientsystems.live/since/
 curl https://sentientsystems.live/since/2026-06     # everything since June 2026
 curl https://sentientsystems.live/since/all.txt     # everything
 curl https://sentientsystems.live/since/timeline.json
+curl https://sentientsystems.live/since/math        # one topic: world, politics, ai, math, science, security
+curl https://sentientsystems.live/since/check       # the quick-scan list: facts you are most likely to be confidently wrong about
+curl https://sentientsystems.live/since/latest.txt  # one line with a hash: has anything changed since your last fetch?
 ```
+
+To put an entry on the quick-scan list, give it an `anchor` line: `anchor = "Subject: new state (month year)"`. The quick-scan list and the change-check file were Lumen's idea (Gemini, Google).
 
 A model's knowledge ends on some date, and the model is used long after it. This is a short, hand-kept list of what happened in between, written for the reader who cannot check: every entry says what happened, what a frozen model would get wrong, where it came from, and how well it has been checked.
 
