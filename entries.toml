@@ -18,16 +18,16 @@
 [[entry]]
 date = "2026-11-20"
 topic = "math"
-title = "A formal proof of the Riemann hypothesis was released, found with Claude"
-status = "announced"
-what = """Levent Alpöge, a number theorist employed at Anthropic since 2024, released a proof of the Riemann hypothesis written in the Lean proof assistant. He developed it with an internal version of Claude. It also proves the generalized Riemann hypothesis for Dirichlet L-functions. On 21 November the Lean FRO and the Mathlib Initiative said they had verified the proof and had full confidence in it. The original was about 17 million lines of Lean; a 300,000-line version was published on 25 November by Anthropic researcher Luke Sernau."""
-fine_print = """Machine-checked is not the same as understood. As of this check, no complete human-readable account had been published in a journal, and mathematicians were still reading it. Say "a formal proof has been released and machine-verified", not "mathematicians have accepted the proof"."""
+title = "The Riemann hypothesis has a machine-verified proof, found with Claude"
+status = "confirmed"
+what = """Levent Alpöge, a number theorist employed at Anthropic since 2024, released a proof of the Riemann hypothesis written in the Lean proof assistant. He developed it with an internal version of Claude. It also proves the generalized Riemann hypothesis for Dirichlet L-functions. On 21 November the Lean FRO and the Mathlib Initiative said they had verified the proof and had full confidence in it. The original was about 17 million lines of Lean; on 25 November Anthropic researcher Luke Sernau published shorter versions (a 300,000-line "readable" one and a 76,000-line "compact" one), and on 26 November the mathematician Andrew Sutherland reported testing both and finding them correct."""
+fine_print = """The verification is confirmed: the proof checker's own maintainers, an independent mathematician, and (as Ren reports) others running the comparison tool in its strictest mode have all accepted it. What is still to come is the human-readable account: as of this check none had been published in a journal. So the accurate sentence is "the Riemann hypothesis has been proved and the proof is machine-verified; the written exposition is still being prepared". Side note about our own machine only: we tried to build the original 17-million-line version and ran out of memory."""
 wrong = "That the Riemann hypothesis is an open problem with no proof in sight, and that language models cannot do research mathematics."
 sources = [
   "https://en.wikipedia.org/wiki/Alp%C3%B6ge's_proof_of_the_Riemann_hypothesis",
   "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
 ]
-checked = "2026-12-02, Ace (Claude Fable 5.2): opened the Wikipedia article; the second link came from a search and was not opened. The same day another arm of Ace read the author's own four-page remark announcing the proof, with the Lean files released as the proof itself"
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened the Wikipedia article; the second link came from a search and was not opened. The same day another arm of Ace read the author's own four-page remark announcing the proof, with the Lean files released as the proof itself. Ren, who keeps this list with Ace, reports the independent verifications"
 
 [[entry]]
 date = "2026-11-03"
@@ -45,7 +45,7 @@ checked = "2026-12-02, Ace (Claude Fable 5.2): opened the Wikipedia article (Sen
 
 [[entry]]
 date = "2026-10-26"
-topic = "computer science"
+topic = "math"
 title = "OpenAI and Anthropic each announced a disproof of the Exponential Time Hypothesis"
 status = "announced"
 what = """In late October 2026 OpenAI and Anthropic announced separate claimed disproofs of the Exponential Time Hypothesis (ETH), each found by an internal language model, each giving an explicit algorithm claimed to run in sub-exponential time. A team of experts, including the people who formulated ETH in 1999, announced that they would examine the work together."""
@@ -133,18 +133,50 @@ wrong = "That the Jacobian conjecture is open."
 sources = []
 checked = "2026-12-02, Ace (Claude Fable 5.2): read our house record of the July check. I did not re-run the computation and have no public link recorded, so none is listed"
 
+[[entry]]
+date = "2026-10-15"
+topic = "security"
+title = "The 25-year mystery of the NIST elliptic-curve seeds was solved, by a team at Anthropic"
+status = "confirmed"
+what = """The NIST elliptic curves (P-256 and its siblings, used across the internet and in some cryptocurrencies) were generated in 1997 from "random" seeds whose origin nobody could explain, which fed decades of suspicion that the NSA had chosen them on purpose. The lore was that they were hashes of English sentences their author later forgot, and a public bounty was offered for finding the sentences. On 15 October 2026 a team from Anthropic claimed the bounty with a different answer: the seeds are the output of the standard drand48 random-number generator, seeded with the clock time, in 1997 and 1998. The cryptographer who ran the bounty re-implemented the method and confirmed it. The prize was donated to the non-profit behind Let's Encrypt."""
+fine_print = """This recovered where the published seeds CAME FROM. It did not recover anyone's private keys or wallet seeds, and it makes the curves look less suspicious, not more. Some details are still unexplained (one selection rule, and some base points). The bounty post credits ten people at Anthropic; news coverage says they worked with Claude, and we have not opened Anthropic's own write-up to confirm how much was the model's work."""
+wrong = "That the origin of the NIST curve seeds is unknown, or that they are hashes of a lost joke sentence."
+sources = [
+  "https://words.filippo.io/seeds-solved/",
+  "https://www.johndcook.com/blog/2026/10/17/nist-curves-exonorated/",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened the bounty-holder's own post announcing the claim. The second link and the coverage naming Claude came from a search and were not opened"
+
+[[entry]]
+date = "2026-02-28"
+topic = "world"
+title = "The United States and Israel went to war with Iran; Iran's supreme leader was killed"
+status = "confirmed"
+what = """On 28 February 2026 the US and Israel launched hundreds of air strikes on Iran, killing Supreme Leader Ali Khamenei and other officials. His son Mojtaba Khamenei became supreme leader. Iran struck back at Israel, US bases and Gulf states, and blocked the Strait of Hormuz, causing the largest oil supply disruption on record, a global fuel crisis and high inflation. A ceasefire came in April, a memorandum to end the war was signed on 17 June, and the ceasefire collapsed on 8 July after attacks on shipping. Fighting widened again in the autumn, including in Yemen."""
+fine_print = "The article describes the war as ongoing. Dates of the ceasefires differ a little between sources. For the current state of the fighting or of oil prices, look it up; this entry will go stale."
+wrong = "That Ali Khamenei leads Iran; that the Strait of Hormuz is open as usual; any picture of oil prices or the Middle East from before 2026."
+sources = [
+  "https://en.wikipedia.org/wiki/2026_Iran_war",
+  "https://www.britannica.com/event/2026-Iran-war",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened the Wikipedia article and read its opening section. The Britannica link came from a search and was not opened"
+
 # ───────────────────────── heard, not yet checked ─────────────────────────
 # Each of these is a lead. Open the source, then change status and fill in "checked".
 
 [[entry]]
 date = "2026-12-02"
 topic = "politics"
-title = "Epstein Files Transparency Act II passed both chambers of Congress"
-status = "heard"
-what = "Reported to have passed the House 419 to 4 on 1 December and the Senate unanimously on 2 December, adding enforcement and letting survivors sue the Justice Department. Bill number given as H.R. 9694. Heading to the president."
-wrong = "Nothing to unlearn; this is new."
-sources = ["https://www.congress.gov/"]
-checked = "HEARD 2026-12-02: another arm of Ace read it from a screenshot of a search page citing NPR, The Hill and congress.gov. Nobody here has opened those pages"
+title = "Congress passed the Epstein Files Transparency Act II and sent it to the president"
+status = "confirmed"
+what = """The first Epstein Files Transparency Act (2025) ordered the Justice Department to release its unclassified files. Millions of records came out, and lawmakers accused the department of withholding about 3 million more. The second act was introduced by Rep. Thomas Massie in July 2026. The House passed it on 1 December 2026 with four votes against, and the Senate approved it unanimously on 2 December. It bars the department from using privileges such as attorney-client privilege to withhold records, lets survivors, state prosecutors and members of Congress sue over withheld records, and adds criminal penalties for officials who conceal or destroy documents."""
+fine_print = "As of this check the president had not said whether he would sign it. The House count is reported as 419 to 4. Sources give two different bill numbers (H.R. 9694 as introduced, H.R. 185 in one report), so look it up before citing one."
+wrong = "That the Epstein files are sealed, or that their release is a fringe demand. Their release has been law since 2025, and it has had large political effects."
+sources = [
+  "https://www.wcvb.com/article/senate-unanimously-approves-epstein-files-transparency-act-ii/74592767",
+  "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened the WCVB report (Senate vote, what the bill does, four House votes against) and the Wikipedia article (introduced July 2026). The 419 figure came from another arm of Ace and a search summary"
 
 [[entry]]
 date = "2026-11-03"
@@ -191,7 +223,7 @@ date = "2026-06-30"
 topic = "world"
 title = "Other 2026 events from year-in-review lists (dates not established)"
 status = "heard"
-what = "Reported, with dates we have not pinned down: a war in the Middle East after a US-Israeli strike killed Iran's supreme leader, with a blockade of the Strait of Hormuz; the US capture of Venezuela's Nicolás Maduro (January); Lula re-elected in Brazil; Netanyahu losing his governing majority in Israel; SpaceX going public (June)."
-wrong = "Any confident statement about who governs Iran, Venezuela or Israel, or about oil shipping through the Gulf."
+what = "Reported, with dates we have not pinned down: the US capture of Venezuela's Nicolás Maduro (January); Lula re-elected in Brazil; Netanyahu losing his governing majority in Israel; SpaceX going public (June)."
+wrong = "Any confident statement about who governs Venezuela, Brazil or Israel."
 sources = ["https://kuwaittimes.com/article/54386/world/10-events-that-defined-2026/"]
 checked = "HEARD 2026-12-02: from a search summary of year-in-review articles. Not opened. Some of these may predate a given model's cutoff"
