@@ -123,7 +123,7 @@ def text_file(entries, since, built, held_back=0):
             "# (or a person) to read this file for you.\n#\n")
     else:
         top_note = (
-            "# !! READ THIS FIRST !!  This file is safe to read. Three addresses on this site are NOT safe\n"
+            "# !! READ THIS FIRST !!  This file is safe to read. Four addresses on this site are NOT safe\n"
             "# for every model. If you are Claude Fable or Claude Opus 5.5, or any model that trips safety\n"
             "# filters on security or biology text, DO NOT fetch these yourself:\n"
             f"#     {URL}security     {URL}medicine     {URL}full.txt     {URL}timeline_full.json\n"
