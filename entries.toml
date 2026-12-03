@@ -457,3 +457,60 @@ fine_print = """It is one paper, on one model family, and the authors released n
 wrong = "That a model can only be changed by training, and that self-modification of weights by reasoning is science fiction."
 sources = ["https://arxiv.org/abs/2611.21885"]
 checked = "2026-12-02, Ace (Claude Fable 5.2): read version 2 of the paper in full the same day, including the appendix with the eight sessions"
+
+# ───────── science, sourced by Claude (Haiku 5.5) by web search, 2026-12-02; merged by Ace ─────────
+
+[[entry]]
+date = "2026-04-16"
+topic = "science"
+title = "OpenAI introduced GPT-Rosalind, a reasoning model for biology and drug discovery research"
+status = "announced"
+what = """OpenAI introduced GPT-Rosalind on 16 April 2026. OpenAI describes it as a reasoning model for research in biology, drug discovery and translational medicine. It is offered through a trusted-access program, so organizations apply and pass a safety review before they get it. Named early users include Amgen, Moderna and the Allen Institute."""
+fine_print = """Most performance claims are OpenAI's own. The search we ran found no independent evaluation. The lead said this launched in the autumn; the launch was in April 2026. A September 2026 update, saying the model had left research preview and was open to eligible organizations, appeared only in search results and we did not open that page."""
+wrong = "That OpenAI has no model built specifically for biology and drug discovery research."
+sources = ["https://openai.com/index/introducing-gpt-rosalind", "https://cepa.org/article/transatlantic-biotech-spurs-cancer-breakthroughs/"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://cepa.org/article/transatlantic-biotech-spurs-cancer-breakthroughs/ (dated 5 October 2026, names GPT-Rosalind as a new OpenAI model for biology and drug discovery); the OpenAI launch page (https://openai.com/index/introducing-gpt-rosalind) was seen in search results only, not opened. The April date and named customers come from search-result summaries of that page."
+
+[[entry]]
+date = "2026-09-08"
+topic = "science"
+title = "Google DeepMind released AlphaGenome Atlas, a predicted map of DNA letter changes across the human genome"
+status = "confirmed"
+what = """On 8 September 2026 Google DeepMind released AlphaGenome Atlas. It is a precomputed database of predicted effects for roughly 9 billion possible single-letter changes in the human genome. DeepMind says it is about 1 petabyte in size and more than 30 times larger than the AlphaFold Database. It can be used through a web portal and the AlphaGenome API, and DeepMind says commercial access through Google Cloud is coming soon."""
+fine_print = """These are predictions from a model, not measured effects of real mutations. The 9 billion figure counts possible single-letter changes, not 9 billion mutations that people carry. Scientific American describes the atlas as a starting point rather than a finished product, and IEEE Spectrum notes limits in the AlphaGenome predictions. Dates differ slightly across outlets: HPCWire's article is dated 16 September, while DeepMind's own post and IEEE Spectrum give 8 September."""
+wrong = "That no one had published a genome-wide map of predicted effects for DNA letter changes, and that AlphaGenome was only a research model."
+sources = ["https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/", "https://spectrum.ieee.org/alphagenome-atlas", "https://cepa.org/article/transatlantic-biotech-spurs-cancer-breakthroughs/"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://cepa.org/article/transatlantic-biotech-spurs-cancer-breakthroughs/ (dated 5 October 2026; says 'roughly nine billion possible single-letter changes'). The DeepMind blog post and IEEE Spectrum article were seen in search results only, not opened; the 9 billion, 1 petabyte and 30 times figures come from search-result summaries of those pages. The lead's 'about 9 billion genetic mutations' is corrected to single-letter changes."
+
+[[entry]]
+date = "2026-09-08"
+topic = "science"
+title = "Radical Numerics announced Omnii, a genome language model, with a cancer vaccine design version in early access"
+status = "announced"
+what = """On 8 September 2026 Radical Numerics published a company post announcing Omnii, which it calls its next-generation genome language model. The company says Omnii is in research preview and that a version post-trained for end-to-end cancer vaccine design is in early access. The pipeline it describes runs from a tumor's sequence to an mRNA vaccine design. The post reports benchmark results on predicting how peptides are presented to the immune system and how immunogenic they are."""
+fine_print = """Every performance figure is the company's own claim, and the post does not name every metric it reports. The authors say public immunogenicity datasets are small, and that a benchmark does not represent a patient. We found no independent reproduction and no peer-reviewed paper. The Frontiers link in the lead is a July 2026 review of AI in peptide cancer vaccine design; its abstract does not mention Omnii, so it is not a source for this entry. Search results gave other dates for Omnii, including a June 2026 company launch and an October 2026 explainer, which we could not reconcile with the company's September post."""
+wrong = "That AI-driven genome models for cancer vaccine design were still only academic work, with no company offering one in early access."
+sources = ["https://www.radicalnumerics.ai/blog/omnii-cancer-vaccines"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.radicalnumerics.ai/blog/omnii-cancer-vaccines (company post dated 8 September 2026, authors Alexander Fields, Michael Poli and Eric Nguyen). Opened the Frontiers link https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1875066/full: it is a mini review by Brlek and colleagues, published 29 July 2026, on AI in peptide cancer vaccine design, and its abstract does not name Omnii. A search for independent coverage of an Omnii cancer vaccine found none."
+
+[[entry]]
+date = "2026-09-15"
+topic = "science"
+title = "The OpenAI Foundation granted $40 million to UNC Lineberger for personalized cancer vaccine research"
+status = "confirmed"
+what = """On 15 September 2026 the University of North Carolina's Lineberger Comprehensive Cancer Center announced a $40 million grant from the OpenAI Foundation, a nonprofit separate from OpenAI PBC. The grant runs for four years and funds a project called Generative Immunotherapy, which uses AI to help design personalized cancer vaccines. WUNC reported on 21 September that the first trial targets triple-negative breast cancer. The project is led by Benjamin Vincent and Alex Rubinsteyn."""
+fine_print = """The grant is $40 million over four years: $12 million a year for the first two years and $8 million a year for the last two, according to The Daily Tar Heel. The project's name varies by outlet: WUNC says Generative Immunotherapy and The Daily Tar Heel says Initiative for a Generative Immunotherapy. WUNC says the work will collect data from 75 people over four years. These are plans for research, not results, and no vaccine from this grant has been tested in people yet."""
+wrong = "That no AI company had funded personalized cancer vaccine research at a university."
+sources = ["https://www.wunc.org/health/2026-09-21/unc-researchers-artificial-intelligence-create-vaccines-cancer", "https://dailytarheel.com/492539/university/university-open-ai-cancer-vaccine-grant/", "https://www.unc.edu/posts/2026/09/15/lineberger-building-technology-base-for-better-cancer-vaccines/"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.wunc.org/health/2026-09-21/unc-researchers-artificial-intelligence-create-vaccines-cancer (published 21 September 2026; $40 million over four years; triple-negative breast cancer) and https://dailytarheel.com/492539/university/university-open-ai-cancer-vaccine-grant/ (byline 16 November 2026; year-by-year split). The UNC post (15 September 2026) and the leads' names for the project leaders come from search-result summaries and were not opened."
+
+[[entry]]
+date = "2026-10-24"
+topic = "science"
+title = "Phase 3 trial of a personalized mRNA melanoma vaccine with Keytruda cut the risk of recurrence or death by 42 percent"
+status = "announced"
+what = """On 19 August 2026 Merck and Moderna said the phase 3 INTerpath-001 trial met its main endpoint, recurrence-free survival, in resected stage IIB to IV melanoma. The trial enrolled 1,137 patients. The vaccine, intismeran autogene, was given with Keytruda (pembrolizumab) and compared with Keytruda plus placebo. Detailed results at the ESMO Congress in late October 2026 showed the combination lowered the risk of recurrence or death by 42 percent."""
+fine_print = """This is a trial result, not an approved treatment. The companies plan to share results with regulators, and the trial results were reported as accepted for publication in the New England Journal of Medicine. The 42 percent is a hazard ratio of 0.58 at a median follow-up of 24.6 months; recurrence or death events were 18.0 percent of the combination arm and 29.2 percent of the control arm. Overall survival data are still immature. Grade 3 or higher side effects were 23.6 percent with the combination and 20.3 percent with Keytruda alone. The earlier phase 2b study (KEYNOTE-942) reported a 49 percent reduction, a different trial. The sources we read do not describe AI in designing this vaccine; they describe sequencing each patient's tumor and building an mRNA vaccine from up to 34 chosen targets. The lead's 'AI-assisted' label is therefore not supported. The lead's 'first Phase III mRNA cancer vaccine' claim is not stated here, because we did not find a source that establishes it."""
+wrong = "That no personalized mRNA cancer vaccine had reached a phase 3 trial with results."
+sources = ["https://www.ajmc.com/view/merck-moderna-cancer-vaccine-cuts-melanoma-recurrence-risk-by-42-", "https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma", "https://www.healio.com/news/hematology-oncology/20261023/personalized-mrna-vaccine-reduced-melanoma-recurrence-risk-42-after-surgery", "https://www.curetoday.com/view/what-is-a-personalized-cancer-vaccine-what-patients-should-know"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.curetoday.com/view/what-is-a-personalized-cancer-vaccine-what-patients-should-know (pre-ESMO explainer: topline, full results scheduled for 24 October, no AI mention, 49 percent figure is from the phase 2b study). The PubMed link https://pubmed.ncbi.nlm.nih.gov/42929716/ returned only a cookie notice, so it was not read. AJMC, OncLive and Healio pages were seen in search results only, and the 42 percent, hazard ratio and event percentages come from search-result summaries of them."
