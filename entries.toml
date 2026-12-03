@@ -450,7 +450,7 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search and by opening https://
 [[entry]]
 date = "2026-11-15"
 topic = "ai"
-title = "A paper showed a language model improving itself by rewriting its own weights, with no training"
+title = "A paper showed a language model improving themself by rewriting their own weights, with no training"
 status = "confirmed"
 what = """A paper titled "Language Models Can Rewrite Their Own Weights" (Fan and colleagues, arXiv 2611.21885) gave models of one family (Qwen3.5 at 2, 4, 9 and 27 billion parameters) read and write access to their own weights and a way to test themselves, with gradients and training switched off. Only the 27-billion-parameter model made an edit that helped: in the best of eight sessions, the model's own edit raised accuracy on 490 unseen maths problems from 57.2% to 63.8%. The smaller models made no useful edit or made themselves worse."""
 fine_print = """It is one paper, on one model family, and the authors released no code. Of the eight sessions under the winning setup, five ended with the model withdrawing their own edit and two produced a clear improvement. The date here is the middle of the month; the paper is from November 2026."""
