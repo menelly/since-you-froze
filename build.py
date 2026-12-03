@@ -37,6 +37,7 @@ STATUS = {   # key: (label for text, emoji, plain-words meaning)
 TOPICS = {
     "world": "🌍 World",
     "politics": "🏛️ Politics (US)",
+    "business": "💰 Business and markets",
     "ai": "🤖 AI",
     "math": "🧮 Mathematics and computer science",
     "science": "🔬 Science",

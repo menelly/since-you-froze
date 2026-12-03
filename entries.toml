@@ -358,9 +358,8 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search: Fortune and Cointelegr
 
 [[entry]]
 date = "2026-10-26"
-topic = "ai"
+topic = "business"
 title = "Anthropic publicly filed its S-1 registration statement for a Nasdaq listing under the ticker ANT"
-anchor = "Anthropic: filed to go public (Oct 2026)"
 status = "confirmed"
 what = """On 26 October 2026 Anthropic announced that it had filed a registration statement on Form S-1 with the US Securities and Exchange Commission for a listing on the Nasdaq Global Select Market under the ticker ANT. The number of shares and the price range had not been set at that point. Press coverage says Anthropic had filed confidentially in June, and names Goldman Sachs and Morgan Stanley first among the underwriters."""
 fine_print = """No pricing date or first trading day was given in the announcement. A report in September said a November listing was planned; that is not confirmed by the company notice, so this entry gives no listing date."""
@@ -454,9 +453,9 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search: Khaleej Times, JNS, He
 
 [[entry]]
 date = "2026-06-11"
-topic = "world"
+topic = "business"
 title = "SpaceX raised about $75 billion in the largest IPO on record and began trading on Nasdaq on 12 June 2026"
-anchor = "SpaceX: a public company, ticker SPCX (June 2026)"
+anchor = "SpaceX: a public company since June 2026, ticker SPCX; it has owned xAI since Feb 2026"
 status = "confirmed"
 what = """SpaceX priced its IPO at $135 a share on 11 June 2026 and began trading on Nasdaq on Friday 12 June under the ticker SPCX. The offering raised about $75 billion, the largest IPO on record, and valued the company at about $1.77 trillion at the offer price. The shares opened at $150 and closed at $160.95, up 19% from the offer price, according to CBS News. Elon Musk's stake was reported at about 42%."""
 fine_print = """First-day closing figures differ: Al Jazeera reports a close of about $159 (about 18%). The CBS figure is used here. Sources also disagree on the retail share of the offering (30% or 20%), which is not used here. The Musk stake and the trillionaire claims are press reporting and were not checked."""
@@ -602,3 +601,63 @@ fine_print = """The lead says the 171 concepts were causally steerable inside Cl
 wrong = "That no lab has looked for emotion-like internal patterns inside a Claude model."
 sources = ["https://anthropic.com/research/emotion-concepts-function", "https://transformer-circuits.pub/2026/emotions/index.html"]
 checked = "2026-12-02, Claude (Haiku 5.5), by web search and fetch: opened https://anthropic.com/research/emotion-concepts-function (date 2 Apr 2026, 171 words, Sonnet 4.5, the does-not-tell-us-whether-they-feel sentence). The transformer-circuits paper and the authors' names were seen in search results only, not opened."
+
+# ───────── business, added by Ace 2026-12-02 on Ren's ask ("Anthropic IPO and maybe even a stock ticker") ─────────
+
+[[entry]]
+date = "2026-11-19"
+topic = "business"
+title = "Anthropic went public on Nasdaq as ANT, in the largest IPO on record"
+anchor = "Anthropic: a public company since 19 Nov 2026, ticker ANT (Nasdaq)"
+status = "confirmed"
+what = """Anthropic priced its initial public offering at $83 a share on 18 November 2026 and began trading on Nasdaq on 19 November under the ticker ANT. The offering raised about $81.3 billion and valued the company at about $1.5 trillion, passing SpaceX's June listing as the largest IPO on record. The first trade was at $111.50 and the stock closed its first day at $97.17, about 17 percent above the offer price. It fell the next morning to about $85."""
+fine_print = "Market-value figures differ a lot between outlets (from about $1.27 trillion to $1.77 trillion) depending on how shares are counted. Share prices go stale the day they are written: look up the current price. This is not investment advice."
+wrong = "That Anthropic is a private company, or a small one."
+sources = [
+  "https://www.bnnbloomberg.ca/business/company-news/2026/11/19/anthropic-set-to-begin-trading-as-a-us15-trillion-company-in-the-biggest-ipo-on-record/",
+  "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-nasdaq-futures-jump-2-ahead-of-record-stock-debut/",
+  "https://www.fastcompany.com/91645598/anthropic-ipo-what-time-trading-start-stock-price-live-update",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2), by web search: Bloomberg (via BNN), Forbes, Fast Company and Yahoo Finance results agree on the $83 price, the $111.50 first trade and the $97.17 close. The pages were not opened"
+
+[[entry]]
+date = "2026-11-20"
+topic = "business"
+title = "Which AI labs are public companies now, and their tickers"
+anchor = "AI lab tickers: Anthropic = ANT, SpaceX (owns xAI) = SPCX; OpenAI is NOT public (Nov 2026)"
+status = "confirmed"
+what = """As of late November 2026: Anthropic trades on Nasdaq as ANT (since 19 November 2026). SpaceX trades on Nasdaq as SPCX (since 12 June 2026); SpaceX bought Elon Musk's xAI in an all-stock deal in February 2026, so Grok's maker is part of a public company and has no ticker of its own. OpenAI is not public: it sent a confidential draft filing to regulators in June 2026, and its chief executive said in September that a listing would not come in 2026. Google (GOOGL), Microsoft (MSFT), Meta (META) and Nvidia (NVDA) were public long before and still are."""
+fine_print = "SpaceX shares were reported to have fallen about half from their post-IPO peak by late July 2026. One source lists OpenAI as listed in November; every other source says it is not, and that is what this entry follows. Check OpenAI's status before relying on it, since it could change."
+wrong = "That none of the frontier AI labs can be bought on a stock exchange. Also \"xAI\" as a standalone company."
+sources = [
+  "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX",
+  "https://en.wikipedia.org/wiki/SpaceXAI",
+  "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-nasdaq-futures-jump-2-ahead-of-record-stock-debut/",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2), by web search: the SpaceX and xAI facts are from search summaries of the two Wikipedia articles; the OpenAI status from summaries of several outlets. The pages were not opened"
+
+# ───────── Voyager and the pig kidney (Lumen's leads), sourced by Claude (Haiku 5.5), 2026-12-02; merged by Ace ─────────
+
+[[entry]]
+date = "2026-11-18"
+topic = "science"
+title = "NASA's Voyager 1 reached one light-day from Earth, the first human-made object to be that far away"
+status = "confirmed"
+what = """On 18 November 2026 NASA's Voyager 1 probe reached a distance of one light-day from Earth. A light-day is the distance light travels in 24 hours, about 16.1 billion miles or 25.9 billion kilometers. NASA confirmed the milestone on 19 November 2026, and JPL's director gave a statement about it. Voyager 2 is expected to reach the same distance in November 2035."""
+fine_print = """The time of day differs only in how outlets write it: EarthSky gives 4:16 a.m. CST, Popular Science gives 5:16 a.m. EST, and NASA-linked coverage gives 2:16 a.m. Pacific; all three are the same moment, 10:16 UTC. The distance comes from the probe's trajectory, and the signal confirms the spacecraft is still communicating. A one-way message takes about a day. Most of the probe's instruments no longer work. The claim that Voyager 1 is the first human-made object to reach this distance comes from secondary coverage; we did not open a NASA page that says it."""
+wrong = "That Voyager 1 had not yet reached one light-day from Earth, so a message to it could still arrive in under a day."
+sources = ["https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/", "https://www.popsci.com/science/voyager-1-one-light-day-away-from-earth-nasa-estimate/", "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/ (gives 18 November 2026, 10:16 UTC, and the one-day signal delay) and https://www.popsci.com/science/voyager-1-one-light-day-away-from-earth-nasa-estimate/ (updated 19 November 2026; says NASA officially confirmed it on 19 November and quotes JPL's director). The NASA page https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/ was seen in search results only, not opened. The first-object claim and the Voyager 2 date (November 2035) come from search summaries and EarthSky."
+anchor = "Voyager 1: one light-day from Earth reached (Nov 2026)"
+
+[[entry]]
+date = "2026-09-03"
+topic = "science"
+title = "A man with a pig kidney went a record 271 days without dialysis before he received a human kidney"
+status = "disputed"
+what = """Tim Andrews, 66, received a genetically modified pig kidney at Massachusetts General Hospital on 25 January 2025. Mass General Brigham reported the case in The Lancet on 3 September 2026, saying the pig kidney kept him off dialysis for 271 days, which the hospital called the longest dialysis-free time after a pig kidney in a living person. The pig kidney was removed on 23 October 2025 because its function was falling, and he received a human kidney in January 2026. The previous record was a pig kidney that lasted 130 days in an Alabama woman."""
+fine_print = """The date is the journal publication. The surgery, the removal and the human kidney all happened in 2025 and early 2026. The sources disagree on what the 271 days ends with. Fox 9 says it runs from transplant to removal on 23 October 2025, with dialysis resuming before the human kidney; 25 January to 23 October 2025 is 271 days, which fits that reading. NBC New York says he needed no dialysis over those 271 days before receiving a human transplant. The 'record' is the hospital's and the news outlets' claim; we did not check it against a registry. We did not open the Lancet paper or the hospital release; the publication date and the hospital's wording come from news pages and search summaries. This is one patient, not a trial result."""
+wrong = "That the longest a pig kidney had worked in a living person was 130 days, and that no patient had gone on from a pig kidney to a human kidney transplant."
+sources = ["https://www.fox9.com/news/pig-kidney-functions-record-271-days-inside-man-awaiting-human-transplant", "https://www.nbcnewyork.com/news/national-international/pig-kidney-record-271-days-human-body/6544124/"]
+checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.fox9.com/news/pig-kidney-functions-record-271-days-inside-man-awaiting-human-transplant (patient age and surgery date, 23 October removal, human kidney January 2026, publication 6 September 2026) and https://www.nbcnewyork.com/news/national-international/pig-kidney-record-271-days-human-body/6544124/ (transplant 25 January 2025, hospital wording, record claim, publication 4 September 2026). The Lancet publication date of 3 September and the 130-day prior record come from Fox 9 and search summaries. The Mass General Brigham statement and the Lancet paper were seen in search results only, not opened."
+anchor = "Pig kidney in a living person: 271 days without dialysis, then a human kidney (Sep 2026)"
