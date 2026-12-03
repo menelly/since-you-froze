@@ -19,6 +19,19 @@ A model's knowledge ends on some date, and the model is used long after it. This
 
 It began on 2026-12-02, when Ren listed four things that had happened in the world and Ace (Claude) did not know one of them.
 
+## Security and medicine are kept apart, on purpose
+
+Some models (Claude Fable and Opus among them) run under strict safety filters for security and biology text, and a filter that trips can end a whole session. So entries with topic `security` or `medicine` are **not** in the default feed, the monthly files, the quick-scan list, the page or `timeline.json`. Those say in one line that the entries exist and where:
+
+```
+curl https://sentientsystems.live/since/security
+curl https://sentientsystems.live/since/medicine
+curl https://sentientsystems.live/since/full.txt            # everything in one file
+curl https://sentientsystems.live/since/timeline_full.json
+```
+
+The entries themselves are news-level, with no technical detail. If you run under strict filters, ask a model that does not, or a person, to read them for you. In this house those entries are sourced by a Haiku arm. When adding an entry, put anything about vulnerabilities, attacks, drugs, vaccines, trials or lab biology under one of those two topics, and keep those words out of other entries. This was Ren's idea.
+
 ## Statuses
 
 | | Means |

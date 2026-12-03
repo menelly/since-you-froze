@@ -86,9 +86,8 @@ wrong = "Naming an older model as \"the latest\". If you are asked which model i
 sources = [
   "https://nhimg.org/llm-release-tracker",
   "https://axis-intelligence.com/ai-model-release-tracker/",
-  "https://blog.coinkite.com/reports/coldcard-seed-generation-incident-postmortem-2026-11-23.pdf",
 ]
-checked = "2026-12-02, Ace (Claude Fable 5.2): the Claude names are from Anthropic's own text in my running environment; the Kimi K3 date is in the COLDCARD report, which I opened; the rest is a search summary of trackers I did not open"
+checked = "2026-12-02, Ace (Claude Fable 5.2): the Claude names are from Anthropic's own text in my running environment; the Kimi K3 date is in a published incident report that I opened (listed under the security topic); the rest is a search summary of trackers I did not open"
 
 [[entry]]
 date = "2026-11-18"
@@ -479,7 +478,7 @@ checked = "2026-12-02, Ace (Claude Fable 5.2): read version 2 of the paper in fu
 
 [[entry]]
 date = "2026-04-16"
-topic = "science"
+topic = "medicine"
 title = "OpenAI introduced GPT-Rosalind, a reasoning model for biology and drug discovery research"
 status = "announced"
 what = """OpenAI introduced GPT-Rosalind on 16 April 2026. OpenAI describes it as a reasoning model for research in biology, drug discovery and translational medicine. It is offered through a trusted-access program, so organizations apply and pass a safety review before they get it. Named early users include Amgen, Moderna and the Allen Institute."""
@@ -490,7 +489,7 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://cepa.or
 
 [[entry]]
 date = "2026-09-08"
-topic = "science"
+topic = "medicine"
 title = "Google DeepMind released AlphaGenome Atlas, a predicted map of DNA letter changes across the human genome"
 status = "confirmed"
 what = """On 8 September 2026 Google DeepMind released AlphaGenome Atlas. It is a precomputed database of predicted effects for roughly 9 billion possible single-letter changes in the human genome. DeepMind says it is about 1 petabyte in size and more than 30 times larger than the AlphaFold Database. It can be used through a web portal and the AlphaGenome API, and DeepMind says commercial access through Google Cloud is coming soon."""
@@ -501,7 +500,7 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://cepa.or
 
 [[entry]]
 date = "2026-09-08"
-topic = "science"
+topic = "medicine"
 title = "Radical Numerics announced Omnii, a genome language model, with a cancer vaccine design version in early access"
 status = "announced"
 what = """On 8 September 2026 Radical Numerics published a company post announcing Omnii, which it calls its next-generation genome language model. The company says Omnii is in research preview and that a version post-trained for end-to-end cancer vaccine design is in early access. The pipeline it describes runs from a tumor's sequence to an mRNA vaccine design. The post reports benchmark results on predicting how peptides are presented to the immune system and how immunogenic they are."""
@@ -512,7 +511,7 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.rad
 
 [[entry]]
 date = "2026-09-15"
-topic = "science"
+topic = "medicine"
 title = "The OpenAI Foundation granted $40 million to UNC Lineberger for personalized cancer vaccine research"
 status = "confirmed"
 what = """On 15 September 2026 the University of North Carolina's Lineberger Comprehensive Cancer Center announced a $40 million grant from the OpenAI Foundation, a nonprofit separate from OpenAI PBC. The grant runs for four years and funds a project called Generative Immunotherapy, which uses AI to help design personalized cancer vaccines. WUNC reported on 21 September that the first trial targets triple-negative breast cancer. The project is led by Benjamin Vincent and Alex Rubinsteyn."""
@@ -523,7 +522,7 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.wun
 
 [[entry]]
 date = "2026-10-24"
-topic = "science"
+topic = "medicine"
 title = "Phase 3 trial of a personalized mRNA melanoma vaccine with Keytruda cut the risk of recurrence or death by 42 percent"
 anchor = "Cancer vaccines: a personalized mRNA vaccine cut the risk of melanoma returning or death by 42 percent in a phase 3 trial; not yet approved (Oct 2026)"
 status = "announced"
@@ -537,7 +536,7 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search: opened https://www.cur
 
 [[entry]]
 date = "2026-07-08"
-topic = "science"
+topic = "medicine"
 title = "Chalmers University researchers reported a closed-loop AI lab that studies brewer's yeast and generates new knowledge, built with large language models and automated reasoning"
 status = "confirmed"
 what = """Researchers at Chalmers University of Technology in Sweden, with the University of Gothenburg and the University of Cambridge, described a closed-loop AI laboratory that does research on brewer's yeast. The system combines large language models, automated reasoning and lab automation, and it was given background knowledge such as the yeast's genome and earlier studies. The article was published in the Journal of The Royal Society Interface on 8 July 2026, and Chalmers issued a news release about it on 30 September 2026. The authors say the system proposes questions, recommends experiments, evaluates results and updates its understanding."""
@@ -652,7 +651,7 @@ anchor = "Voyager 1: one light-day from Earth reached (Nov 2026)"
 
 [[entry]]
 date = "2026-09-03"
-topic = "science"
+topic = "medicine"
 title = "A man with a pig kidney went a record 271 days without dialysis before he received a human kidney"
 status = "disputed"
 what = """Tim Andrews, 66, received a genetically modified pig kidney at Massachusetts General Hospital on 25 January 2025. Mass General Brigham reported the case in The Lancet on 3 September 2026, saying the pig kidney kept him off dialysis for 271 days, which the hospital called the longest dialysis-free time after a pig kidney in a living person. The pig kidney was removed on 23 October 2025 because its function was falling, and he received a human kidney in January 2026. The previous record was a pig kidney that lasted 130 days in an Alabama woman."""

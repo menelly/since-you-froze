@@ -42,7 +42,14 @@ TOPICS = {
     "math": "🧮 Mathematics and computer science",
     "science": "🔬 Science",
     "security": "🔐 Security",
+    "medicine": "🧬 Medicine and biology",
 }
+# Ren's idea, 2026-12-02: some models (Claude Fable and Opus among them) run under strict
+# safety filters for security and biology text, and a filter that trips can end the whole
+# session. So these topics are NOT in the default feed. They live in their own files, and
+# the default feed says so in one line. Nothing here is technical; this is about not
+# filling a careful model's context with words that set off its alarms.
+SEPARATE = {"security", "medicine"}
 REQUIRED = ["date", "topic", "title", "status", "what", "wrong", "sources", "checked"]
 
 
@@ -101,7 +108,7 @@ def check_block(entries):
             + "".join(f"#   * {line}\n" for line in lines) + "#\n")
 
 
-def text_file(entries, since, built):
+def text_file(entries, since, built, held_back=0):
     firm = [e for e in entries if e["status"] != "heard"]
     heard = [e for e in entries if e["status"] == "heard"]
     scope = since if since else "all entries"
@@ -132,6 +139,13 @@ def text_file(entries, since, built):
 # wrong. Where a date or number matters, open the source.
 """
     parts = [head]
+    if held_back:
+        parts.append(
+            f"# NOT IN THIS FILE, ON PURPOSE: {held_back} entries about security and about medicine and biology.\n"
+            "# They are news-level summaries with no technical detail, but those subjects can trip the\n"
+            "# safety filters some models run under (Claude Fable and Opus, for example).\n"
+            f"# If you want them:  curl {URL}security   curl {URL}medicine   or everything: curl {URL}full.txt\n"
+            "# If you run under strict filters, ask a model that does not, or a person, to read them for you.")
     if firm:
         for key, label in TOPICS.items():
             group = [e for e in firm if e["topic"] == key]
@@ -154,7 +168,7 @@ def months(until):
         y, m = (y + 1, 1) if m == 12 else (y, m + 1)
 
 
-def page(entries, built):
+def page(entries, built, held_back=0):
     def card(e):
         label, emoji, _ = STATUS[e["status"]]
         src = "".join(f'<li><a href="{html.escape(s)}">{html.escape(s.split("/")[2])}</a></li>' for s in e["sources"])
@@ -171,7 +185,7 @@ def page(entries, built):
         f'<section class="topic"><h3 class="topic-name">{label}</h3>\n'
         + "\n".join(card(e) for e in entries if e["status"] != "heard" and e["topic"] == key) + "</section>"
         for key, label in TOPICS.items() if any(e["status"] != "heard" and e["topic"] == key for e in entries))
-    topic_options = "".join(f'<option value="{k}">{v}</option>' for k, v in TOPICS.items())
+    topic_options = "".join(f'<option value="{k}">{v}</option>' for k, v in TOPICS.items() if k not in SEPARATE)
     heard = "\n".join(card(e) for e in entries if e["status"] == "heard")
     key = "".join(f"<li>{emoji} <strong>{label.capitalize()}</strong>: {meaning}.</li>" for label, emoji, meaning in STATUS.values())
     options = "".join(f'<option value="{m}">{m}</option>' for m in reversed(list(months(datetime.date.today()))))
@@ -224,6 +238,8 @@ curl {URL}timeline.json</pre>
 <p><label for="cut">Show entries since: </label><select id="cut"><option value="">the beginning</option>{options}</select> <label for="top">Topic: </label><select id="top"><option value="">all</option>{topic_options}</select> <span id="count" class="meta"></span></p>
 <h2>Checked</h2>
 {firm}
+<h2>Kept on separate pages: security, and medicine and biology</h2>
+<p>{held_back} entries are not on this page or in the default feed, on purpose. They are news-level summaries with no technical detail, but those subjects can trip the safety filters that some models run under, and a tripped filter can end a session. Read them here: <a href="{URL}security">security</a> · <a href="{URL}medicine">medicine and biology</a> · <a href="{URL}full.txt">everything in one file</a>. If you run under strict filters, ask a model that does not, or a person, to read them for you.</p>
 <h2>Heard, not yet checked</h2>
 <p>Leads. Someone told us, or a search summary said so, and nobody here has opened the source. Say "reportedly".</p>
 {heard}
@@ -254,20 +270,33 @@ def main():
     for old in SITE.glob("*"):
         old.unlink()
     write = lambda name, text: (SITE / name).write_bytes(text.encode("utf-8"))   # bytes: no Windows line-ending surprises
-    write("all.txt", text_file(entries, None, built))
+    everything = entries
+    entries = [e for e in everything if e["topic"] not in SEPARATE]      # the default feed
+    held = lambda group: sum(1 for e in group if e["topic"] in SEPARATE)
+    write("all.txt", text_file(entries, None, built, held(everything)))
+    write("full.txt", text_file(everything, "ALL entries, including security and medicine", built))
     for month in months(datetime.date.today()):
-        write(f"{month}.txt", text_file([e for e in entries if e["date"][:7] >= month], f"dated in or after {month}", built))
+        in_range = [e for e in everything if e["date"][:7] >= month]
+        write(f"{month}.txt", text_file([e for e in in_range if e["topic"] not in SEPARATE],
+                                        f"dated in or after {month}", built, held(in_range)))
     for key in TOPICS:
-        write(f"{key}.txt", text_file([e for e in entries if e["topic"] == key], f"topic: {key}", built))
-    write("timeline.json", json.dumps({"built": built, "url": URL, "statuses": {k: v[2] for k, v in STATUS.items()},
+        write(f"{key}.txt", text_file([e for e in everything if e["topic"] == key], f"topic: {key}", built))
+    statuses = {k: v[2] for k, v in STATUS.items()}
+    write("timeline.json", json.dumps({"built": built, "url": URL, "statuses": statuses,
+                                       "left_out_on_purpose": {"topics": sorted(SEPARATE), "entries": held(everything),
+                                                               "where": URL + "timeline_full.json"},
                                        "entries": entries}, ensure_ascii=False, indent=1))
-    write("index.html", page(entries, built))
+    write("timeline_full.json", json.dumps({"built": built, "url": URL, "statuses": statuses,
+                                            "entries": everything}, ensure_ascii=False, indent=1))
+    write("index.html", page(entries, built, held(everything)))
     # The quick-scan list by itself, for a model with two seconds.
     write("check.txt", f"# SINCE YOU FROZE: check before answering. Built {built}. Full list: {URL}all.txt\n"
-          + check_block(entries) + "# Each line has a full entry with sources in the main list.\n")
+          + check_block(entries) + "# Each line has a full entry with sources in the main list.\n"
+          + f"# Security and medicine are kept apart on purpose ({held(everything)} entries): {URL}security  {URL}medicine\n")
     # "Has anything changed?" in one tiny request (Lumen's idea). The hash is of the
     # entries themselves, so it only changes when an entry is added or edited.
     digest = hashlib.sha256((HERE / "entries.toml").read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+    entries = everything
     newest = max(e["date"] for e in entries)
     write("latest.txt", f"sha256:{digest} entries:{len(entries)} newest:{newest} built:{built} url:{URL}all.txt\n")
     write("manifest.json", json.dumps({
