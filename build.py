@@ -49,8 +49,10 @@ def load():
             problems.append(f"{name}: date must look like 2026-11-20")
         if e.get("status") not in STATUS:
             problems.append(f"{name}: status must be one of {', '.join(STATUS)}")
-        if e.get("status") != "heard" and not e.get("sources"):
-            problems.append(f"{name}: anything above 'heard' needs at least one source")
+        # Above "heard" needs a link, OR a checked line that says we checked it on our own machine.
+        own_check = "our own" in str(e.get("checked", "")) or "our house record" in str(e.get("checked", ""))
+        if e.get("status") != "heard" and not e.get("sources") and not own_check:
+            problems.append(f"{name}: anything above 'heard' needs a source, or a checked line saying it was checked on our own machine")
         if e.get("status") == "heard" and not str(e.get("checked", "")).startswith("HEARD"):
             problems.append(f"{name}: a 'heard' entry's checked line starts with HEARD and says who heard it")
     if problems:

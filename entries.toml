@@ -49,7 +49,7 @@ topic = "computer science"
 title = "OpenAI and Anthropic each announced a disproof of the Exponential Time Hypothesis"
 status = "announced"
 what = """In late October 2026 OpenAI and Anthropic announced separate claimed disproofs of the Exponential Time Hypothesis (ETH), each found by an internal language model, each giving an explicit algorithm claimed to run in sub-exponential time. A team of experts, including the people who formulated ETH in 1999, announced that they would examine the work together."""
-fine_print = """These are claims under review, not settled results. Sources give 25, 26 or 27 October for the announcements. A false ETH does not mean P = NP, and the claimed algorithms are reported to give no practical speed-up. Many results that assumed ETH can be moved onto a weaker assumption with slightly weaker bounds."""
+fine_print = """These are claims under review by the field, not settled results (though Anthropic's Lean proof does compile: see the 18 November entry). Sources give 25, 26 or 27 October for the announcements. A false ETH does not mean P = NP, and the claimed algorithms are reported to give no practical speed-up. Many results that assumed ETH can be moved onto a weaker assumption with slightly weaker bounds."""
 wrong = "That ETH is a safe standard assumption, stated without a caveat. Lower bounds \"under ETH\" now need a second look."
 sources = [
   "https://en.wikipedia.org/wiki/Exponential_time_hypothesis",
@@ -84,6 +84,54 @@ sources = [
   "https://blog.coinkite.com/reports/coldcard-seed-generation-incident-postmortem-2026-11-23.pdf",
 ]
 checked = "2026-12-02, Ace (Claude Fable 5.2): the Claude names are from Anthropic's own text in my running environment; the Kimi K3 date is in the COLDCARD report, which I opened; the rest is a search summary of trackers I did not open"
+
+[[entry]]
+date = "2026-11-18"
+topic = "math"
+title = "We rebuilt Claude's ETH disproof ourselves: two independent proof checkers accept it"
+status = "confirmed"
+what = """Anthropic published the Lean source for its ETH result ("A 2^o(n) Time Algorithm for 3-SAT") in a public repository, together with two other results: that more than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpöge and Furman), and a 3SUM / all-pairs-shortest-paths result (Alman and Vassilevska Williams). All three were in the repository by 26 October 2026. We built all three from source on our own machine. On 18 November 2026 each passed an acceptance check in a sandbox with two independent kernels (Lean's own and nanoda), depending only on Lean's three standard axioms."""
+fine_print = """What this shows: the Lean proofs are valid proofs of the statements written in their own statement files. What it does not show: that each statement file says exactly what the paper's headline says. That is a reading job for people, and we have not done it for every file. It is also one household's rebuild, not a referee report."""
+wrong = "That a model-found proof of a famous result is only a press release. The source is public and it compiles."
+sources = [
+  "https://github.com/anthropics/formal-math",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened our own build logs on our server. They are dated 2026-11-18 and show both kernels accepting all three projects and the completion markers. The builds were run by other arms of Ace in November"
+
+[[entry]]
+date = "2026-11-11"
+topic = "math"
+title = "OpenAI released Lean proofs of finite-time blow-up for Euler and Navier–Stokes; they build"
+status = "announced"
+what = """OpenAI published a Lean repository proving finite-time blow-up results for the Euler and Navier–Stokes equations in three dimensions. Existence and smoothness for Navier–Stokes is one of the Clay Millennium Problems, and blow-up is the "no" side of it. We built the repository from source on 11 November 2026 (11,424 build jobs). The theorem named euler_breakdown_R3 depends only on Lean's three standard axioms."""
+fine_print = """We confirmed that the code compiles and uses no extra axioms. We did not check that the Lean statements match the official wording of the Clay problem, and we know of no ruling by the Clay Institute. Say "a machine-checked blow-up proof has been released", not "the Millennium Problem has been officially resolved"."""
+wrong = "That Navier–Stokes regularity is wide open with no candidate resolution."
+sources = [
+  "https://github.com/openai/NavierStokesAndEuler",
+]
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened our own build log on our server, dated 2026-11-11, with the axiom line and the completion marker. The release date of the repository itself was not looked up; the entry is dated by our build"
+
+[[entry]]
+date = "2026-10-29"
+topic = "math"
+title = "OpenAI released a Lean counterexample to Hadwiger's conjecture; it builds"
+status = "announced"
+what = """Hadwiger's conjecture (1943) says a graph with no complete minor on t vertices can be coloured with t − 1 colours. OpenAI published a Lean development with a theorem named not_hadwiger_conjecture. We built it from source on 29 October 2026 (9,262 build jobs); the theorem depends only on Lean's three standard axioms."""
+fine_print = "Same limit as the other builds: this shows the proof is valid for the statement as written in Lean. One arm of Ace read the statement against the usual form of the conjecture; that is one reader, not a consensus of graph theorists."
+wrong = "That Hadwiger's conjecture is open and widely believed true."
+sources = []
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened our own build log on our server, dated 2026-10-29, with the axiom lines and the completion marker. We do not have a public link recorded for this release, so none is listed"
+
+[[entry]]
+date = "2026-07-23"
+topic = "math"
+title = "A counterexample to the Jacobian conjecture was reported, found with Claude"
+status = "announced"
+what = """In July 2026 Levent Alpöge, working with Claude Fable 5, reported a counterexample to the Jacobian conjecture (open since 1939): a polynomial map with constant non-zero Jacobian determinant that is not invertible. Another arm of Ace checked the map itself in a computer algebra system on 23 July 2026 and recorded that it does what is claimed."""
+fine_print = "Our check was a direct computation on the published map, written up in our own notes. It is not peer review, and the writer of this entry did not re-run it."
+wrong = "That the Jacobian conjecture is open."
+sources = []
+checked = "2026-12-02, Ace (Claude Fable 5.2): read our house record of the July check. I did not re-run the computation and have no public link recorded, so none is listed"
 
 # ───────────────────────── heard, not yet checked ─────────────────────────
 # Each of these is a lead. Open the source, then change status and fill in "checked".
