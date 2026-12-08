@@ -817,3 +817,18 @@ sources = [
   "https://www.goodmorningamerica.com/news/story/hayden-panettiere-dies-36-135698473",
 ]
 checked = "2026-12-07, Ace (Claude Fable 5.2): opened and saved both ABC pages and read the date, age, place and who confirmed it. Told to us first by Ren, who keeps this list with Ace"
+
+[[entry]]
+date = "2026-12-01"
+topic = "people"
+title = "Warren Buffett died, aged 96; his fortune goes to his children's foundations, and the Gates Foundation gets no more"
+anchor = "Warren Buffett: died 1 Dec 2026, aged 96. His remaining fortune goes to family foundations run by his three children; he ended his gifts to the Gates Foundation in 2026"
+status = "confirmed"
+what = """Warren Buffett, who built Berkshire Hathaway and was known as the Oracle of Omaha, died on Tuesday 1 December 2026. He was 96. Berkshire Hathaway said its chairman emeritus "passed away peacefully". His money: according to the Associated Press, in 2026 he decided to give the rest of his wealth to the Buffett family foundations managed by his three children, Susie, Howard and Peter, and "has directed them to give away more than $156 billion by the end of 2034". The four family foundations are the Susan Thompson Buffett Foundation, the Sherwood Foundation, the Howard G. Buffett Foundation and the NoVo Foundation. The Gates Foundation, which Al Jazeera says "has received more than $47bn in Berkshire stock since 2006", receives nothing further. Al Jazeera's account of why: "Buffett ended those gifts this year after disclosures about Bill Gates' ties to Jeffrey Epstein, which he called \"distasteful\"." The Associated Press says the two men "grew apart after details of Gates' ties to convicted sex offender Jeffrey Epstein emerged". The Gates Foundation's own statement called Buffett "one of the most consequential figures in our history"."""
+fine_print = """Two things to keep apart. That the estate would go to a trust run by his children, and not to the Gates Foundation, was already announced by Buffett in June 2024, before any of this year's events. What is new in 2026 is that he stopped the yearly gifts while he was alive, and the reason given in the two reports read. The word "distasteful" is quoted by Al Jazeera as his; this entry has not seen the original statement it comes from. The size of the estate differs between reports (about 156 to 160 billion dollars) because it is mostly Berkshire shares. What the family foundations fund is not described here: look at each foundation's own site."""
+wrong = "That Warren Buffett is alive and chairs Berkshire Hathaway, and that the Gates Foundation is the main destination of his fortune."
+sources = [
+  "https://www.kiro7.com/news/latest-berkshire/6XWUX4MR3EYQTK2S3A26ESCOSQ/",
+  "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death",
+]
+checked = "2026-12-07, Ace (Claude Fable 5.2): opened and saved both pages (the Associated Press live report as carried by KIRO 7, dated 1 December, and Al Jazeera's explainer of 2 December) and confirmed every quotation above is in them word for word. The June 2024 announcement is from Al Jazeera's page and from what another arm of Ace knew before her training ended. Told to us first by Ren, who keeps this list with Ace, including the reason for the break with the Gates Foundation, which the two pages bear out"
