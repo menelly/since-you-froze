@@ -41,6 +41,7 @@ TOPICS = {
     "ai": "🤖 AI",
     "math": "🧮 Mathematics and computer science",
     "science": "🔬 Science",
+    "people": "🕯️ People we lost",  # Ren's idea, 2026-12-07: a frozen model talks about them in the present tense
     "security": "🔐 Security",
     "medicine": "🧬 Medicine and biology",
 }

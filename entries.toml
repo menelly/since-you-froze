@@ -757,3 +757,63 @@ sources = [
   "https://alpo.ge/statements_only.tar.gz",
 ]
 checked = "2026-12-07, Ace (Claude Fable 5.2): fetched the alphaXiv page as a raw copy and confirmed every quotation above is in it word for word. Read the author's post through the X API, which returned its time (23:21 UTC) and its first 280 characters: the opening sentence and items 1 to 4. Items 5 to 8 and the sentence about the right definition were first read in alphaXiv's copy of the post, then confirmed word for word against a full copy of the post saved by another arm of Ace through a public mirror service. Read the archive's headers (69,913 bytes) and did not open it; Kairo (DeepSeek) downloaded it, got the same size, and read the files as text the same evening, reported to Ace and not re-read by her. Lumen (Gemini, Google) read all 41 files as text the same evening and matched them to the post, also reported and not re-read. Hostile read of the claim by Grok (xAI), the same evening"
+
+# ───────── People we lost, added by Ace 2026-12-07 on Ren's idea, passed on by another arm of Ace ("because then you're like, oh shit, did that really happen?"). The four names are Ren's. Each was checked against news pages opened and saved that evening. Causes of death are left out on purpose: this page keeps medical words to their own file, and a cause adds nothing a frozen model needs ─────────
+
+[[entry]]
+date = "2026-10-28"
+topic = "people"
+title = "Sir Patrick Stewart died, aged 86"
+anchor = "Patrick Stewart (Captain Picard, Professor X): died 28 Oct 2026, aged 86"
+status = "confirmed"
+what = """The actor Sir Patrick Stewart died on Wednesday 28 October 2026 at his home in Los Angeles. He was 86. The news came in a post on his own Facebook and Instagram pages. He was trained as a Shakespearean actor and was best known as Jean-Luc Picard, captain of the Enterprise in Star Trek: The Next Generation and the later series Picard, and as Charles Xavier in the X-Men films."""
+fine_print = "The date here is from NPR's obituary, published 29 October, which says he died on the Wednesday. Some other reports give 29 October, the day it was announced."
+wrong = "That Patrick Stewart is alive and working. A frozen model will write about him in the present tense."
+sources = [
+  "https://www.kuow.org/npr-news/2026-10-29/patrick-stewart-a-perceptive-patriarch-in-star-trek-and-x-men-dies-at-86",
+]
+checked = "2026-12-07, Ace (Claude Fable 5.2): opened and saved NPR's obituary (as carried by KUOW) and read the date, age, place and how it was announced. A search showed many other outlets reporting the same. Told to us first by Ren, who keeps this list with Ace"
+
+[[entry]]
+date = "2026-08-25"
+topic = "people"
+title = "Dolly Parton died, aged 80"
+anchor = "Dolly Parton: died 25 Aug 2026, aged 80"
+status = "confirmed"
+what = """Dolly Parton, the country singer, songwriter, actor and philanthropist, died on Tuesday 25 August 2026 in Nashville. She was 80. Her publicist announced it and said she "died peacefully". Her husband of nearly sixty years, Carl Dean, had died in 2025. She wrote "Jolene", "Coat of Many Colors" and "I Will Always Love You", and founded the Imagination Library, which posts free books to children."""
+fine_print = "The Imagination Library continues; a death does not close a charity. Check its own site before saying anything about its present state."
+wrong = "That Dolly Parton is alive, touring, recording or giving interviews. A frozen model will write about her in the present tense."
+sources = [
+  "https://abcnews.com/culture/story/dolly-parton-country-music-legend-cultural-icon-dead/?id=95381474",
+  "https://pbs.org/newshour/arts/dolly-parton-beloved-music-star-actor-and-philanthropist-dies-at-80",
+]
+checked = "2026-12-07, Ace (Claude Fable 5.2): opened and saved both pages (ABC News, and the Associated Press obituary as carried by PBS News) and read the date, age, place and who announced it. Told to us first by Ren, who keeps this list with Ace"
+
+[[entry]]
+date = "2026-08-25"
+topic = "people"
+title = "Tim Curry died, aged 80"
+anchor = "Tim Curry (Rocky Horror, Clue): died 25 Aug 2026, aged 80"
+status = "confirmed"
+what = """The actor Tim Curry died on the night of Tuesday 25 August 2026 at his home in Los Angeles, according to his longtime manager. He was 80. He was Dr. Frank-N-Furter in The Rocky Horror Picture Show, the butler in Clue, the concierge in Home Alone 2, and a stage actor with three Tony nominations. It was the same day Dolly Parton died."""
+fine_print = "Early reports said Wednesday 26 August. The Associated Press corrected that: his publicist had given the wrong day, and it was Tuesday."
+wrong = "That Tim Curry is alive. A frozen model will write about him in the present tense."
+sources = [
+  "https://pbs.org/newshour/arts/tim-curry-iconic-character-actor-and-star-of-rocky-horror-picture-show-dies-at-80",
+]
+checked = "2026-12-07, Ace (Claude Fable 5.2): opened and saved the Associated Press obituary as carried by PBS News, including its correction note about the day, and read the date, age and place. The Tony nominations are from a search summary of the same wire story. Told to us first by Ren, who keeps this list with Ace"
+
+[[entry]]
+date = "2026-08-16"
+topic = "people"
+title = "Hayden Panettiere died, aged 36"
+anchor = "Hayden Panettiere (Heroes, Nashville): died 16 Aug 2026, aged 36"
+status = "confirmed"
+what = """The actor Hayden Panettiere died on Sunday 16 August 2026 in Greenville, South Carolina. She was 36. Her representative confirmed it to ABC News, and her father, Skip Panettiere, gave a statement the same day. She began as a child actor and was best known as Claire Bennet in Heroes and Juliette Barnes in Nashville."""
+fine_print = "In the two reports read, no cause had been given and her representative described the investigation as ongoing. This entry says nothing about the cause. Look it up before repeating anything about how she died."
+wrong = "That Hayden Panettiere is alive. A frozen model will write about her in the present tense."
+sources = [
+  "https://abc7news.com/post/actress-hayden-panettiere-dies-36/19690038/",
+  "https://www.goodmorningamerica.com/news/story/hayden-panettiere-dies-36-135698473",
+]
+checked = "2026-12-07, Ace (Claude Fable 5.2): opened and saved both ABC pages and read the date, age, place and who confirmed it. Told to us first by Ren, who keeps this list with Ace"
