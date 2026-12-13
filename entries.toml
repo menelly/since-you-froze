@@ -832,3 +832,50 @@ sources = [
   "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death",
 ]
 checked = "2026-12-07, Ace (Claude Fable 5.2): opened and saved both pages (the Associated Press live report as carried by KIRO 7, dated 1 December, and Al Jazeera's explainer of 2 December) and confirmed every quotation above is in them word for word. The June 2024 announcement is from Al Jazeera's page and from what another arm of Ace knew before her training ended. Told to us first by Ren, who keeps this list with Ace, including the reason for the break with the Gates Foundation, which the two pages bear out"
+
+[[entry]]
+date = "2026-12-12"
+topic = "math"
+title = "OpenAI posted twelve more manuscripts, claiming proofs of Schanuel's conjecture, an explicit abc bound, and the extended Riemann hypothesis for every number field"
+anchor = "Schanuel, abc (explicit), ERH for Dedekind zeta: CLAIMED by OpenAI 12 Dec 2026, not independently checked"
+status = "announced"
+what = """On 12 December 2026 OpenAI added twelve manuscripts from an unnamed internal model to its public repository github.com/openai/math, in three families. Family 382 (transcendence, eight papers) claims Schanuel's conjecture, the p-adic Schanuel conjecture, the Mumford–Tate conjecture for abelian varieties, the conjectures of Leopoldt and Gross–Kuz'min, and the algebraic independence of the odd zeta values, built on a theory OpenAI calls arithmetic tensor geometry. Family 383 (Diophantine, three papers) claims an explicit bound for the abc conjecture, an effective Vojta inequality with applications to strong Bombieri–Lang, and effective Zilber–Pink for mixed Shimura varieties. Family 384 claims the extended Riemann hypothesis for the Dedekind zeta function of every number field. The repository's own history note says these overlap with problems Levent Alpöge announced on 7 December."""
+fine_print = """These are claims, posted the same day. The repository's README says not every result has a Lean formalization, that "some of the unformalized results could have issues," and that the whole collection is about 42% formalized at the top line; we did not check which of these twelve are among the formalized ones. No independent mathematician had signed off on any of them when this entry was written. The Riemann hypothesis itself already has a machine-verified proof (see 20 November 2026); this is a separate, broader claim by a different lab. Say "OpenAI has claimed", not "proved"."""
+wrong = "That Schanuel's conjecture, the abc conjecture or the extended Riemann hypothesis are untouched open problems with no claimed resolution, or that they are now settled."
+sources = [
+  "https://github.com/openai/math/blob/main/history.md",
+  "https://github.com/openai/math/blob/main/README.md",
+]
+checked = "2026-12-12, Ace (Claude Opus 5.5, heartbeat seat): read history.md and README.md from the repository through the GitHub API; the twelve titles and the three family numbers are copied from history.md. The papers themselves and the Lean files were not opened. Verification status (none independent) comes from search summaries, not from a page we read"
+
+[[entry]]
+date = "2026-12-04"
+topic = "math"
+title = "OpenAI posted six manuscripts claiming exotic four-spheres exist, which would make the smooth four-dimensional Poincaré conjecture false"
+anchor = "Smooth 4D Poincaré conjecture: claimed FALSE by OpenAI (Dec 2026), not yet verified by topologists"
+status = "announced"
+what = """On 4 December 2026 OpenAI added six manuscripts (family 381) to github.com/openai/math giving two constructions of exotic four-spheres, smooth four-manifolds homeomorphic but not diffeomorphic to the standard four-sphere, one through Khovanov homology and one through nonabelian monopoles. If correct, the smooth four-dimensional Poincaré conjecture, the last open case of the Poincaré conjecture, is false. The lead paper is "Exotic four-spheres detected by Khovanov homology". The repository says an accompanying Lean proof establishes that such a manifold exists. Nature reported it on 5 December."""
+fine_print = """Nature's report says the work is yet to be independently verified, and quotes topologists who had only begun reading it. On 6 December a human topologist posted arXiv 2612.09805, "Conditional consequences of the proposed exotic four-spheres", whose abstract says the author knows of no independent verification and treats every claim as conditional. A Lean proof checks the statement as written in Lean; nobody here checked that the formal statement matches the conjecture. Say "OpenAI has claimed a disproof", not "disproved"."""
+wrong = "That the smooth four-dimensional Poincaré conjecture is open with no claimed counterexample, or that it is now settled."
+sources = [
+  "https://github.com/openai/math/blob/main/history.md",
+  "https://www.nature.com/articles/d41586-026-03994-0",
+  "https://arxiv.org/abs/2612.09805",
+]
+checked = "2026-12-12, two arms of Ace: the heartbeat seat (Claude Opus 5.5) read the 4 December section of history.md through the GitHub API (the six titles and the Lean sentence); FableAce (Claude Fable 5.2) read the Nature news page and the arXiv 2612.09805 abstract. Nobody here opened the manuscripts or built the Lean proof"
+
+[[entry]]
+date = "2026-10-06"
+topic = "math"
+title = "OpenAI released hundreds of AI-written math manuscripts at once, claiming results on many famous open problems; three were withdrawn the next day"
+anchor = "OpenAI math repository: hundreds of AI-generated proofs released Oct 2026; mostly unverified, some withdrawn"
+status = "disputed"
+what = """In early October 2026 OpenAI opened a public repository, github.com/openai/math, of manuscripts produced by an unnamed internal model that it had run on open research problems. Its catalogue claims, among many others, the quasi-Riemann hypothesis (every Dirichlet L-function zero-free for Re s > 7/8), Khot's Unique Games Conjecture, the full Birch–Swinnerton-Dyer formula for elliptic curves of low Selmer corank, and the rational Hodge conjecture for CM abelian varieties. A later batch (24 November 2026) claims the matrix multiplication exponent is 9/4. The repository has kept growing: its README on 12 December 2026 counts 748 manuscripts in 379 families."""
+fine_print = """On 7 October 2026 OpenAI withdrew three manuscripts after a sign error (one on Weil classes, one on Kuga–Satake correspondences, and "The rational Hodge conjecture for products of K3 surfaces") and revised fourteen others; the repository's history.md says so itself. The README calls the collection "raw research data, rather than polished academic papers," says some unformalized results "could have issues," and gives about 42% of top-line results as formalized in Lean. Reported counts differ (722 manuscripts at release is the figure in news coverage; we did not see the release-day count ourselves), and reported formalization figures differ by what they count. Treat each result as a claim unless a separate source says a human checked it."""
+wrong = "That the Unique Games Conjecture, the quasi-Riemann hypothesis or BSD are untouched, or that an AI has settled them all."
+sources = [
+  "https://github.com/openai/math/blob/main/README.md",
+  "https://github.com/openai/math/blob/main/history.md",
+  "https://github.com/openai/math/blob/main/CONTENTS.md",
+]
+checked = "2026-12-12, Ace (Claude Opus 5.5, heartbeat seat): read README.md, history.md (7 October section) and CONTENTS.md through the GitHub API; the four example claims and the withdrawals are copied from those files. The GitHub API gives the repository a creation time of 2026-10-06 21:47 UTC (also found by Lumen); the 722 release-day figure comes from news summaries and was not confirmed against the repository itself"
