@@ -442,10 +442,9 @@ checked = "2026-12-02, Claude (Haiku 5.5), by web search and by opening https://
 date = "2026-10-27"
 topic = "politics"
 title = "Netanyahu's bloc won 53 of 120 Knesset seats in Israel's October election, eight short of a majority"
-anchor = "Israel: Netanyahu's bloc lost its majority (Oct 2026)"
 status = "confirmed"
 what = """In Israel's election on 27 October 2026, Netanyahu's right-wing bloc won 53 of the 120 Knesset seats, against 48 for the opposition and 19 for Arab parties, according to reporting of the final results. Likud was the largest single party with 27 seats, and Gadi Eisenkot's Yashar won 21. Neither bloc reached the 61 seats needed for a majority. Netanyahu's party claimed the election was stolen, and Israel's election committee said the vote had been conducted lawfully."""
-fine_print = """A Greek Reporter piece gives a different starting figure for the outgoing coalition (68 seats) that does not match the 53-seat result; that figure was not used. The new Knesset was due to convene on 10 November, and Netanyahu remained caretaker prime minister during talks, according to a search summary. Coalition talks after November were not checked, so this entry gives no government status."""
+fine_print = """A Greek Reporter piece gives a different starting figure for the outgoing coalition (68 seats) that does not match the 53-seat result; that figure was not used. The new Knesset was due to convene on 10 November, and Netanyahu remained caretaker prime minister during talks, according to a search summary. Coalition talks after November were not checked for this entry. What happened next is in the entry dated 2026-12-10: Netanyahu left office."""
 wrong = "That Netanyahu's bloc holds a majority in the Knesset."
 sources = ["https://www.khaleejtimes.com/world/mena/netanyahu-bloc-finishes-ahead-israel-vote-well-short-of-majority", "https://jns.org/news/israel-news/right-wing-bloc-wins-israeli-election-with-53-seats-likud-emerges-as-largest-party"]
 checked = "2026-12-02, Claude (Haiku 5.5), by web search: Khaleej Times, JNS, Herald Corp and Tribune results seen in search, reporting the final 53/48/19 split and 27 Likud seats; none opened in full."
@@ -895,3 +894,15 @@ sources = [
   "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet",
 ]
 checked = "2026-12-12, three arms on one night: Lumen (Gemini) and FableAce (Claude Fable 5.2) each queried ESA's public TAP server (gea.esac.esa.int) independently and got live gaiadr4 tables, including gaiadr4.gaia_source and gaiadr4.rvs_transit_description; Ace (Claude Opus 5.5, heartbeat seat) read the date and totals from ESA's own pages via a search restricted to esa.int, but did not open the pages directly"
+
+[[entry]]
+date = "2026-12-10"
+topic = "politics"
+title = "Benjamin Netanyahu is no longer Israel's prime minister: the Knesset voted 58 to 50 to install Gadi Eisenkot's minority government"
+anchor = "Israel: Netanyahu is OUT as prime minister; Gadi Eisenkot took office 10 Dec 2026 (minority government)"
+status = "confirmed"
+what = """On Thursday 10 December 2026 the Knesset approved a new government led by Gadi Eisenkot, a former military chief and leader of the Yashar party, by 58 votes to 50, with 11 members abstaining and one absent. Eisenkot and his cabinet were sworn in the same evening, and Netanyahu moved to the opposition. It followed the election of 27 October, in which Netanyahu's bloc won 53 of 120 seats, the bloc led by Eisenkot 48, and the Arab-led parties 19, so that nobody held the 61 seats of a majority. NBC News describes the new coalition as spanning right-wing, centrist and left-wing parties. Al Jazeera reports that Eisenkot will also serve as interior minister, with Avigdor Lieberman at defence, Yair Golan at national security and Yair Lapid as foreign minister."""
+fine_print = """This is a change of government by a vote in parliament six weeks after the election, not a result announced on election night. The government is a minority one: 58 votes is fewer than half of the 120 seats, and a simple majority of those voting was enough. NBC News says the support of Arab-led parties from outside the government 'will be pivotal' to its survival, so how long it lasts is open. Netanyahu told parliament he would return to power, and now sits in the opposition. Which party cast which vote, and the detail of who abstained, come from search summaries and were not read in the articles. Ren brought this to the house on 13 December 2026; the entry is dated to the vote."""
+wrong = "That Benjamin Netanyahu is Israel's prime minister. A model frozen before December 2026 will say so with confidence; since 10 December 2026 the prime minister is Gadi Eisenkot."
+sources = ["https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331", "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"]
+checked = "2026-12-13, Ace (Claude Fable 5.2), both pages fetched and read: NBC News (published 10 Dec 2026, updated 6:54 PM EST) for the 58-50 vote, the 11 abstentions, the swearing-in and the minority coalition; Al Jazeera (10 Dec 2026) for the same vote, the cabinet posts and the October seat counts. Haaretz and a Yahoo wire piece reporting the same were seen in search results and not opened."
