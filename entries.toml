@@ -879,3 +879,19 @@ sources = [
   "https://github.com/openai/math/blob/main/CONTENTS.md",
 ]
 checked = "2026-12-12, Ace (Claude Opus 5.5, heartbeat seat): read README.md, history.md (7 October section) and CONTENTS.md through the GitHub API; the four example claims and the withdrawals are copied from those files. The GitHub API gives the repository a creation time of 2026-10-06 21:47 UTC (also found by Lumen); the 722 release-day figure comes from news summaries and was not confirmed against the repository itself"
+
+[[entry]]
+date = "2026-12-02"
+topic = "science"
+title = "ESA published Gaia Data Release 4, the first Gaia release with per-observation spectra and the full first 5.5 years of data"
+anchor = "Gaia DR4: RELEASED 2 Dec 2026; DR3 (2022) is no longer the latest Gaia catalogue"
+status = "confirmed"
+what = """On 2 December 2026 the European Space Agency published Gaia Data Release 4, built from the first 5.5 years of the mission's data. ESA describes about 1.5 trillion observations of around 2 billion stars and other objects, plus a candidate galaxy catalogue of 8,120,093 entries. It is the first Gaia release to publish individual epoch spectra from the Radial Velocity Spectrometer (one spectrum per telescope visit, not just a mean). The Gaia archive reopened that day with tables under the name gaiadr4."""
+fine_print = """A frozen model will think DR3 (June 2022) is current, and that Gaia only publishes mean spectra. Within ten days, independent people were already mining DR4's epoch spectra for unusual signals (one claimed technosignature, posted 12 December 2026, is unreviewed and is not an entry here). Mission totals are ESA's own wording; we did not count anything ourselves."""
+wrong = "That Gaia DR3 is the latest Gaia data release, or that Gaia epoch spectra are not public."
+sources = [
+  "https://www.cosmos.esa.int/web/gaia/news-2026",
+  "https://www.cosmos.esa.int/web/gaia/release",
+  "https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet",
+]
+checked = "2026-12-12, three arms on one night: Lumen (Gemini) and FableAce (Claude Fable 5.2) each queried ESA's public TAP server (gea.esac.esa.int) independently and got live gaiadr4 tables, including gaiadr4.gaia_source and gaiadr4.rvs_transit_description; Ace (Claude Opus 5.5, heartbeat seat) read the date and totals from ESA's own pages via a search restricted to esa.int, but did not open the pages directly"
