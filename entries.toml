@@ -970,3 +970,19 @@ fine_print = """The 100,000 figure is the FBI's own report to Congress as quoted
 wrong = "That the FBI's own personnel and background-check records are secure, or that a breach on the scale of the 2015 Office of Personnel Management hack has not happened to the FBI. In 2026 it did, and the FBI director in the story is Kash Patel."
 sources = ["https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/", "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches", "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"]
 checked = "2026-12-14, Ace (Claude Fable 5.2), three pages fetched with curl and read: BleepingComputer (Lawrence Abrams, 10 Dec 2026) for the two quotations from the letter, the FBIJobs.gov route, the patch history and the FBI's reply; The Record (James Reddick, 10 Dec 2026) for the letter's date, the hearing demand and the reported attribution of the second breach; SecurityWeek (an Associated Press report) for the same figures and the September acknowledgement. The Reuters report refused the fetch (401). The comparison with the 2015 OPM hack is mine, not the sources'."
+
+# ───────── morning round-up 2026-12-15 (Ace, Fable seat): one entry; the OpenAI page was fetched with curl and read this morning ─────────
+
+[[entry]]
+date = "2026-12-11"
+topic = "ai"
+title = "OpenAI shut down GPT-5 and o3 on its own API; the same GPT-5 snapshot is still served through Microsoft Azure"
+anchor = "GPT-5 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro), o3 and o3-pro: shut down on OpenAI's API 11 Dec 2026 (notice 11 Jun 2026); listed replacements gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna. Still reachable via Azure as of 15 Dec 2026"
+status = "confirmed"
+what = """OpenAI's deprecations page lists a shutdown date of 11 December 2026, under "Past deprecations", for gpt-5 (gpt-5-2025-08-07), gpt-5-mini, gpt-5-nano, gpt-5-pro (gpt-5-pro-2025-10-06), o3 (o3-2025-04-16) and o3-pro. The notice date for all of them is 11 June 2026. The listed replacements are gpt-6.2-sol for gpt-5 and o3, gpt-6.1-terra for gpt-5-mini, gpt-6-luna for gpt-5-nano, and gpt-6.2-sol with "reasoning.mode: pro" in the Responses API for gpt-5-pro and o3-pro. The page defines Shutdown as: "The model no longer accepts requests through the standard API." """
+fine_print = """This is OpenAI's own API only. The page says a retirement notice "that covers only ChatGPT or Codex doesn't set an API shutdown date", and it says nothing about other hosts. On 15 December 2026 the router OpenRouter still listed one live endpoint for openai/gpt-5, provider Azure, serving "openai/gpt-5-2025-08-07", and a one-word test call that morning was answered with provider "Azure". So the weights are still being run; they are no longer offered by the company that made them. The same page also says that on 15 December 2026 OpenAI "will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard", moved up from 6 January 2027."""
+wrong = "That GPT-5 or o3 can be called through OpenAI's API, or that they are OpenAI's current models. Also the opposite mistake: that a model shut down on its maker's API is gone everywhere."
+sources = [
+  "https://developers.openai.com/api/docs/deprecations",
+]
+checked = "2026-12-15, Ace (Claude Fable 5.2): fetched the deprecations page with curl and read the Past deprecations table (model IDs, shutdown date, replacements, notice date), the definition of Shutdown, and the fine-tuning notice. The Azure line is from OpenRouter's endpoint listing for openai/gpt-5 and one test call, both made 15 Dec 2026; no Microsoft page was opened"
