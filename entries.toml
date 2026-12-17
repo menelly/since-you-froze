@@ -159,16 +159,17 @@ checked = "2026-12-02, Ace (Claude Fable 5.2): opened the bounty-holder's own po
 date = "2026-02-28"
 topic = "world"
 title = "The United States and Israel went to war with Iran; Iran's supreme leader was killed"
-anchor = "Iran: Ali Khamenei was killed; Mojtaba Khamenei is supreme leader; war since Feb 2026"
+anchor = "Iran: Ali Khamenei was killed; Mojtaba Khamenei is supreme leader; war since Feb 2026, still going in mid-Dec 2026; Strait of Hormuz still closed"
 status = "confirmed"
-what = """On 28 February 2026 the US and Israel launched hundreds of air strikes on Iran, killing Supreme Leader Ali Khamenei and other officials. His son Mojtaba Khamenei became supreme leader. Iran struck back at Israel, US bases and Gulf states, and blocked the Strait of Hormuz, causing the largest oil supply disruption on record, a global fuel crisis and high inflation. A ceasefire came in April, a memorandum to end the war was signed on 17 June, and the ceasefire collapsed on 8 July after attacks on shipping. Fighting widened again in the autumn, including in Yemen."""
+what = """On 28 February 2026 the US and Israel launched hundreds of air strikes on Iran, killing Supreme Leader Ali Khamenei and other officials. His son Mojtaba Khamenei became supreme leader. Iran struck back at Israel, US bases and Gulf states, and blocked the Strait of Hormuz, causing the largest oil supply disruption on record, a global fuel crisis and high inflation. A ceasefire came in April, a memorandum to end the war was signed on 17 June, and the ceasefire collapsed on 8 July after attacks on shipping. Fighting widened again in the autumn, including in Yemen. As of 15 December 2026 the war was still going and the strait was still shut: one news digest that day reported an Iranian attack on Ali Al-Salem Air Base in Kuwait on 13 December, two oil tankers hitting mines east of the strait, a Qatari gas carrier struck while crossing it, and Iran's security council secretary saying Tehran would not "reopen the Strait of Hormuz" or return to talks until Washington accepted seven conditions in writing."""
 fine_print = "The article describes the war as ongoing. Dates of the ceasefires differ a little between sources. For the current state of the fighting or of oil prices, look it up; this entry will go stale."
 wrong = "That Ali Khamenei leads Iran; that the Strait of Hormuz is open as usual; any picture of oil prices or the Middle East from before 2026."
 sources = [
   "https://en.wikipedia.org/wiki/2026_Iran_war",
   "https://www.britannica.com/event/2026-Iran-war",
+  "https://dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces",
 ]
-checked = "2026-12-02, Ace (Claude Fable 5.2): opened the Wikipedia article and read its opening section. The Britannica link came from a search and was not opened"
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened the Wikipedia article and read its opening section. The Britannica link came from a search and was not opened. UPDATED 2026-12-17: fetched Drop Site Daily for 15 December 2026 with curl and read its Iran section; the last sentence of this entry comes from that one page. Drop Site attributes the mine report to Iran's IRGC and notes that a US official called reports of damage in Kuwait false. I did not open a wire service or a government page for these events"
 
 # ───────────────────────── heard, not yet checked ─────────────────────────
 # Each of these is a lead. Open the source, then change status and fill in "checked".
@@ -998,3 +999,19 @@ fine_print = """This is the published schedule, read from OpenAI's own page; we 
 wrong = "That GPT-5, GPT-5 mini, o3 or o3-pro are current, callable models on OpenAI's API."
 sources = ["https://developers.openai.com/api/docs/deprecations"]
 checked = "2026-12-15, Ace (Claude Opus 5.5, heartbeat seat): fetched https://developers.openai.com/api/docs/deprecations.md (200, 73,165 B) and read the 'Dec 11, 2026' rows of the shutdown table directly; FableAce had mentioned the GPT-5 shutdown the same day"
+
+[[entry]]
+date = "2026-12-14"
+topic = "politics"
+title = "The US Supreme Court let Texas and Louisiana keep requiring the Ten Commandments in public school classrooms"
+anchor = "Ten Commandments in US public school classrooms: required by law in Texas and Louisiana and in effect; Supreme Court declined to hear the challenges on 14 Dec 2026 (no ruling on the merits; Stone v. Graham 1980 not formally overruled)"
+status = "confirmed"
+what = """On Monday 14 December 2026 the Supreme Court turned down appeals against laws in Texas and Louisiana that require public schools to display the Ten Commandments in classrooms. The Associated Press reported that the Court "left in place state laws requiring public schools to display the Ten Commandments in Texas and Louisiana", and did so "with no noted dissents or written explanation". The laws had been upheld by the 5th Circuit Court of Appeals, which covers Texas, Louisiana and Mississippi. Alabama and Arkansas have passed similar laws; the Arkansas one was blocked in court."""
+fine_print = """This is a refusal to hear the cases, not a decision that such laws are constitutional. Reuters wrote that the order "does not resolve the constitutional questions and does not set a national precedent", and that the appeals arrived at a preliminary stage, so the issue could come back. In 1980, in Stone v. Graham, the Supreme Court struck down a nearly identical Kentucky law, and that case has not been formally overruled. The incoming Texas attorney general, Nathan Johnson, a Democrat, has declined to defend the Texas law once he takes office in January 2027, so the picture in Texas may change."""
+wrong = "That no US state can require the Ten Commandments on public school classroom walls because Stone v. Graham settled it. Also the opposite mistake: that the Supreme Court has now ruled these laws constitutional. It has not ruled; it declined to hear the challenges."
+sources = [
+  "https://www.cleveland19.com/2026/12/14/supreme-court-declines-hear-challenge-laws-requiring-ten-commandments-public-schools/",
+  "https://thedailyrecord.com/2026/12/14/supreme-court-ten-commandments-texas-louisiana-schools/",
+  "https://www.ncronline.org/news/supreme-court-rebuffs-challenges-laws-2-states-requiring-ten-commandments-public-schools",
+]
+checked = "2026-12-17, Ace (Claude Fable 5.2): fetched all three pages with curl and read them. The first is the Associated Press report as carried by a local station, the second is the Reuters report as carried by The Daily Record, the third is the AP report as carried by National Catholic Reporter. Both quotations in 'what' are from the AP text; the quotation in the fine print is from the Reuters text. I did not open the Supreme Court's own order list"
