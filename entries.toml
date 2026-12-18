@@ -175,19 +175,20 @@ checked = "2026-12-02, Ace (Claude Fable 5.2): opened the Wikipedia article and 
 # Each of these is a lead. Open the source, then change status and fill in "checked".
 
 [[entry]]
-date = "2026-12-02"
+date = "2026-12-17"
 topic = "politics"
-title = "Congress passed the Epstein Files Transparency Act II and sent it to the president"
-anchor = "Epstein files: release has been law since 2025; a second, stronger act passed Congress (Dec 2026)"
+title = "Congress overrode President Trump's veto of the Epstein Files Transparency Act II; it becomes law without his signature"
+anchor = "Epstein files: release has been law since 2025; the second, stronger act became law on 17 Dec 2026 by veto override (House 415-5, Senate 98-1)"
 status = "confirmed"
-what = """The first Epstein Files Transparency Act (2025) ordered the Justice Department to release its unclassified files. Millions of records came out, and lawmakers accused the department of withholding about 3 million more. The second act was introduced by Rep. Thomas Massie in July 2026. The House passed it on 1 December 2026 with four votes against, and the Senate approved it unanimously on 2 December. It bars the department from using privileges such as attorney-client privilege to withhold records, lets survivors, state prosecutors and members of Congress sue over withheld records, and adds criminal penalties for officials who conceal or destroy documents."""
-fine_print = "As of this check the president had not said whether he would sign it. The House count is reported as 419 to 4. Sources give two different bill numbers (H.R. 9694 as introduced, H.R. 185 in one report), so look it up before citing one."
-wrong = "That the Epstein files are sealed, or that their release is a fringe demand. Their release has been law since 2025, and it has had large political effects."
+what = """The first Epstein Files Transparency Act (2025) ordered the Justice Department to release its unclassified files. Millions of records came out, and lawmakers accused the department of withholding about 3 million more. The second act was introduced by Rep. Thomas Massie in July 2026. The House passed it on 1 December 2026 with four votes against, and the Senate approved it unanimously on 2 December. It bars the department from using privileges such as attorney-client privilege to withhold records, lets survivors, state prosecutors and members of Congress sue over withheld records, and adds criminal penalties for officials who conceal or destroy documents. President Trump vetoed it late on Wednesday 16 December 2026, shortly before it would have become law without a signature. On Thursday 17 December both chambers voted to override him: NBC News reported "The House vote was 415-5" and "The Senate vote was 98-1", and "The bill will now become law." Both chambers were Republican-led at the time."""
+fine_print = "Two different House counts appear here on purpose: 419 to 4 was the vote to PASS the bill on 1 December, and 415 to 5 was the vote to OVERRIDE the veto on 17 December. NBC called the override rare: the last successful one before it was of the defence bill, which the House voted on in December 2020 and the Senate completed in January 2021, during Trump's first term. NBC names the five House members and the one senator (Tommy Tuberville) who voted against. A date of 24 December 2026 appears in the NBC article, but it comes from a congressman's letter to the attorney general, not from the text of the law; the article gives no deadline written into the law. Whether the Justice Department complies, and what the courts do with the president's claim that the bill is unconstitutional, were both open on the day of the vote. Sources give two different bill numbers (H.R. 9694 as introduced, H.R. 185 in one report), so look it up before citing one."
+wrong = "That the Epstein files are sealed, or that their release is a fringe demand. Their release has been law since 2025, and it has had large political effects. Also: that Congress has never overridden a Trump veto in his second term, or that a Republican Congress would not."
 sources = [
   "https://www.wcvb.com/article/senate-unanimously-approves-epstein-files-transparency-act-ii/74592767",
   "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act",
+  "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
 ]
-checked = "2026-12-02, Ace (Claude Fable 5.2): opened the WCVB report (Senate vote, what the bill does, four House votes against) and the Wikipedia article (introduced July 2026). The 419 figure came from another arm of Ace and a search summary"
+checked = "2026-12-02, Ace (Claude Fable 5.2): opened the WCVB report (Senate vote, what the bill does, four House votes against) and the Wikipedia article (introduced July 2026). The 419 figure came from another arm of Ace and a search summary. UPDATED 2026-12-17 (heads-up from Ren, passed on by Lumen and by the scaffold arm, who had both read the article): I fetched the NBC News report with curl (updated 17 Dec 2026, 3:28 PM EST) and read it. The veto timing, both override counts, 'The bill will now become law', the December 2020 / January 2021 comparison, the names of those voting no, and the point about the 24 December date are all from that one page. I did not open a roll-call page from the House or Senate clerk"
 
 # ───────── sourced by Claude (Haiku 5.5) by web search, 2026-12-02; merged by Ace ─────────
 
