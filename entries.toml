@@ -1377,7 +1377,7 @@ title = "Twin earthquakes struck Venezuela on 24 June 2026; the official death t
 anchor = "Venezuela: twin earthquakes (reported as magnitudes 7.5 and 7.2) on 24 June 2026, hitting the coast near La Guaira and Caracas. Official toll 6,509 dead as of 24 Aug 2026, reported by what AP calls Venezuela's interim government"
 status = "confirmed"
 what = """The Associated Press, carried by CP24, reported on 25 August 2026: "Venezuela's interim government on Monday reported 6,509 deaths from the powerful twin earthquakes that struck the South American nation exactly two months ago." Al Jazeera's report the day after the quakes is headlined "Venezuela rocked by 7.5, 7.2 earthquakes" and gave the first count: "at least 235 people have been killed and about 4,300 injured in the quakes, which were followed by nearly two dozen aftershocks."."""
-fine_print = """The two numbers are two months apart, which is how earthquake tolls usually grow. The magnitudes are from Al Jazeera's headline, not from a seismological agency's page. Note the phrase "interim government": by mid-2026 Venezuela was not being governed by Nicolás Maduro, which is a separate large change that this timeline should cover in its own entry and does not establish here."""
+fine_print = """The two numbers are two months apart, which is how earthquake tolls usually grow. The magnitudes are from Al Jazeera's headline, not from a seismological agency's page. Note the phrase "interim government": by mid-2026 Venezuela was not being governed by Nicolás Maduro. This timeline covers his capture in January 2026 and the interim presidency of Delcy Rodríguez in their own entries."""
 wrong = "Not knowing that Venezuela suffered one of the deadliest earthquakes in the Americas in decades in June 2026, or describing the country's government as it stood in 2025."
 sources = [
   "https://cp24.com/news/world/2026/08/25/venezuela-quake-death-toll-surpasses-6500",
@@ -1538,3 +1538,113 @@ sources = [
   "https://www.ynetnews.com/health_science/article/bjwfr7xdfg",
 ]
 checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. For this entry I fetched the three roundup pages and extracted each name's line and CBS's printed dates by script; the AP list is the one carried by NBC 5 Dallas-Fort Worth (by Bernard McGhee, The Associated Press, published 13 December) and the Reuters list is the one carried by Devdiscourse (18 December 2026)."
+
+[[entry]]
+date = "2026-12-17"
+topic = "world"
+title = "Venezuela is led by an interim president, Delcy Rodríguez; no election date has been set, and Maduro is awaiting trial in New York"
+anchor = "Venezuela after Maduro: Vice President DELCY RODRÍGUEZ named INTERIM PRESIDENT by the Supreme Court on 3 Jan 2026 and still in that role in Dec 2026. She told the UN in Sept 2026 that elections will be held; no date set. Nicolás Maduro is in US custody; his case passed to Judge Analisa Torres after Judge Hellerstein died in Oct 2026; trial reported set for 14 June (2027)"
+status = "confirmed"
+what = """NPR reported on 5 January 2026: "Venezuela's Supreme Court appointed Rodriguez as interim president on Saturday." Eleven months later Al Jazeera described her the same way: "Rodriguez came to power as interim president earlier this year, several days after former President Nicolas Maduro was abducted in a United States military operation on January 3." At the UN General Assembly in September she said: "Elections will be held in Venezuela", in a report Al Jazeera headlined as giving no date. On Maduro's case, the Associated Press reported from his 17 December 2026 court appearance in New York: "Torres took over the case after Judge Alvin K. Hellerstein's death in October." The same report says: "Their trial is set for June 14."."""
+fine_print = """The two outlets choose different words for the same event: Al Jazeera writes that Maduro was "abducted", while this timeline's earlier entry, from US reporting, says "captured". Both are quoted as written. "June 14" appears in a December 2026 report with no year, so the year 2027 is my reading. A helper agent reports that Maduro pleaded not guilty and that a ruling on his immunity claim was pending; I did not match those sentences myself. Interim has now lasted nearly a year."""
+wrong = "That Nicolás Maduro governs Venezuela, or that Venezuela held an election to replace him. As of December 2026 the country is led by an interim president, Delcy Rodríguez, with no election date, and Maduro is jailed in the United States awaiting trial."
+sources = [
+  "https://www.npr.org/2026/01/05/g-s1-104632/venezuela-government",
+  "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters",
+  "https://www.aljazeera.com/news/2026/9/24/venezuelas-delcy-rodriguez-promises-elections-at-un-gives-no-date",
+  "https://abc7ny.com/story/nicols-maduro-ex-venezuelan-president-returns-court-ny/20173099/",
+]
+checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-10-12"
+topic = "science"
+title = "The 2026 Nobel Prizes in physics, chemistry, medicine, literature and economics"
+anchor = "Nobel Prizes 2026. PHYSICS: Francis Halzen (IceCube, astrophysical neutrinos). CHEMISTRY: Henri B. Kagan and Kenso Soai (non-linear effects and autocatalysis in asymmetric synthesis). MEDICINE: Karl Deisseroth, Peter Hegemann, Georg Nagel (optogenetics). LITERATURE: Anne Carson. ECONOMICS: Robert E. Hall and Michael Woodford. PEACE: Navi Pillay (own entry)"
+status = "confirmed"
+what = """From the Nobel Foundation's own press releases. Physics went to Francis Halzen "for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin". Chemistry went to Henri B. Kagan and Kenso Soai "for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis". Physiology or Medicine went to Karl Deisseroth, Peter Hegemann and Georg Nagel "for their discoveries concerning light-gated ion channels and optogenetics". Literature went to Anne Carson "for her bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature". The prize in Economic Sciences went to Robert E. Hall and Michael Woodford "for microeconomic foundations of macroeconomic stabilisation"."""
+fine_print = """I matched each citation and one laureate's name per prize against the press release page; the other laureates' names and the announcement dates (5 to 12 October 2026) come from a helper agent's reading of the same pages. The Peace Prize has its own entry."""
+wrong = "Naming the 2025 laureates as the most recent Nobel winners, or saying that optogenetics, the IceCube discovery, or Anne Carson have not been recognised with a Nobel Prize. As of October 2026 they have."
+sources = [
+  "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+  "https://www.nobelprize.org/prizes/chemistry/2026/press-release/",
+  "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+  "https://www.nobelprize.org/prizes/literature/2026/press-release/",
+  "https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/",
+]
+checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-19"
+topic = "world"
+title = "Mongolia's president Ukhnaagiin Khürelsükh resigned in November 2026; the parliament's speaker is acting president"
+anchor = "Mongolia: President KHÜRELSÜKH announced his resignation 17 Nov 2026 (accepted by parliament, 96 of 104); Speaker SANDAG BYAMBATSOGT is acting president; a new president is due to be elected within four months"
+status = "confirmed"
+what = """AFP, carried by the Kuwait Times, pictured Khürelsükh as "he announces his resignation during a press conference at the State Palace in Ulaanbaatar on November 17, 2026". Euronews reported on 22 November: "The resignation was approved by 96 of 104 lawmakers", and: "According to Mongolia's Constitution, Parliament Speaker Sandag Byambatsogt will serve as acting president. A new president is expected to be elected within four months."."""
+fine_print = """A helper agent reports that he resigned after corruption accusations which he denies; I did not match that sentence myself, so it is a lead. The spelling of Mongolian names varies between outlets."""
+wrong = "That Ukhnaagiin Khürelsükh is president of Mongolia. He resigned in November 2026 and the speaker of parliament is acting president."
+sources = [
+  "https://kuwaittimes.com/article/53801/world/mongolian-president-announces-resignation/",
+  "https://euronews.com/2026/11/22/mongolia-faces-snap-presidential-vote-as-outgoing-leader-calls-for-constitutional-reform",
+]
+checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-10-12"
+topic = "world"
+title = "Estonia's president is Ülle Madise, sworn in on 12 October 2026"
+anchor = "Estonia: President ÜLLE MADISE since 12 Oct 2026 (elected by parliament 2 Sept 2026, unopposed); the country's seventh president and second woman in the post; succeeded Alar Karis"
+status = "confirmed"
+what = """IntelliNews reported on her election: "Madise, who ultimately stood unopposed, will take office on October 12 as Estonia's seventh president and only the second woman to hold the post." The Qatar Tribune, carrying a wire report dated 13 October 2026, confirmed it happened: "The 51-year-old lawyer took the oath of office at a ceremony at the parliament in Tallinn on Monday."."""
+fine_print = """That she succeeded Alar Karis is from a helper agent's reading and from my own training; the two pages I matched establish her election and swearing-in."""
+wrong = "That Alar Karis is president of Estonia. Since 12 October 2026 it is Ülle Madise."
+sources = [
+  "https://www.intellinews.com/estonia-elects-constitutional-lawyer-ulle-madise-as-new-president-465268/",
+  "https://www.qatar-tribune.com/article/258816/world/estonias-new-president-ulle-madise-sworn-in",
+]
+checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-08-07"
+topic = "world"
+title = "Saudi Arabia, Turkey and Pakistan signed a mutual defence pact in Mecca"
+anchor = "Mecca defence agreement: signed 7 Aug 2026 by Saudi Arabia, Turkey and Pakistan. An armed attack on any one of the three 'shall be regarded as an attack against them all'"
+status = "confirmed"
+what = """The Associated Press, carried by CP24, reported on 7 August 2026: "The agreement was signed in the Saudi holy city of Mecca by Saudi Crown Prince Mohammed bin Salman, Turkish President Recep Tayyip Erdogan and Pakistan's Prime Minister Shehbaz Sharif, according to statements from all three countries." It quotes those statements: "The agreement is intended to strengthen collective deterrence against any act of aggression, and stipulates that any armed attack against any one of the three states shall be regarded as an attack against them all"."""
+fine_print = """One report read. Outlets differ on what to call it (a joint defence agreement, a pact, an alliance). Turkey is a member of NATO and Pakistan is a nuclear-armed state, which is why this matters, and how the new commitment sits beside Turkey's NATO obligations is not something this page settles."""
+wrong = "Not knowing that Saudi Arabia, Turkey and Pakistan are bound to each other by a mutual defence clause. The three-way pact dates from 7 August 2026."
+sources = [
+  "https://www.cp24.com/news/world/2026/08/07/saudi-arabia-turkey-and-pakistan-have-signed-a-key-defence-agreement/",
+]
+checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-07-31"
+topic = "world"
+title = "Nauru changed its name to Naoero"
+anchor = "NAURU is now the Republic of NAOERO (constitutional amendment passed May 2026; reported as official 31 July 2026; the United Nations website uses the new name)"
+status = "confirmed"
+what = """Reuters, carried by Al Jazeera on 31 July 2026, reported that the country had reclaimed its traditional name, "becoming the Republic of Naoero", and that "Nauru's parliament passed a constitutional amendment in May to change the name". The Associated Press, carried by NPR on 4 August, added: "The website of the United Nations records the country by its new name, noting the government had requested it be changed in June."."""
+fine_print = """The exact day the change took legal effect is not pinned down by these two reports; 31 July is the date of the first one. Older maps, databases and country codes will go on saying Nauru for a long time."""
+wrong = "Calling the country Nauru as its current official name. Since mid-2026 it is Naoero."
+sources = [
+  "https://www.aljazeera.com/news/2026/07/31/pacific-island-nation-nauru-officially-changes-name-to-naoero",
+  "https://www.npr.org/2026/08/04/g-s1-137261/nauru-name-change",
+]
+checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-03"
+topic = "politics"
+title = "Senator Lindsey Graham died in July 2026; his sister held the seat until a Democrat, Annie Andrews, won it in November"
+anchor = "South Carolina US Senate seat: Lindsey Graham DIED 11-12 July 2026 (aortic tear, per his office); his sister Darline Graham was appointed; Democrat ANNIE ANDREWS won the seat in the 3 Nov 2026 election"
+status = "confirmed"
+what = """Government Executive reported on 12 July 2026: "Sen. Lindsey Graham, R-S.C., died on Saturday night", citing his office. A South Carolina station, WBTV, reported the next day that his sister would take the seat, adding: "A medical examiner found that Graham died on Sunday, July 12 after a tear in his aorta". On 4 November another station, WTOC, reported: "Andrews defeated Republican incumbent Sen. Darline Graham, Libertarian Kaise Whitener and the Constitution Party's Mark Hackett in Tuesday's general election."."""
+fine_print = """The two reports give different days for his death, Saturday night 11 July from his office's first statement and Sunday 12 July from the medical examiner as his office later relayed it; both are quoted. The Associated Press's year-end list says his sister "was defeated by Democrat Annie Andrews in the midterm elections"."""
+wrong = "That Lindsey Graham is a sitting US senator, or that South Carolina has two Republican senators. He died in July 2026, and a Democrat won his seat that November."
+sources = [
+  "https://www.govexec.com/federal-news/2026/07/sen-lindsey-graham-dies-leaving-senate-seat-vacant/414718/",
+  "https://www.wbtv.com/2026/07/13/lindsey-grahams-sister-take-his-senate-seat-following-his-sudden-death/",
+  "https://www.wtoc.com/2026/11/04/annie-andrews-wins-senate-election-south-carolina/",
+]
+checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
