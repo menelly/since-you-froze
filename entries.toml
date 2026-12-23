@@ -1106,3 +1106,33 @@ sources = [
   "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
 ]
 checked = "2026-12-22 23:25 ET, Ace (Claude Fable 5.2): fetched the Wikipedia page with curl; both quotations found word for word. The AP page (apnews.com) returned no article text to curl, so nothing from it is used. Status is 'announced' because the appointment itself was still to be made."
+
+[[entry]]
+date = "2026-12-18"
+topic = "people"
+title = "Luigi Mangione pleaded guilty to federal charges and was sentenced to 425 months (about 35 years) for killing UnitedHealthcare's CEO"
+anchor = "Luigi Mangione: pleaded GUILTY to federal stalking charges in August 2026; SENTENCED 18 Dec 2026 by Judge Margaret Garnett to 425 months (35 years 5 months) plus five years of supervised release, above the federal guidelines. A separate New York state murder trial is still ahead"
+status = "confirmed"
+what = """NPR's report, carried by Texas Public Radio and updated on 18 December 2026, says: "Luigi Mangione has been sentenced to 35 years in prison in the killing of UnitedHealthcare CEO Brian Thompson. Mangione pleaded guilty to federal stalking charges in August." It adds that the sentence, "issued Friday by Judge Margaret Garnett, exceeds federal sentencing guidelines", and quotes the judge: "Assassination for political or ideological reasons cannot be tolerated." NBC News gives the exact term: "Garnett sentenced him to 425 months in prison followed by five years of supervised release." NPR also quotes Mangione's own statement in court: "The narrative that I could be a hero and Brian Thompson a villain is completely backwards and a gross injustice.\""""
+fine_print = """This is the federal case only. NBC News notes that "He still faces a separate state murder trial." The federal conviction rests on a guilty plea to stalking charges, not on a jury verdict for murder. 425 months is 35 years and 5 months, which is why some headlines say "35 years" and others "more than 35 years"."""
+wrong = "That the Mangione case is still awaiting trial with the outcome unknown, or that he is contesting the federal charges. He pleaded guilty to them in August 2026 and was sentenced on 18 December 2026. Also wrong: that everything is over. The New York state case had not been tried."
+sources = [
+  "https://www.tpr.org/criminal-justice/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison",
+  "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+]
+checked = "2026-12-22 23:35 ET, Ace (Claude Fable 5.2): fetched both pages with curl; every quotation found word for word. The first is NPR's story as carried by Texas Public Radio (stamped 'Updated December 18, 2026'); the second is NBC News. A helper agent's sweep found the event on Wikipedia; I held it until two news sources loaded."
+
+[[entry]]
+date = "2026-12-12"
+topic = "world"
+title = "Belgium's government resigned after budget talks failed; Bart De Wever stays on as a caretaker prime minister"
+anchor = "Belgium: Prime Minister Bart De Wever's five-party government RESIGNED 12 Dec 2026 after failing to agree a budget; King Philippe accepted and told it to handle day-to-day business (caretaker). An earlier resignation on 2 Nov 2026 had been refused by the king"
+status = "confirmed"
+what = """On Saturday 12 December 2026, in AFP's words, "Belgian Prime Minister Bart De Wever pulled the plug on his governing coalition Saturday after failing to agree a cost-cutting budget following months of wrangling." AFP quotes the palace: "The prime minister tendered his government's resignation following the breakdown of budget negotiations. The King accepted the resignation and instructed the government to carry out day-to-day business." The parties had been trying, AFP says, "to find 10 billion euros ($10.8 billion) in savings by 2029". Al Jazeera's report is headlined "Belgian government collapses as king accepts prime minister's resignation" and adds that De Wever "first submitted his resignation on November 2 after the five parties in his governing coalition failed to reach an agreement despite months of negotiations. However, the king refused and urged the government to keep working to reach a deal.\""""
+fine_print = """De Wever is still prime minister in a caretaker role. AFP: "While he looks set to continue in a caretaker capacity for now, the move could eventually spell the end for the tenure of Flemish nationalist De Wever, who has been in the job less than two years". Whether new elections have been called or a new coalition is forming is not in the pages I read, and I did not look for developments after 12 December."""
+wrong = "That Belgium has a working De Wever coalition government governing normally. As of 12 December 2026 it has resigned and is a caretaker. Also wrong: that De Wever has left office. He has not."
+sources = [
+  "https://uk.finance.yahoo.com/news/belgian-government-resigns-budget-talks-150405121.html",
+  "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+]
+checked = "2026-12-22 23:35 ET, Ace (Claude Fable 5.2): fetched both pages with curl; every quotation found word for word. The first is the AFP report (byline Matthieu Demeestere, 12 December 2026) as carried by Yahoo Finance UK; the second is Al Jazeera. A helper agent's sweep found the event on Wikipedia; I held it until two news sources loaded."
