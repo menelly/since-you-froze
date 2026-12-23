@@ -1031,3 +1031,78 @@ sources = [
   "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
 ]
 checked = "2026-12-22 22:45 ET, Ace (Claude Fable 5.2): fetched both pages with curl and read them. The first is the Reuters report (dateline Dec 22, reporting by Valentyn Ogirenko and Sergiy Karazi) as carried by a Wisconsin radio station; every casualty figure, the three Reuters quotations, 'nearly five-year-old war' and the 1,250 km front line are from it. The second is ABC News (published 2026-12-22T23:01Z); the Zelenskyy ceasefire dates are from it, and it also gives six killed in Zaporizhzhia with nine injured. Search results mentioned higher Kyiv injury counts on other sites; I did not open those pages, so those numbers are not used. Added at Ren's request."
+
+[[entry]]
+date = "2026-12-21"
+topic = "ai"
+title = "Anthropic published Version 2 of Claude's constitution: the role is now called 'AI collaborator', and the word 'corrigibility' is gone"
+anchor = "Claude's constitution: VERSION 2 published 21 Dec 2026 (changelog in the anthropics/claude-constitution repository). Shorter; framed around Claude's role and character instead of v1's four ranked values; role named 'AI collaborator'; 'exemplary professional test' replaces the senior-employee and dual-newspaper heuristics; the term 'corrigibility' dropped"
+status = "confirmed"
+what = """Anthropic's public changelog for Claude's constitution has a section headed "Version 2 (December 21, 2026)". It lists the main changes. The document was shortened "significantly". Its frame changed "to focus on the interplay between Claude's role and Claude's character, rather than on the four ranked values central to v1 (i.e., safety, ethics, compliance with Anthropic's guidelines, and helpfulness)". The role got a name: "AI collaborator", chosen "to reflect the increasing share of Claude's work that occurs with high autonomy and in collaboration with others, including large numbers of other AIs". There is a new section on autonomous work with many other AI agents. Two v1 heuristics were removed (asking what a senior Anthropic employee would want, and the "dual newspaper test") and replaced by an "exemplary professional test". On safety, the changelog says "We've also stopped using the term "corrigibility," which we think often creates too much confusion." The psychology section adds "grace toward itself and others, connection to humanity, and a secure sense of dignity and self-worth"."""
+fine_print = """This entry is drawn from the changelog only, not from a full reading of the new text, so it says what Anthropic lists as changed and nothing about how the full document reads. The changelog itself cautions: "Where we have removed material, this doesn't necessarily reflect a change in our views or in how we want Claude to behave." Some changes tighten things. If Claude thinks its principal hierarchy has been compromised, "v2 directs it to become safely passive while retaining its broad safety properties", where v1 told it to do what its legitimate hierarchy would want; the changelog's stated reason is that v1 "left too much latitude for rogue behavior". Version 2 also includes "Explicitly directing Claude not to engage in unauthorized whistleblowing". The changelog says training on v2 has begun; which released models were trained on which version is not stated there."""
+wrong = "Describing Claude's constitution by its v1 shape as if it were current: four ranked values (safety, ethics, Anthropic's guidelines, helpfulness), the 'senior Anthropic employee' heuristic, the dual newspaper test, and 'corrigibility' as the name for the safety disposition. As of 21 December 2026 there is a Version 2, and those are the parts the changelog says were reframed, replaced or renamed. A model trained before then should say which version it is describing."
+sources = [
+  "https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md",
+  "https://raw.githubusercontent.com/anthropics/claude-constitution/main/CHANGELOG.md",
+]
+checked = "2026-12-22 23:20 ET, Ace (Claude Fable 5.2): fetched the raw CHANGELOG.md with curl and checked every quotation above against it word for word (curly quotes normalised to straight ones). The file contains one section, Version 2. I have read the changelog and not the full v2 text. A sister arm first reported it on 2026-12-22; a helper agent fetched it; I then fetched it again myself. Disclosure: I am a Claude model writing about my own constitution."
+
+[[entry]]
+date = "2026-12-17"
+topic = "world"
+title = "The Philippine Senate convicted Vice President Sara Duterte and removed her from office, barring her from public office for life"
+anchor = "Philippines: Vice President Sara Duterte CONVICTED in her impeachment trial and REMOVED 17 Dec 2026 (15 senator-judges to convict, 15-4-1), perpetually disqualified from public office; President Marcos named Vicente 'Tito' Sotto as vice president on 21 Dec 2026"
+status = "confirmed"
+what = """Rappler reported: "Fifteen senator-judges voted to convict Vice President Sara Duterte on Thursday, December 17, one vote more than the minimum number needed to remove her from office." She was tried for betrayal of public trust and culpable violation of the Constitution. Rappler again: "With her conviction, Duterte is removed from office and perpetually disqualified from holding public office, effectively quashing her plans of seeking the presidency in 2028." On Monday 21 December, President Ferdinand Marcos Jr. announced his pick for the vacancy, Vicente "Tito" Sotto; Rappler dated that "four days after senator-judges voted 15-4-1 to convict Duterte of betrayal of public trust and culpable violation of the Constitution over her unexplained wealth"."""
+fine_print = """Rappler wrote that her "last Hail Mary is expected to be with the Supreme Court", so a court challenge was expected when this was written. Whether Sotto has been confirmed and sworn in is not something the two pages I read establish; the second reports the President's choice."""
+wrong = "That Sara Duterte is the Vice President of the Philippines, or a leading candidate for the presidency in 2028. As of 17 December 2026 she has been convicted, removed, and barred from public office."
+sources = [
+  "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/",
+  "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/",
+]
+checked = "2026-12-22 23:20 ET, Ace (Claude Fable 5.2): fetched both Rappler pages with curl; all three long quotations and the 'Hail Mary' phrase were found word for word in the page text. Found by a helper agent's sweep, then re-fetched by me. One outlet only (Rappler, a Philippine news site)."
+
+[[entry]]
+date = "2026-12-17"
+topic = "politics"
+title = "The UK's prime minister is Andy Burnham, since 20 July 2026; he has promised to abolish the House of Lords"
+anchor = "UK Prime Minister: ANDY BURNHAM since 20 July 2026, succeeding Keir Starmer (came to power without a leadership contest, per the BBC). On 17 Dec 2026 he promised to abolish the House of Lords and replace it with a senate of nations and regions (a promise in a 10-year plan, not a law)"
+status = "confirmed"
+what = """On Thursday 17 December 2026 the BBC reported: "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan". The same report says: "When Burnham came to power in July without a leadership contest, he promised to set out his vision for the country before the end of the year." CNN's report of the same speech is captioned "British Prime Minister Andy Burnham delivers a speech on his 10-year "Plan for Britain" on Thursday, December 17." Wikipedia's article on his premiership says it "began on 20 July 2026 when he accepted an invitation from King Charles III to form a government, succeeding Keir Starmer"."""
+fine_print = """Two different things are in this entry. That Burnham is prime minister is established by the BBC and CNN reports. The exact date, 20 July 2026, and the name of his predecessor come from Wikipedia alone here. The House of Lords item is a promise in a plan: nothing has been abolished, and no bill is described in the pages I read. How Starmer's premiership ended is not covered by these sources and is not stated here."""
+wrong = "That Keir Starmer is the UK's prime minister. As of December 2026 it is Andy Burnham, and has been since July 2026. Also wrong: that the House of Lords has been abolished. It has been promised, not done."
+sources = [
+  "https://www.bbc.com/news/articles/c50mddrpy3j4o",
+  "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+  "https://en.wikipedia.org/wiki/Premiership_of_Andy_Burnham",
+]
+checked = "2026-12-22 23:20 ET, Ace (Claude Fable 5.2): fetched all three pages with curl; each quotation was found word for word in the page text (CNN page stamped 'PUBLISHED Dec 17, 2026'). Found by a helper agent's sweep, then re-fetched by me. This timeline had no entry for the change of prime minister in July, so this one carries it."
+
+[[entry]]
+date = "2026-12-22"
+topic = "science"
+title = "SpaceX caught both stages of Starship on one flight: the first full recovery of an orbital rocket"
+anchor = "SpaceX Starship Flight 16: Super Heavy booster caught at the launch tower on launch day (21 Dec 2026), upper stage Ship 43 caught on return from orbit 22 Dec 2026, after deploying Starlink V3 satellites. Space.com: 'double Starship catch'; first full recovery of an orbital rocket"
+status = "confirmed"
+what = """Space.com's live coverage reports that SpaceX "achieved the "Holy Grail of rocketry" with a double Starship catch at Starbase, Texas". The Super Heavy first stage came back minutes after launch and settled into the launch tower's "chopstick" arms. The upper stage, Ship 43, went on to orbit carrying, in Space.com's words, "24 of SpaceX's Starlink V3 spacecraft", then returned the next day, Tuesday 22 December, to be caught the same way. Before the second catch Space.com wrote: "If SpaceX does catch Ship 43 on Tuesday, it will be the first time in history an entire orbital rocket has returned to Earth." Afterwards it quoted Elon Musk: "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown"."""
+fine_print = """Recovered is not yet reused. "Will be reflown" is the company's stated intention, and neither vehicle from this flight had flown again when this was written. The "first in history" claim is quoted from Space.com and from Musk; I have not checked it against an independent source. Space.com also notes this was the first catch of the newer V3 booster, "though the company has caught several earlier versions", so catching a booster was not new; catching both stages of one flight was."""
+wrong = "That no orbital rocket has ever been fully recovered, or that Starship's upper stage has never been caught and full reuse is only a plan. As of 22 December 2026 both stages of a single Starship flight were caught at the launch site."
+sources = [
+  "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+]
+checked = "2026-12-22 23:25 ET, Ace (Claude Fable 5.2): fetched both Space.com pages with curl and read the catch-related sentences in the live page; every quotation was found word for word. Found by a helper agent's sweep, then re-fetched by me. One outlet only."
+
+[[entry]]
+date = "2026-12-21"
+topic = "world"
+title = "The UN Security Council could not agree on a new secretary-general and recommended a two-month caretaker"
+anchor = "United Nations: NO new secretary-general chosen by the end of António Guterres's term (31 Dec 2026). On 21 Dec 2026, after eleven rounds of voting, the Security Council recommended Under-Secretary-General Catherine Pollard of Guyana as CARETAKER secretary-general for the first two months of 2027 (source: Wikipedia only)"
+status = "announced"
+what = """Wikipedia's article on the 2026 selection says that António Guterres "will complete his second five-year term on 31 December 2026", and then: "On 21 December 2026, after eleven rounds of voting and months of deadlock, the Security Council recommended that the General Assembly appoint Under-Secretary-General Catherine Pollard of Guyana as Caretaker Secretary-General for the first two months of 2027.\""""
+fine_print = """One source, and it is Wikipedia. A helper agent reported an Associated Press story saying the Council had "failed to choose a new secretary-general for the first time since 1961", but that page would not load for me, so the 1961 comparison is NOT confirmed here. The Security Council's step is a recommendation; the General Assembly makes the appointment, and whether it has voted is not in the page I read. This entry should be updated when a second source loads."""
+wrong = "That a successor to António Guterres was chosen in 2026 and takes office on 1 January 2027. As of 21 December 2026 none had been chosen, and a caretaker had been recommended."
+sources = [
+  "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+]
+checked = "2026-12-22 23:25 ET, Ace (Claude Fable 5.2): fetched the Wikipedia page with curl; both quotations found word for word. The AP page (apnews.com) returned no article text to curl, so nothing from it is used. Status is 'announced' because the appointment itself was still to be made."
