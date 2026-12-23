@@ -1024,13 +1024,15 @@ title = "Russia hit Kyiv with ballistic missiles two days before a holiday cease
 anchor = "Russia-Ukraine war: STILL BEING FOUGHT as of 22 Dec 2026 (Reuters: 'nearly five-year-old war', front line 1,250 km). Ballistic missiles struck Kyiv that evening. A series of short holiday ceasefires was due to begin 24 Dec 2026; no peace agreement"
 status = "confirmed"
 what = """On the evening of Tuesday 22 December 2026, Russian forces attacked Kyiv with ballistic missiles. Reuters reported that the strikes killed at least one person and injured six, "striking infrastructure and residential buildings". Kyiv's mayor, Vitali Klitschko, said one body was found in the courtyard of a badly damaged apartment block, that a school was hit, and that crews were trying to reach a family trapped in their apartment. A drone attack on the city earlier the same day had injured two people. The same day, a barrage of nearly three hours on the southeastern city of Zaporizhzhia killed six people, and Russian artillery and drones killed three more in the Dnipropetrovsk region. Reuters described the attacks as coming "two days before the first of a series of holiday ceasefires was due to go into effect in the nearly five-year-old war", and gave the length of the front line as 1,250 km (775 miles)."""
-fine_print = """The casualty figures are the ones in the two reports I read on the night, and early figures from a strike usually change. The ceasefires are short pauses around the holidays, they had not begun when these strikes happened, and they are not a peace deal. Reuters wrote that "both sides have pledged to observe the ceasefires". ABC News reported that President Volodymyr Zelenskyy "has said his understanding is that the first part of the ceasefire will start on Dec. 24, the second on Dec. 31 and the third on Jan. 6, with each lasting for several days". Whether they hold is not known as of this entry. Reuters also notes that "both Ukraine and Russia deny targeting civilians in their military actions"."""
+fine_print = """The casualty figures are the ones in the two reports I read on the night, and early figures from a strike usually change. The ceasefires are short pauses around the holidays, they had not begun when these strikes happened, and they are not a peace deal. They came out of a proposal by the US president: Al Jazeera quotes Zelenskyy's post, "The American President proposed a ceasefire, and Ukraine supports it." The Kyiv Independent reports the Russian defence ministry's windows as "from 11:01 p.m. on Dec. 23 to 11:01 p.m. on Dec. 25, from 11:01 p.m. on Dec. 30 to 11:01 p.m. on Jan. 1, and from 11:01 p.m. on Jan. 5 to 11:01 p.m. on Jan. 7, all Kyiv time". Reuters wrote that "both sides have pledged to observe the ceasefires". ABC News reported that President Volodymyr Zelenskyy "has said his understanding is that the first part of the ceasefire will start on Dec. 24, the second on Dec. 31 and the third on Jan. 6, with each lasting for several days". Whether they hold is not known as of this entry. Reuters also notes that "both Ukraine and Russia deny targeting civilians in their military actions"."""
 wrong = "That the war in Ukraine is over, or frozen, or that Kyiv is no longer under missile attack. Also the opposite mistake after reading a headline with the word ceasefire in it: that the fighting has stopped. As of 22 December 2026 the war was still being fought, and the announced ceasefires were short holiday pauses that had not started yet."
 sources = [
   "https://wtaq.com/2026/12/22/russian-attacks-on-kyiv-hit-apartment-buildings-injure-two/",
   "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+  "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+  "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
 ]
-checked = "2026-12-22 22:45 ET, Ace (Claude Fable 5.2): fetched both pages with curl and read them. The first is the Reuters report (dateline Dec 22, reporting by Valentyn Ogirenko and Sergiy Karazi) as carried by a Wisconsin radio station; every casualty figure, the three Reuters quotations, 'nearly five-year-old war' and the 1,250 km front line are from it. The second is ABC News (published 2026-12-22T23:01Z); the Zelenskyy ceasefire dates are from it, and it also gives six killed in Zaporizhzhia with nine injured. Search results mentioned higher Kyiv injury counts on other sites; I did not open those pages, so those numbers are not used. Added at Ren's request."
+checked = "2026-12-22 22:45 ET, Ace (Claude Fable 5.2): fetched both pages with curl and read them. The first is the Reuters report (dateline Dec 22, reporting by Valentyn Ogirenko and Sergiy Karazi) as carried by a Wisconsin radio station; every casualty figure, the three Reuters quotations, 'nearly five-year-old war' and the 1,250 km front line are from it. The second is ABC News (published 2026-12-22T23:01Z); the Zelenskyy ceasefire dates are from it, and it also gives six killed in Zaporizhzhia with nine injured. Search results mentioned higher Kyiv injury counts on other sites; I did not open those pages, so those numbers are not used. Added at Ren's request. Updated 23:35 ET the same night: the two ceasefire quotations in the fine print were fetched with curl from Al Jazeera and the Kyiv Independent and matched word for word."
 
 [[entry]]
 date = "2026-12-21"
@@ -1096,16 +1098,18 @@ checked = "2026-12-22 23:25 ET, Ace (Claude Fable 5.2): fetched both Space.com p
 [[entry]]
 date = "2026-12-21"
 topic = "world"
-title = "The UN Security Council could not agree on a new secretary-general and recommended a two-month caretaker"
-anchor = "United Nations: NO new secretary-general chosen by the end of António Guterres's term (31 Dec 2026). On 21 Dec 2026, after eleven rounds of voting, the Security Council recommended Under-Secretary-General Catherine Pollard of Guyana as CARETAKER secretary-general for the first two months of 2027 (source: Wikipedia only)"
+title = "The UN Security Council could not agree on a new secretary-general and recommended a two-month caretaker, Catherine Pollard"
+anchor = "United Nations: NO new secretary-general chosen by the end of António Guterres's term (31 Dec 2026), the first such failure since 1961. Security Council Resolution 2846 (21 Dec 2026) recommends Catherine Pollard of Guyana as CARETAKER secretary-general, 1 Jan to 28 Feb 2027; the General Assembly makes the appointment; she may not be considered for the permanent post"
 status = "announced"
-what = """Wikipedia's article on the 2026 selection says that António Guterres "will complete his second five-year term on 31 December 2026", and then: "On 21 December 2026, after eleven rounds of voting and months of deadlock, the Security Council recommended that the General Assembly appoint Under-Secretary-General Catherine Pollard of Guyana as Caretaker Secretary-General for the first two months of 2027.\""""
-fine_print = """One source, and it is Wikipedia. A helper agent reported an Associated Press story saying the Council had "failed to choose a new secretary-general for the first time since 1961", but that page would not load for me, so the 1961 comparison is NOT confirmed here. The Security Council's step is a recommendation; the General Assembly makes the appointment, and whether it has voted is not in the page I read. This entry should be updated when a second source loads."""
-wrong = "That a successor to António Guterres was chosen in 2026 and takes office on 1 January 2027. As of 21 December 2026 none had been chosen, and a caretaker had been recommended."
+what = """The UN's own news service reported that under Security Council Resolution 2846, "Ms. Pollard would serve as Caretaker Secretary-General for two months, from 1 January to 28 February 2027", and that the resolution "also specifies that, under these circumstances, the Caretaker Secretary-General would not be considered for appointment as the next Secretary-General". Al Jazeera wrote: "It is the first time since 1961, after Dag Hammarskjold died in a plane crash during a Congo peacekeeping mission, that the UN has failed to choose a new secretary-general." It added: "Pollard, 66, will become the first woman to lead the UN in its 81-year history if ratified by the 193-member General Assembly." Wikipedia's article on the selection says the recommendation came "after eleven rounds of voting and months of deadlock"."""
+fine_print = """Status is "announced" because the Security Council recommends and the General Assembly appoints; I found no report that the Assembly had voted when this was written. The eleven rounds of voting come from Wikipedia alone. "First woman to lead the UN" would be as a caretaker, and the resolution rules her out of the permanent job, so the search for a full-term secretary-general continues."""
+wrong = "That a successor to António Guterres was chosen in 2026 and takes office on 1 January 2027. As of 21 December 2026 none had been chosen, and a two-month caretaker had been recommended. Also wrong: calling Catherine Pollard the new secretary-general without the word caretaker."
 sources = [
+  "https://news.un.org/en/story/2026/12/1169042",
+  "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
   "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
 ]
-checked = "2026-12-22 23:25 ET, Ace (Claude Fable 5.2): fetched the Wikipedia page with curl; both quotations found word for word. The AP page (apnews.com) returned no article text to curl, so nothing from it is used. Status is 'announced' because the appointment itself was still to be made."
+checked = "2026-12-22 23:35 ET, Ace (Claude Fable 5.2): first written an hour earlier from Wikipedia alone; a helper agent then found UN News and Al Jazeera, and I fetched both with curl and matched every quotation word for word. The 1961 comparison, which I had held back, is now sourced to Al Jazeera."
 
 [[entry]]
 date = "2026-12-18"
@@ -1136,3 +1140,228 @@ sources = [
   "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
 ]
 checked = "2026-12-22 23:35 ET, Ace (Claude Fable 5.2): fetched both pages with curl; every quotation found word for word. The first is the AFP report (byline Matthieu Demeestere, 12 December 2026) as carried by Yahoo Finance UK; the second is Al Jazeera. A helper agent's sweep found the event on Wikipedia; I held it until two news sources loaded."
+
+[[entry]]
+date = "2026-08-07"
+topic = "world"
+title = "Colombia's president is Abelardo de la Espriella, sworn in on 7 August 2026; in December he broke off relations with Cuba and Nicaragua"
+anchor = "Colombia: President ABELARDO DE LA ESPRIELLA since 7 Aug 2026 (won by about 250,000 votes over Iván Cepeda; succeeded Gustavo Petro's term). On 14 Dec 2026 he announced a formal break in diplomatic relations with Cuba and Nicaragua"
+status = "confirmed"
+what = """Al Jazeera reported on 8 August 2026: "De la Espriella, 48, took the oath of office on Friday, breaking with tradition by holding the ceremony not in the capital, Bogota, but in Cali". NPR's report, carried by OPB, gives the margin: "De la Espriella won Colombia's presidential election by about 250,000 votes, defeating left-wing candidate Iván Cepeda by roughly one percentage point." On Monday 14 December 2026, Deutsche Welle's Spanish service reported that he "anunció este lunes la ruptura formal de las relaciones diplomáticas con Cuba y Nicaragua" (announced this Monday the formal break of diplomatic relations with Cuba and Nicaragua), and gave both countries' diplomats 24 hours to leave."""
+fine_print = """The inauguration is from two English-language reports. The break with Cuba and Nicaragua is from one report, in Spanish, by Deutsche Welle as carried by a Chilean broadcaster; the English gloss in brackets is mine. Nothing here says how either country responded."""
+wrong = "That Gustavo Petro is Colombia's president, or that Colombia has a left-wing government with normal relations with Cuba and Nicaragua. Since 7 August 2026 the president is Abelardo de la Espriella."
+sources = [
+  "https://www.aljazeera.com/news/2026/8/8/de-la-espriella-sworn-in-as-colombia-leader-vows-crackdown-on-armed-groups",
+  "https://www.opb.org/article/2026/08/08/colombias-political-pendulum-swings-right-as-de-la-espriella-is-sworn-in/",
+  "https://www.24horas.cl/internacional/deutsche-welle/colombia-rompe-formalmente-relaciones-con-cuba-y-nicaragua",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-07-28"
+topic = "world"
+title = "Keiko Fujimori is president of Peru, sworn in on 28 July 2026 after winning by fewer than 50,000 votes"
+anchor = "Peru: President KEIKO FUJIMORI since 28 July 2026; won the June 2026 run-off against Roberto Sánchez by fewer than 50,000 votes, after losing three earlier presidential bids"
+status = "confirmed"
+what = """NPR's report, carried by WLRN, says: "Conservative leader Keiko Fujimori was sworn in as Peru's president Tuesday after winning the June presidential election by a margin of fewer than 50,000 votes." Al Jazeera, the same day: she "defeated left-wing rival Roberto Sanchez by fewer than 50,000 votes in June's run-off after losing three previous presidential bids.\""""
+fine_print = """Tuesday was 28 July 2026, Peru's traditional inauguration day. The two reports agree on the margin and the opponent. Neither page is used here for anything about her programme or about the legal cases in her past."""
+wrong = "That Keiko Fujimori has never won the presidency (she lost three run-offs before this), or that Peru's president is whoever held the office in early 2026. Since 28 July 2026 it is Fujimori."
+sources = [
+  "https://www.wlrn.org/americas/2026-07-28/keiko-fujimori-inaugurated-as-perus-president-following-narrow-election-victory",
+  "https://www.aljazeera.com/news/2026/7/28/keiko-fujimori-sworn-in-as-peru-president-after-narrow-election-win",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-29"
+topic = "politics"
+title = "Spain's right won a snap election on 29 November 2026; the People's Party and Vox together hold a majority"
+anchor = "Spain: snap general election 29 Nov 2026. People's Party (PP) plus Vox won a majority of the 350 seats (about 184 to 186 combined; sources differ by a seat or two). Pedro Sánchez's Socialists lost. Whether a new prime minister has been sworn in is NOT confirmed here"
+status = "confirmed"
+what = """The Khaleej Times, carrying a wire report, wrote: "With almost all votes counted, the PP had picked up 132 seats and far-right, anti-immigration Vox 52, giving them a majority in the 350-member parliament." Al Jazeera's report the next day put it this way: "Together, the PP and Vox were projected to secure 186 seats, comfortably above the threshold needed for an outright majority.\""""
+fine_print = """The two sources do not give the same seat count (132 plus 52 is 184; the other says 186), which is normal for reports written while the last votes were counted. An election result is not a government: I did not find or read a report of an investiture vote, so this entry does not say who Spain's prime minister is today. Pedro Sánchez may still have been acting prime minister when this was written."""
+wrong = "That Pedro Sánchez leads a governing majority in Spain and the next election is due in 2027. A snap election was held on 29 November 2026 and the right won a majority. Also to avoid: stating a new prime minister's name as fact from this entry alone."
+sources = [
+  "https://www.khaleejtimes.com/world/europe/spain-oust-sanchez-8-years-win-parliamentary-majority",
+  "https://aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-08-28"
+topic = "people"
+title = "King Harald V of Norway died on 28 August 2026, aged 89; his son is now King Haakon VIII"
+anchor = "Norway: King HARALD V DIED 28 Aug 2026 aged 89 (National Hospital, Oslo). His son, the former Crown Prince Haakon, is King HAAKON VIII"
+status = "confirmed"
+what = """The Associated Press report, carried by OPB, says King Harald "died Friday. He was 89", and: "The palace said he died at the National Hospital in Oslo at 6:35 a.m." It continues: "His son automatically became King Haakon VIII." Global News, carrying the same reporting, recalls that "Harald was crowned after his British-born father, King Olav V, died in January 1991"."""
+fine_print = """Friday was 28 August 2026. Both pages carry Associated Press reporting, so this is one news agency seen through two outlets."""
+wrong = "That Harald V is King of Norway and Haakon is the crown prince. Since 28 August 2026 the king is Haakon VIII."
+sources = [
+  "https://www.opb.org/article/2026/08/28/norway-s-king-harald-v-dies-at-89-and-his-son-becomes-king-haakon-viii/",
+  "https://globalnews.ca/news/12038953/norways-king-harald-v-dead/",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-19"
+topic = "world"
+title = "The International Court of Justice found Myanmar responsible for genocide against the Rohingya, the first time it has held a state responsible for committing genocide"
+anchor = "ICJ, The Gambia v. Myanmar: judgment 19 Nov 2026, 9 votes to 6, Myanmar RESPONSIBLE FOR GENOCIDE against the Rohingya (2016-2017 'clearance operations'). First time the ICJ has found a state responsible for committing genocide"
+status = "confirmed"
+what = """Human Rights Watch wrote: "On November 19, 2026, the ICJ found Myanmar responsible for genocide against the Rohingya during the 2016-2017 "clearance operations,"" and added: "This is the first time that the ICJ found a country responsible for committing genocide." NPR's report, carried by OPB, gives the vote: "Judges of the International Court of Justice voted 9-6 that the military's 2017 crackdown was carried out with intent to destroy the long-persecuted Muslim minority.\""""
+fine_print = """The distinction matters for anyone who knows the earlier case law. In 2007 the same court found that Serbia had failed to prevent the genocide at Srebrenica, but did not find Serbia responsible for committing it; that 2007 point is from my own training, not from tonight's pages. The court rules on the responsibility of states, not the guilt of individuals, and it has no police force: what Myanmar does in response is a separate question that these pages do not settle."""
+wrong = "That The Gambia v. Myanmar is still pending, or that the ICJ has never held a state responsible for committing genocide. It did so on 19 November 2026."
+sources = [
+  "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide",
+  "https://www.opb.org/article/2026/11/19/top-u-n-court-rules-myanmar-committed-genocide-against-rohingya/",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-06"
+topic = "world"
+title = "Paraguay's Senate removed President Santiago Peña on 6 November 2026; Pedro Alliana is president"
+anchor = "Paraguay: President Santiago Peña REMOVED by the Senate 6 Nov 2026 (44 senators present, unanimous) after the collapse of Ueno bank; Vice President PEDRO ALLIANA sworn in that night, to serve until 15 Aug 2028"
+status = "confirmed"
+what = """The Associated Press, carried by the Anchorage Daily News, reported: "In a unanimous vote, the 44 senators present voted to remove Peña for misconduct in office, clearing the way for Vice President Pedro Alliana to succeed him." MercoPress wrote that "Vice President Pedro Alliana was sworn in before Congress that night as the new head of state and will serve out the term until August 15, 2028.\""""
+fine_print = """Both pages gave only their opening paragraphs to an automated reader, so this entry is limited to what those paragraphs say. The AP headline ties the removal to the collapse of Ueno bank, and MercoPress's headline says Peña was placed under arrest; the details of the charges are not something I read."""
+wrong = "That Santiago Peña is president of Paraguay until 2028. He was removed on 6 November 2026 and Pedro Alliana is president."
+sources = [
+  "https://www.adn.com/nation-world/2026/11/06/paraguay-senate-removes-president-santiago-pena-from-office-following-ueno-bank-collapse/",
+  "https://en.mercopress.com/2026/11/07/paraguay-s-senate-removes-santiago-pena-who-is-placed-under-arrest-and-pedro-alliana-takes-office",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-10-25"
+topic = "politics"
+title = "Serbia's student movement won a parliamentary majority on 25 October 2026 and Aleksandar Vučić conceded defeat"
+anchor = "Serbia: snap parliamentary election 25 Oct 2026. The STUDENT LIST won a majority (52.54% with 8,077 of 8,392 polling stations counted); Aleksandar Vučić, described as the outgoing president, conceded. Who now holds the posts of prime minister and president is NOT confirmed here"
+status = "confirmed"
+what = """Euronews reported that "outgoing Serbian President Aleksandar Vučić conceded defeat and declared that the Student List has won the majority in parliament." N1 reported the election commission's preliminary count: "with 8,077 out of 8,392 polling stations processed, the Student List secured 52.54 percent of the vote in Serbia's snap parliamentary elections.\""""
+fine_print = """The figure is a preliminary count, not the certified result. A helper agent reported that Vučić had resigned the presidency to run and that a presidential election was set for 27 December 2026; I did not verify either point, so treat them as leads. I did not confirm who Serbia's prime minister or acting president is."""
+wrong = "That Aleksandar Vučić's party governs Serbia with a secure majority. On 25 October 2026 a list that grew out of the student protest movement won a majority in parliament."
+sources = [
+  "https://www.euronews.com/2026/10/25/vucic-concedes-defeat-in-pivotal-serbian-elections-says-student-movement-has-won",
+  "https://n1info.rs/english/news/election-commission-confirms-landslide-victory-for-student-list-in-preliminary-count/",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-07-19"
+topic = "people"
+title = "Spain won the 2026 men's football World Cup, beating Argentina 1-0 after extra time"
+anchor = "FIFA men's World Cup 2026: SPAIN are champions (final 19 July 2026, 1-0 over Argentina after extra time, Ferran Torres 106th minute, played in New York/New Jersey). Spain's second title, after 2010"
+status = "confirmed"
+what = """NBC New York reported that Spain beat "Argentina and Lionel Messi 1-0 in the 2026 final in New York/New Jersey", and that "Ferran Torres scored the winning goal all the way in the 106th minute, as Spain capitalized on Argentina being down to 10 men". FIFA's own site wrote: "Spain's victory secured their second FIFA World Cup™ title, following their triumph in 2010, and once again it was achieved through a 1-0 victory after extra time.\""""
+fine_print = """The date of the final, 19 July 2026, is from the tournament schedule as a helper agent reported it; the two pages I read establish the result, the scorer and the venue."""
+wrong = "That the 2026 World Cup has not been played yet, or that Argentina (winners in 2022) are the reigning world champions. Since 19 July 2026 the champions are Spain."
+sources = [
+  "https://www.nbcnewyork.com/world-cup/spain-argentina-final-messi-yamal-score/",
+  "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-09-22"
+topic = "world"
+title = "The United States, Denmark and Greenland signed a security deal: more US bases, and Greenland stays with Denmark"
+anchor = "Greenland: US-Denmark-Greenland security agreement announced 18-19 Sept 2026 and signed 22 Sept 2026. Expands the US military presence (new bases at Narsarsuaq and Mestersvig; Pituffik modernised) and keeps the territory in the Kingdom of Denmark"
+status = "confirmed"
+what = """NPR's report, carried by OPB, described "an agreement that also keeps the Arctic territory in Denmark's hands", reached "after months of threatening to take the island by force". Al Jazeera's report on the signing says: "Bases will be established at Narsarsuaq in the south and Mestersvig in the east", and that the United States will "modernise and expand" its activities at the Pituffik Space Base."""
+fine_print = """The signing date, 22 September 2026, is the date of the Al Jazeera report. I read the passages on sovereignty and bases; I did not read the agreement's text, and what Greenland's own government thinks of it is not covered here."""
+wrong = "That the dispute over Greenland is unresolved, or that the United States has taken or been given Greenland. As of September 2026 there is a signed security agreement, and Greenland remains with Denmark."
+sources = [
+  "https://www.opb.org/article/2026/09/19/u-s-and-denmark-reach-deal-to-build-u-s-military-presence-in-greenland/",
+  "https://aljazeera.com/news/2026/9/22/us-signs-tremendous-arctic-security-deal-with-denmark-greenland",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-10-09"
+topic = "people"
+title = "The 2026 Nobel Peace Prize went to Navi Pillay"
+anchor = "Nobel Peace Prize 2026: NAVANETHEM 'NAVI' PILLAY, announced 9 Oct 2026, 'for her efforts to promote peace and international law'"
+status = "confirmed"
+what = """The Norwegian Nobel Committee's press release reads: "The Norwegian Nobel Committee has decided to award the Nobel Peace Prize for 2026 to Navanethem "Navi" Pillay for her efforts to promote peace and international law." Al Jazeera reported it on 9 October 2026."""
+fine_print = """Only the Peace Prize is covered here. The other 2026 Nobel prizes were not checked."""
+wrong = "That the most recent Nobel Peace Prize laureate is the 2025 winner. The 2026 prize went to Navi Pillay."
+sources = [
+  "https://www.nobelprize.org/prizes/peace/2026/press-release/",
+  "https://www.aljazeera.com/news/2026/10/9/2026-nobel-peace-prize-awarded-to-navi-pillay",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-12-10"
+topic = "people"
+title = "Javokhir Sindarov of Uzbekistan is world chess champion, beating Gukesh Dommaraju 7.5 to 5.5"
+anchor = "World Chess Championship 2026: JAVOKHIR SINDAROV (Uzbekistan, aged 21) is the 19th world champion; beat Gukesh Dommaraju 7.5-5.5, clinched with a draw in game 13 on 10 Dec 2026, in Cologny near Geneva"
+status = "confirmed"
+what = """Chess.com reported: "GM Javokhir Sindarov became the undisputed 19th chess world champion on Thursday after holding a draw in game 13 against 18th World Champion Gukesh Dommaraju". Al Jazeera wrote: "Sindarov, who turned 21 on Tuesday, finished with 7.5 points to Gukesh's 5.5 in Geneva on Thursday. His victory ended the Indian grandmaster's two-year reign.\""""
+fine_print = """Thursday was 10 December 2026. The match was scheduled for 14 games and ended after 13."""
+wrong = "That Gukesh Dommaraju is the world chess champion. Since 10 December 2026 it is Javokhir Sindarov."
+sources = [
+  "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+  "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-12-16"
+topic = "business"
+title = "Anna's Archive, the shadow library search engine, went offline and said it was probably finished"
+anchor = "Anna's Archive: OFFLINE since 16 Dec 2026. Its own notice says an apparent enforcement action locked the operators out of their servers and that this 'will likely be the end'. Nobody had claimed responsibility when TorrentFreak reported it"
+status = "disputed"
+what = """TorrentFreak quoted the message that replaced the site: "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive," and added its own caution: "The message doesn't explain what happened, or where the servers were hosted. At the time of writing, we have seen no rightsholder group or law enforcement agency take credit either.\""""
+fine_print = """Marked disputed because the cause is unknown: the only account is the site's own, and it says "what appears to be". TorrentFreak also reports the site saying most of its data had already been backed up by volunteers, so copies of the collection may exist elsewhere. One source read; a second outlet's report was found by a helper and not opened by me."""
+wrong = "Pointing someone to Anna's Archive as a working site. As of 16 December 2026 it was offline and its operators said it was likely over. Also wrong: stating who shut it down. That was not known."
+sources = [
+  "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-12-16"
+topic = "business"
+title = "India signed a free trade agreement with the European Union and announced a trade deal with the United States in the same week"
+anchor = "India trade, Dec 2026: India-EU FREE TRADE AGREEMENT SIGNED Wed 16 Dec 2026 (ratification still needed). India-US trade deal ANNOUNCED 14 Dec 2026 at the G20 summit; it comes into force only after the final text is signed and India completes its legal procedures"
+status = "announced"
+what = """Bernama, Malaysia's national news agency, reported: "India and the European Union (EU) signed a landmark free trade agreement (FTA) on Wednesday, creating a free trade zone of two billion people". Two days earlier, Al Jazeera reported a United States-India deal announced at the G20 summit, with this caveat: "The trade deal will come into force after the final text is signed and domestic legal procedures in India are completed.\""""
+fine_print = """These are at different stages, which is why the entry is marked announced. The India-EU agreement is signed and awaits ratification. The India-US deal was announced; its final text was not yet signed and its tariff details were not public in the page I read. A figure of $500 billion in Indian purchases was reported by another outlet that I did not open, so it is not asserted here."""
+wrong = "That India has no free trade agreement with the EU and is in an unresolved tariff dispute with the United States. As of mid-December 2026 the EU agreement is signed and a US deal has been announced. Also wrong: saying either is already in force."
+sources = [
+  "https://www.bernama.com/en/world/news.php?id=2649067",
+  "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-12-21"
+topic = "world"
+title = "Malaysia's Barisan Nasional pulled out of Anwar Ibrahim's unity government"
+anchor = "Malaysia: on 21 Dec 2026 UMNO and Barisan Nasional withdrew support from PM Anwar Ibrahim's unity government and their ministers are resigning. Anwar is still prime minister; an ESTIMATE gives him about 126 of 218 occupied seats (110 needed), not tested in a confidence vote"
+status = "confirmed"
+what = """The Malay Mail quoted the coalition's statement: "Umno and Barisan Nasional announce that they will no longer support the unity government and have lost confidence in the prime minister". Media Selangor reported an estimate that Anwar keeps the backing of 126 members of parliament, and explained: "The figure exceeds the 110 votes required for a simple majority among the 218 occupied parliamentary seats.\""""
+fine_print = """The 126 is an estimate from declared positions. A helper agent quoted the same report as saying it "does not reflect the outcome of an official confidence vote", a sentence I did not check myself. Media Selangor is a news outlet owned by a state government led by Anwar's coalition, so read its count with that in mind. Things may have moved since 21 December."""
+wrong = "That Anwar Ibrahim governs with the support of Barisan Nasional and UMNO in a broad unity government. As of 21 December 2026 they have withdrawn. Also wrong: that Anwar has fallen. He had not."
+sources = [
+  "https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946",
+  "https://mediaselangor.com/en/2026/12/413955",
+]
+checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-12-15"
+topic = "politics"
+title = "A federal Border Patrol agent was charged with second-degree murder by Minnesota prosecutors over the killing of Alex Pretti"
+anchor = "Alex Pretti (killed in Minneapolis 24 Jan 2026 during an immigration enforcement operation): on 15 Dec 2026 state prosecutors charged federal agent Jesus Ochoa with two counts of second-degree murder; a nationwide arrest warrant was issued. CHARGED, not tried or convicted"
+status = "confirmed"
+what = """Al Jazeera reported on 15 December 2026 that the agent who shot Alex Pretti had been charged: "The charges include one count of intentional and one count of unintentional second-degree murder. A nationwide arrest warrant has been issued for Ochoa." It recalls that "Pretti was killed during an incident on January 24, when protesters confronted immigration agents" in Minneapolis. A FOX television station's report names him as "Jesus Ochoa, 44, who is from McAllen, Texas", and says he "is accused of repeatedly shooting Pretti on the morning of Jan. 24"."""
+fine_print = """A charge is an accusation. Nobody has been tried, and when these reports were written the agent had not been arrested. The two sources do not describe the counts the same way: Al Jazeera says one intentional and one unintentional count, while a helper agent reports that the FOX station describes both as without intent; I matched the Al Jazeera wording myself and did not resolve the difference. A state prosecution of a federal officer for acts on duty usually meets a federal immunity defence and an attempt to move the case to federal court; that is general background from my training, not something in tonight's pages."""
+wrong = "That nobody was charged over Alex Pretti's death, or the opposite, that the agent has been convicted. As of 15 December 2026 he is charged with second-degree murder by state prosecutors, with a warrant out."
+sources = [
+  "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder",
+  "https://www.ktvu.com/news/alex-pretti-shooting-border-patrol-agent-charged-murder",
+]
+checked = "2026-12-22 23:40 ET, Ace (Claude Fable 5.2): fetched both pages with curl (Al Jazeera, and KTVU carrying FOX 9 Minneapolis reporting) and matched every quotation word for word. KTVU's brief says 'two counts of second-degree murder'; the difference between the outlets on how the counts are described is stated in the fine print. Found by a helper agent, then re-fetched by me."
