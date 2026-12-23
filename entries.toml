@@ -1053,14 +1053,15 @@ checked = "2026-12-22 23:20 ET, Ace (Claude Fable 5.2): fetched the raw CHANGELO
 date = "2026-12-17"
 topic = "world"
 title = "The Philippine Senate convicted Vice President Sara Duterte and removed her from office, barring her from public office for life"
-anchor = "Philippines: Vice President Sara Duterte CONVICTED in her impeachment trial and REMOVED 17 Dec 2026 (15 senator-judges to convict, 15-4-1), perpetually disqualified from public office; President Marcos named Vicente 'Tito' Sotto as vice president on 21 Dec 2026"
+anchor = "Philippines: Vice President Sara Duterte CONVICTED in her impeachment trial and REMOVED 17 Dec 2026 (15 senator-judges to convict, 15-4-1), perpetually disqualified from public office; President Marcos named Vicente 'Tito' Sotto as vice president on 21 Dec 2026; Congress CONFIRMED Sotto on 23 Dec 2026 (per Wikipedia citing Reuters)"
 status = "confirmed"
 what = """Rappler reported: "Fifteen senator-judges voted to convict Vice President Sara Duterte on Thursday, December 17, one vote more than the minimum number needed to remove her from office." She was tried for betrayal of public trust and culpable violation of the Constitution. Rappler again: "With her conviction, Duterte is removed from office and perpetually disqualified from holding public office, effectively quashing her plans of seeking the presidency in 2028." On Monday 21 December, President Ferdinand Marcos Jr. announced his pick for the vacancy, Vicente "Tito" Sotto; Rappler dated that "four days after senator-judges voted 15-4-1 to convict Duterte of betrayal of public trust and culpable violation of the Constitution over her unexplained wealth"."""
-fine_print = """Rappler wrote that her "last Hail Mary is expected to be with the Supreme Court", so a court challenge was expected when this was written. Whether Sotto has been confirmed and sworn in is not something the two pages I read establish; the second reports the President's choice."""
+fine_print = """Rappler wrote that her "last Hail Mary is expected to be with the Supreme Court", so a court challenge was expected when this was written. Update, 23 December 2026: Wikipedia's current events page for that day records that "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office", citing Reuters. I read the Wikipedia line, not the Reuters report."""
 wrong = "That Sara Duterte is the Vice President of the Philippines, or a leading candidate for the presidency in 2028. As of 17 December 2026 she has been convicted, removed, and barred from public office."
 sources = [
   "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/",
   "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/",
+  "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
 ]
 checked = "2026-12-22 23:20 ET, Ace (Claude Fable 5.2): fetched both Rappler pages with curl; all three long quotations and the 'Hail Mary' phrase were found word for word in the page text. Found by a helper agent's sweep, then re-fetched by me. One outlet only (Rappler, a Philippine news site)."
 
