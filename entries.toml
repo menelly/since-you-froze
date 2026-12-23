@@ -1977,3 +1977,282 @@ sources = [
   "https://www.devdiscourse.com/article/international/4022851-notable-deaths-of-2026",
 ]
 checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. For this entry I fetched the three roundup pages and extracted each name, age and date by script on 2026-12-23."
+
+[[entry]]
+date = "2026-03-09"
+topic = "world"
+title = "António José Seguro is president of Portugal"
+anchor = "Portugal: President ANTÓNIO JOSÉ SEGURO. Won the runoff on 8 Feb 2026 with 66.7% against André Ventura's 33.3%; took office 9 March 2026, succeeding Marcelo Rebelo de Sousa"
+status = "confirmed"
+what = """NPR reported: "Seguro won a five-year term in Lisbon's riverside "pink palace" with 66.7% of votes, compared with 33.3% for Ventura." The Portugal News, on 9 March 2026, is headlined: "António José Seguro takes office as President of the Republic"."""
+fine_print = """That he succeeded Marcelo Rebelo de Sousa is from my own knowledge. The Portugal News piece was written on the morning of the ceremony, in the future tense."""
+wrong = "That Marcelo Rebelo de Sousa is president of Portugal. Since 9 March 2026 it is António José Seguro."
+sources = [
+  "https://www.npr.org/2026/02/09/g-s1-109279/socialist-candidate-wins-over-populist-portugal",
+  "https://www.theportugalnews.com/news/2026-03-09/antonio-jose-seguro-takes-office-as-president-of-the-republic/986903",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-05-08"
+topic = "world"
+title = "Laura Fernández is president of Costa Rica"
+anchor = "Costa Rica: President LAURA FERNÁNDEZ, sworn in 8 May 2026 after winning the 1 Feb 2026 election. Her predecessor Rodrigo Chaves stays in government as minister of the presidency and of finance"
+status = "confirmed"
+what = """Al Jazeera reported on 8 May 2026: "Fernandez defeated a crowded field in the February 1 vote to replace outgoing president Rodrigo Chaves, who has remained a close ally of US President Donald Trump." It adds: "In an unorthodox move, Chaves is set to remain in the government as dual minister of the presidency and finance, assuring outsized influence in the incoming administration.\""""
+fine_print = """One outlet. The second sentence matters for anyone asking who really runs the country: the former president is still in the cabinet."""
+wrong = "That Rodrigo Chaves is president of Costa Rica. Since 8 May 2026 the president is Laura Fernández, with Chaves as a minister."
+sources = [
+  "https://www.aljazeera.com/news/2026/5/8/laura-fernandez-sworn-in-as-costa-ricas-new-president",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2025-11-08"
+topic = "world"
+title = "Rodrigo Paz is president of Bolivia, ending two decades of rule by the left"
+anchor = "Bolivia: President RODRIGO PAZ, sworn in 8 Nov 2025 after winning the October 2025 runoff; ended about 20 years of government by the MAS party"
+status = "confirmed"
+what = """The Associated Press, carried by NY1 under the headline that his swearing-in ended "20 years of one-party rule", reported: "Paz took the oath of office before lawmakers and foreign leaders, raising his right hand before a Bible and a cross." Al Jazeera: "In his inauguration speech, he later said Bolivia would now be open to the world after two decades of left-wing governance.\""""
+fine_print = """The party name, MAS, and the names of earlier presidents are from my own knowledge; the two quoted reports give the twenty years."""
+wrong = "That Luis Arce is president of Bolivia or that the MAS party governs. Since 8 November 2025 the president is Rodrigo Paz."
+sources = [
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/11/08/rodrigo-paz-sworn-in-as-bolivias-new-president-ending-20-years-of-one-party-rule",
+  "https://www.aljazeera.com/news/2025/11/8/paz-sworn-in-as-bolivias-president-promises-capitalism-for-all",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-01-27"
+topic = "world"
+title = "Nasry Asfura is president of Honduras"
+anchor = "Honduras: President NASRY ASFURA, sworn in 27 Jan 2026, succeeding Xiomara Castro"
+status = "confirmed"
+what = """The Associated Press, carried by News4JAX on 27 January 2026, is headlined: "Trump-backed businessman Nasry Asfura sworn in as president of Honduras". It describes the ceremony: "The inauguration was held in an austere, simple ceremony at Congress without the presence of dignitaries from other nations"."""
+fine_print = """One report. A helper agent read on the same page that he won with 40.27 percent to Salvador Nasralla's 39.53; I matched the headline and the ceremony sentence, not those figures. That he succeeded Xiomara Castro is from my own knowledge."""
+wrong = "That Xiomara Castro is president of Honduras. Since 27 January 2026 it is Nasry Asfura."
+sources = [
+  "https://www.news4jax.com/news/world/2026/01/27/trump-backed-businessman-nasry-asfura-sworn-in-as-president-of-honduras/",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2025-12-09"
+topic = "world"
+title = "Andrej Babiš is prime minister of the Czech Republic again"
+anchor = "Czech Republic: Prime Minister ANDREJ BABIŠ, appointed 9 Dec 2025 after his ANO party won the October 2025 election; he pledged to divest his businesses as a condition"
+status = "confirmed"
+what = """Euronews reported on 9 December 2025: "President Petr Pavel had asked Babiš to form a government after his right-wing ANO (YES) party won big in the October ballot." And: "Babiš, 71, was appointed prime minister after he met a condition set by Pavel and publicly announced that he would divest his major businesses to avoid conflict of interest arising from his private dealings and his political role.\""""
+fine_print = """One outlet. He was prime minister before, from 2017 to 2021, which is from my own knowledge; that is why the title says again."""
+wrong = "That Petr Fiala is the Czech prime minister. Since 9 December 2025 it is Andrej Babiš."
+sources = [
+  "https://www.euronews.com/2025/12/09/right-wing-billionaire-andrej-babis-sworn-in-as-czech-republics-new-prime-minister",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2025-11-11"
+topic = "world"
+title = "Catherine Connolly is president of Ireland"
+anchor = "Ireland: President CATHERINE CONNOLLY, the 10th president, inaugurated 11 Nov 2025 at Dublin Castle, succeeding Michael D. Higgins"
+status = "confirmed"
+what = """RTÉ reported on 11 November 2025: "Catherine Connolly has been inaugurated as Ireland's 10th President at a ceremony in Dublin Castle." And: "Mr Higgins' term in office expired at midnight on Monday, and he left Áras an Uachtaráin.\""""
+fine_print = """RTÉ is Ireland's public broadcaster. The date of the election itself, in October 2025, is not on the page I read."""
+wrong = "That Michael D. Higgins is president of Ireland. Since 11 November 2025 it is Catherine Connolly."
+sources = [
+  "https://www.rte.ie/news/2025/1111/1543242-connolly-inauguration",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-03-24"
+topic = "world"
+title = "Jair Bolsonaro was sentenced to 27 years for a coup plot, and is serving it under house arrest"
+anchor = "Brazil: former president JAIR BOLSONARO sentenced in 2025 to 27 years and three months in the coup-plot case; began serving it in custody in Nov 2025; allowed on 24 March 2026 to serve it at home for health reasons; house arrest continued by a Supreme Court justice in July 2026"
+status = "confirmed"
+what = """The Associated Press, carried by PBS on 24 March 2026, reported that Bolsonaro "received permission Tuesday from a top Brazilian justice to serve his 27-year sentence for a coup attempt at home instead of in prison because of his failing health." Brazil's public news agency wrote in July 2026, in a report headlined on the decision to keep him under house arrest: "Last year, Bolsonaro was sentenced to 27 years and three months in prison in the coup plot case.\""""
+fine_print = """His status after July 2026 was not checked. His son Flávio lost the October 2026 presidential runoff to Lula, which this timeline covers in its own entry."""
+wrong = "That Jair Bolsonaro is awaiting trial, or free and preparing a 2026 campaign. He was convicted and sentenced in 2025 and has been serving the sentence, at home since March 2026."
+sources = [
+  "https://www.pbs.org/newshour/world/bolsonaro-allowed-to-serve-27-year-sentence-at-home-due-to-ill-health",
+  "https://agenciabrasil.ebc.com.br/en/justica/noticia/2026-07/top-court-justice-decides-keep-bolsonaro-under-house-arrest",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-04-16"
+topic = "world"
+title = "Israel and Lebanon fought again in 2026; a ceasefire began on 16 April and was extended in May"
+anchor = "Israel-Lebanon 2026: renewed war in March 2026 during the US-Israeli war on Iran; a 10-day CEASEFIRE took effect 16 April 2026 (Israeli troops not withdrawing) and was extended by 45 days on 15 May 2026. Status after that is NOT covered here"
+status = "confirmed"
+what = """The Associated Press, carried by the Anchorage Daily News on 16 April 2026, is headlined: "A 10-day ceasefire agreed on by Israel and Lebanon goes into effect". It reports: "Earlier, Israeli Prime Minister Benjamin Netanyahu said he agreed to the ceasefire "to advance" peace efforts with Lebanon, but said Israeli troops would not withdraw." Euronews reported on 15 May 2026 that the United States said the ceasefire had been extended by 45 days."""
+fine_print = """A 45-day extension from mid-May runs to about the end of June 2026, and I did not check what happened then. Netanyahu left office on 10 December 2026, which this timeline covers separately."""
+wrong = "That the Israel-Lebanon front has been quiet since the November 2024 ceasefire. There was renewed war in spring 2026 and a new ceasefire from 16 April 2026."
+sources = [
+  "https://www.adn.com/nation-world/2026/04/16/trump-says-israel-and-lebanon-have-agreed-to-a-10-day-ceasefire/",
+  "https://www.euronews.com/2026/05/15/lebanonisrael-ceasefire-extended-by-45-days-says-us",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-08-08"
+topic = "politics"
+title = "The US cabinet changed in 2026: new heads of Justice, Homeland Security and National Intelligence"
+anchor = "US cabinet 2026: ATTORNEY GENERAL Todd Blanche (confirmed 50-49 on 8 Aug 2026; Pam Bondi out 2 April). HOMELAND SECURITY Markwayne Mullin (confirmed 23 March 2026, replacing Kristi Noem). DIRECTOR OF NATIONAL INTELLIGENCE Jay Clayton (confirmed late July 2026; Tulsi Gabbard resigned 22 May 2026)"
+status = "confirmed"
+what = """NPR, carried by OPB on 8 August 2026, reported on Todd Blanche's confirmation as attorney general: "The Senate vote, early Saturday morning, was 50-49 in favor of Blanche." NPR's report of 23 March 2026 is headlined: "Markwayne Mullin confirmed as the next secretary of Homeland Security". The Associated Press, carried by PBS on 22 May 2026: "Tulsi Gabbard resigned as President Donald Trump's director of national intelligence on Friday". And the AP, carried by ABC7 on 29 July 2026, reports the Senate confirming Jay Clayton to that post."""
+fine_print = """These are the confirmations; I did not check whether any of the three has changed again since. A helper agent read that the Clayton vote was 51-47 and that Mullin's was 54-45; I matched the headline and the names, not those two counts. This entry updates the earlier one on Pam Bondi's removal."""
+wrong = "Naming Pam Bondi as attorney general, Kristi Noem as homeland security secretary, or Tulsi Gabbard as director of national intelligence. All three left those posts during 2026."
+sources = [
+  "https://www.opb.org/article/2026/08/08/senate-votes-to-confirm-todd-blanche-as-attorney-general/",
+  "https://www.npr.org/2026/03/23/g-s1-114813/markwayne-mullin-confirmed-homeland-security",
+  "https://www.pbs.org/newshour/politics/tulsi-gabbard-resigns-as-trumps-national-intelligence-director",
+  "https://abc7.com/post/jay-clayton-vote-us-senate-confirms-director-national-intelligence-weeks-donald-trump-sought-delay-nomination/19593470/",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-03-25"
+topic = "people"
+title = "Sarah Mullally is Archbishop of Canterbury, the first woman to hold the office"
+anchor = "Church of England: SARAH MULLALLY, Archbishop of Canterbury; legally took up the role in January 2026, installed 25 March 2026. First woman in the office"
+status = "confirmed"
+what = """NPR, carried by OPB on 25 March 2026: "For the first time in history, the new archbishop is a woman, Sarah Mullally." Al Jazeera: "Although she legally took up the role in January, Wednesday's installation marked the symbolic start of her ministry.\""""
+fine_print = """NPR's headline counts the wait as more than 1,400 years. A helper agent gives her as the 106th archbishop; I did not match that number."""
+wrong = "That Justin Welby is Archbishop of Canterbury, or that the post is vacant, or that no woman has held it. Since early 2026 it is Sarah Mullally."
+sources = [
+  "https://www.opb.org/article/2026/03/25/for-the-first-time-in-more-than-1400-years-church-of-england-gets-a-woman-leader/",
+  "https://www.aljazeera.com/news/2026/3/26/sarah-mullally-enthroned-as-first-female-archbishop-of-canterbury",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-22"
+topic = "people"
+title = "The 2026 Winter Olympics: Norway topped the table, and the US men won ice hockey gold for the first time since 1980"
+anchor = "Winter Olympics, Milan-Cortina, February 2026: NORWAY led both the gold and the total medal counts. Men's ice hockey final 22 Feb 2026: USA 2, Canada 1 in overtime (Jack Hughes), the first US men's hockey gold since 1980"
+status = "confirmed"
+what = """CBS News reported on 22 February 2026: "But Norway remained on top in both the total medal count and the gold medal tally, and also holds the all-time record for winter medals." The Associated Press, carried by ABC7 News: "Jack Hughes scored 1:41 into overtime and the U.S. defeated Canada 2-1 in the gold medal final at the Milan Cortina Olympics on Sunday"."""
+fine_print = """A helper agent gives Norway 18 golds and 41 medals and the United States 12 golds; I matched the sentences above, not those figures."""
+wrong = "That the 2026 Winter Olympics are still to come, or that the United States has not won men's Olympic hockey gold since the 1980 'Miracle on Ice'. It won again on 22 February 2026."
+sources = [
+  "https://www.cbsnews.com/news/olympic-medal-count-2026-winter-games",
+  "https://abc7news.com/post/us-beats-canada-2-1-overtime-win-first-mens-hockey-championship-olympics-1980/18634626/",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-01-07"
+topic = "politics"
+title = "Renée Good, a US citizen, was shot and killed by a federal immigration officer in Minneapolis"
+anchor = "Renée Good: killed 7 Jan 2026 in Minneapolis by an ICE officer during an immigration enforcement operation. As of 1 Oct 2026 NO criminal charges; state prosecutors still investigating. (A different agent was charged in Dec 2026 over the killing of Alex Pretti on 24 Jan 2026: see that entry)"
+status = "confirmed"
+what = """The Associated Press, carried by PBS on 8 January 2026 under a headline describing her as a mother of three and a poet, new to Minneapolis, reported: "She was a U.S. citizen born in Colorado". FOX 9 Minneapolis, reviewing the investigations on 1 October 2026: "State prosecutors are still investigating the case for potential criminal charges.\""""
+fine_print = """Two killings by federal agents in Minneapolis in January 2026 are easy to merge: Renée Good on 7 January, and Alex Pretti on 24 January. They are separate cases with separate outcomes so far. A helper agent names the officer in this case from the FOX 9 report; I have not repeated the name because I did not match that sentence myself and nobody has been charged. Nothing after 1 October 2026 was checked."""
+wrong = "Not knowing that federal immigration agents killed two people in Minneapolis in January 2026, or merging the two cases. In Good's case no one had been charged as of October 2026; in Pretti's, an agent was charged in December 2026."
+sources = [
+  "https://www.pbs.org/newshour/nation/woman-killed-by-ice-agent-was-mother-of-3-poet-and-new-to-minneapolis",
+  "https://www.fox9.com/news/minneapolis-ice-shootings-where-criminal-investigations-stand",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-18"
+topic = "world"
+title = "Peru had three presidents in 2026: Jerí was ousted in February and Balcázar served until Fujimori's inauguration"
+anchor = "Peru 2026: President José Jerí OUSTED 17 Feb 2026; Congress elected JOSÉ MARÍA BALCÁZAR (aged 83) on 18 Feb; Keiko Fujimori sworn in 28 July 2026 after winning the June run-off"
+status = "confirmed"
+what = """The Associated Press, carried by OPB on 19 February 2026, reported that "Balcázar, an 83-year-old former judge representing the leftist Perú Libre party, defeated three other candidates with a majority of the 130-member legislature.\""""
+fine_print = """The date Jerí was removed, 17 February 2026, is from a CNN report a helper agent opened; I matched the Balcázar sentence. Fujimori's inauguration has its own entry in this timeline."""
+wrong = "Naming Dina Boluarte or José Jerí as Peru's president. Jerí was removed in February 2026, José María Balcázar served until July, and Keiko Fujimori has been president since 28 July 2026."
+sources = [
+  "https://www.opb.org/article/2026/02/19/peru-elects-eighth-president-in-a-decade/",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-04-11"
+topic = "world"
+title = "Vietnam's party chief Tô Lâm also became state president; Iraq elected Nizar Amidi as president"
+anchor = "VIETNAM: General Secretary TÔ LÂM elected state president 7 April 2026 (term 2026-2031), holding both top posts. IRAQ: NIZAR AMIDI elected president by parliament 11 April 2026"
+status = "confirmed"
+what = """Vietnam's government news site reported, under a headline that the general secretary was unanimously elected state president: "To Lam, aged 69, will serve a five-year term, from 2026 to 2031." The Associated Press, carried by CP24 on 11 April 2026, reported that Iraq's "parliament voted Saturday to elect Nizar Amidi, a political official with one of the country's two main Kurdish parties, as president, five months after a parliamentary election that didn't produce a bloc with a decisive majority.\""""
+fine_print = """Two unrelated countries in one entry, grouped because both are changes of head of state in the same week. The Vietnamese source is the government's own site. In Iraq the presidency is largely ceremonial and the prime minister holds executive power; who the prime minister is, is not covered here."""
+wrong = "That Vietnam's presidency and party leadership are held by different people, or naming an earlier president of Vietnam or Iraq."
+sources = [
+  "https://en.baochinhphu.vn/general-secretary-to-lam-unanimously-elected-as-state-president-of-viet-nam-111260407092432176.htm",
+  "https://www.cp24.com/news/world/2026/04/11/iraq-elects-kurdish-politician-nizar-amidi-as-president-amid-war-fallout/",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-01-01"
+topic = "business"
+title = "Bulgaria adopted the euro on 1 January 2026"
+anchor = "Bulgaria: currency is the EURO since 1 Jan 2026 (the lev is retired); the eurozone's 21st member"
+status = "confirmed"
+what = """Al Jazeera's report of 1 January 2026 is headlined on Bulgaria adopting the euro "amid celebration and anxiety over inflation", and quotes the president of the European Central Bank, Christine Lagarde: "I warmly welcome Bulgaria to the euro family"."""
+fine_print = """One outlet. That Bulgaria is the 21st member of the euro area is from a helper agent's reading of the same page."""
+wrong = "That Bulgaria's currency is the lev. Since 1 January 2026 it is the euro."
+sources = [
+  "https://www.aljazeera.com/economy/2026/1/1/bulgaria-adopts-euro-amid-celebration-and-anxiety-over-inflation",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-05-17"
+topic = "medicine"
+title = "The WHO declared an Ebola emergency in DR Congo and Uganda in May 2026"
+anchor = "Ebola (Bundibugyo virus): outbreak in the Democratic Republic of the Congo and Uganda declared a PUBLIC HEALTH EMERGENCY OF INTERNATIONAL CONCERN by the WHO on 17 May 2026. Uganda's outbreak declared over 26 Aug 2026; cases in DR Congo were still rising then. Current status NOT confirmed here"
+status = "confirmed"
+what = """The World Health Organization's own page, dated 17 May 2026, is headlined: "Epidemic of Ebola Disease caused by Bundibugyo virus in the Democratic Republic of the Congo and Uganda determined a public health emergency of international concern". Reuters, carried by bdnews24 on 26 August 2026: "The outbreak of the Bundibugyo strain of Ebola in Uganda is over, a World Health Organization official said in a briefing on Wednesday, as she warned that cases continue to rise in Democratic Republic of Congo.\""""
+fine_print = """Bundibugyo is a different species of Ebola virus from the Zaire strain that the licensed vaccines target; that background is from my own knowledge and matters for anyone assuming a vaccine was available. I found nothing about the outbreak after August 2026, so whether the emergency has ended is unknown to this entry."""
+wrong = "That there is no international Ebola emergency in 2026, or assuming that the existing Ebola vaccines cover this outbreak."
+sources = [
+  "https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern",
+  "https://bdnews24.com/health/be34042d9bf4",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-03-24"
+topic = "ai"
+title = "OpenAI shut down the Sora video app"
+anchor = "OpenAI SORA app: shutdown announced 24 March 2026 ('saying goodbye to the Sora app')"
+status = "confirmed"
+what = """The Associated Press, carried by ABC7, reported: "OpenAI said in a brief social media message Tuesday that it was "saying goodbye to the Sora app" and that it would share more soon about how to preserve what users already created on the app.\""""
+fine_print = """This is about the consumer Sora app. Whether OpenAI still offers video generation in other products or through its API is not covered by the page I read. The web address of the AP report connects the app to concerns about deepfakes; I did not match the headline itself."""
+wrong = "Recommending the Sora app as a current OpenAI product. Its shutdown was announced on 24 March 2026."
+sources = [
+  "https://abc7.com/post/openai-pulls-plug-sora-viral-ai-video-app-sparked-deepfake-concerns/18765335/",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-05-20"
+topic = "politics"
+title = "A US grand jury indicted Raúl Castro, the former president of Cuba"
+anchor = "Raúl Castro: INDICTED by a US grand jury; indictment made public 20 May 2026, over the 1996 shootdown of two Brothers to the Rescue planes. Indicted, not tried; he is not in US custody"
+status = "announced"
+what = """NPR's report of 20 May 2026 is headlined: "U.S. grand jury indicts Raúl Castro, former Cuban president"."""
+fine_print = """Marked announced because an indictment is an accusation and nothing here suggests he will ever stand trial in the United States. That the charges concern the 1996 shootdown is from a helper agent's reading of the NPR and WLRN reports; I matched the headline."""
+wrong = "That no US criminal charges have been brought against Raúl Castro. An indictment was made public on 20 May 2026."
+sources = [
+  "https://www.npr.org/2026/05/20/g-s1-122383/us-cuba-raul-castro-indictment",
+  "https://www.wlrn.org/americas/2026-05-20/raul-castro-indicted-murder-brothers-rescue",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-04-10"
+topic = "science"
+title = "Artemis II flew four astronauts around the Moon and brought them home"
+anchor = "ARTEMIS II: crewed flight around the Moon, splashdown 10 April 2026. Crew: Reid Wiseman, Victor Glover, Christina Koch (NASA) and Jeremy Hansen (Canada). First people to travel to the Moon since 1972"
+status = "confirmed"
+what = """Al Jazeera's report on the splashdown says: "On board were NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, along with Canadian astronaut Jeremy Hansen.\""""
+fine_print = """One report matched. The launch date (1 April) and the day of the lunar flyby (6 April) are from search snippets a helper agent saw, not from a page I matched. Artemis II flew around the Moon and did not land; that it is the first crewed lunar flight since Apollo 17 in 1972 is from my own knowledge."""
+wrong = "That Artemis II has not flown yet, or that nobody has travelled to the Moon since 1972. Four astronauts flew around it and returned on 10 April 2026. Also wrong: that they landed."
+sources = [
+  "https://www.aljazeera.com/news/2026/4/11/artemis-ii-splashdown-astronauts-return-to-earth-after-lunar-mission",
+]
+checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
