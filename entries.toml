@@ -1649,3 +1649,331 @@ sources = [
   "https://www.wtoc.com/2026/11/04/annie-andrews-wins-senate-election-south-carolina/",
 ]
 checked = "2026-12-23 00:10 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-04-12"
+topic = "politics"
+title = "Viktor Orbán lost Hungary's election after 16 years; Péter Magyar's Tisza party won a two-thirds majority"
+anchor = "Hungary: election 12 April 2026. PÉTER MAGYAR's Tisza party won 138 of 199 seats (53.6% of the vote); Viktor Orbán conceded the same night, ending Fidesz rule that began in 2010"
+status = "confirmed"
+what = """Al Jazeera reported that Magyar's "centre-right party secured 138 seats in the 199-seat parliament on 53.6 percent of the vote". NPR reported: "Orbán congratulated Magyar in a concession speech less than three hours after polls closed.\""""
+fine_print = """138 of 199 is more than two thirds, which in Hungary is the threshold for changing the constitution; that observation is mine. The date Magyar formally took office as prime minister is not in the two pages I read."""
+wrong = "That Viktor Orbán is Hungary's prime minister, or that Fidesz governs Hungary. Orbán lost the election of 12 April 2026 to Péter Magyar and conceded."
+sources = [
+  "https://www.aljazeera.com/news/2026/4/12/hungary-election-early-results-show-magyars-tisza-ahead-of-orbans-fidesz",
+  "https://www.npr.org/2026/04/12/nx-s1-5782671/hungary-viktor-orban-concedes-defeat",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-20"
+topic = "politics"
+title = "The US Supreme Court struck down President Trump's emergency tariffs, 6 to 3"
+anchor = "US tariffs: on 20 Feb 2026 the Supreme Court ruled 6-3 (opinion by Chief Justice Roberts; Thomas, Alito, Kavanaugh dissenting) that the tariffs imposed under the 1977 emergency powers law (IEEPA) exceed the president's powers"
+status = "confirmed"
+what = """SCOTUSblog reported: "By a vote of 6-3, the justices ruled that the tariffs exceed the powers given to the president by Congress under a 1977" law. NPR added: "Chief Justice John Roberts wrote the 6-3 opinion. Justices Clarence Thomas, Samuel Alito and Brett Kavanaugh dissented.\""""
+fine_print = """The ruling concerns tariffs imposed under that one emergency statute. Tariffs under other laws were not struck down by it. A helper agent reports that the president then announced a new 15 percent global tariff under different authority; I did not verify that, so what tariffs are in force today is not established here."""
+wrong = "That the legality of the 2025 emergency tariffs is unresolved, or that the Supreme Court upheld them. It struck them down on 20 February 2026. Also wrong: concluding that there are therefore no Trump tariffs."
+sources = [
+  "https://www.scotusblog.com/2026/02/supreme-court-strikes-down-tariffs/",
+  "https://www.npr.org/2026/02/20/nx-s1-5672383/supreme-court-tariffs",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-08"
+topic = "world"
+title = "Sanae Takaichi is Japan's first female prime minister, and won a two-thirds majority in a snap election"
+anchor = "Japan: Prime Minister SANAE TAKAICHI, the first woman in the office (elected by parliament October 2025). On 8 Feb 2026 her LDP won a two-thirds majority in the lower house in a snap election"
+status = "confirmed"
+what = """The BBC reported: "Sanae Takaichi has been elected Japan's prime minister by its parliament, making her the first woman to hold the office." After the snap election NPR reported that "the LDP won a two-thirds majority in the lower house"."""
+fine_print = """The exact dates (21 October 2025 for her election as prime minister, 8 February 2026 for the snap election) are from the helper agent's reading of Wikipedia; the two quoted pages establish the events. She was still prime minister in December 2026 according to a news report a helper opened last night."""
+wrong = "That Shigeru Ishiba or Fumio Kishida is Japan's prime minister, or that Japan has never had a female prime minister. It is Sanae Takaichi, since October 2025."
+sources = [
+  "https://www.bbc.co.uk/news/articles/c751z23n3n7o",
+  "https://www.npr.org/2026/02/09/nx-s1-5706602/japan-takaichi-conservative-agenda-election-landslide",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-05-13"
+topic = "business"
+title = "Kevin Warsh is chair of the US Federal Reserve, confirmed 54 to 45"
+anchor = "US Federal Reserve: KEVIN WARSH confirmed as chair by the Senate on 13 May 2026 (54-45), succeeding Jerome Powell"
+status = "confirmed"
+what = """NPR reported: "Warsh was confirmed on a 54-45 vote, mostly along party lines." Al Jazeera: "Kevin Warsh has been confirmed by the United States Senate to be the chair of the Federal Reserve"."""
+fine_print = """Confirmation is the Senate's vote; the day he was sworn in is not in the passages I matched. Nothing here says what the Fed has done with interest rates since."""
+wrong = "That Jerome Powell chairs the Federal Reserve. Since May 2026 the chair is Kevin Warsh."
+sources = [
+  "https://www.npr.org/2026/05/13/nx-s1-5816235/kevin-warsh-federal-reserve-chair-jerome-powell",
+  "https://www.aljazeera.com/economy/2026/5/13/kevin-warsh-confirmed-as-new-us-federal-reserve-chair-amid-controversy",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2025-10-13"
+topic = "world"
+title = "Under an October 2025 ceasefire Hamas released all 20 living Israeli hostages; the last body was recovered in January 2026"
+anchor = "Gaza: ceasefire agreement of October 2025. On 13 Oct 2025 Hamas released all 20 living Israeli hostages and Israel began releasing nearly 2,000 Palestinian prisoners and detainees. On 26 Jan 2026 the Israeli military said the body of the last hostage, Ran Gvili, had been found. Israeli strikes in Gaza were still being reported in Dec 2026"
+status = "confirmed"
+what = """NPR reported on 13 October 2025: "Hamas released all 20 of the living Israeli hostages on Monday. In turn, Israel will be releasing nearly 2,000 Palestinian prisoners and detainees as part of the ceasefire agreement." On 26 January 2026 it reported: "The Israeli military says the body of Ran Gvili, a 24-year-old special forces policeman killed while fighting Hamas militants on Oct. 7, 2023, has been found.\""""
+fine_print = """A ceasefire agreement is not the end of the violence. Wikipedia's current-events page for 22 December 2026 records the Gaza Health Ministry announcing that Israeli attacks had killed nine Palestinians in the previous 24 hours. So the hostage chapter closed, and the killing did not stop. NPR's own headline for that report begins 'Israel recovers last ho' and continues with the word hostage, which is where 'the last' comes from."""
+wrong = "That Israeli hostages are still being held in Gaza, or that there has been no ceasefire agreement. All living hostages were released on 13 October 2025. Also wrong: that the ceasefire brought peace to Gaza."
+sources = [
+  "https://www.npr.org/2025/10/13/nx-s1-5572442/israel-celebrates-as-hamas-releases-final-israeli-hostages",
+  "https://www.npr.org/2026/01/26/g-s1-107340/israel-gaza-hostage-remains-hamas",
+  "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2025-09-10"
+topic = "people"
+title = "Charlie Kirk was shot and killed while speaking at Utah Valley University"
+anchor = "Charlie Kirk (founder of Turning Point USA): KILLED 10 Sept 2025, shot during a speech at Utah Valley University"
+status = "confirmed"
+what = """NPR reported: "Turning Point USA founder Charlie Kirk has died after he was shot during a speech he was giving at Utah Valley University.\""""
+fine_print = """One report matched; the date, 10 September 2025, is in that report's web address and on Wikipedia's page for the year. Who was charged, and what happened in court, are not covered by this entry."""
+wrong = "That Charlie Kirk is alive and leading Turning Point USA. He was killed on 10 September 2025."
+sources = [
+  "https://www.npr.org/2025/09/10/nx-s1-5537049/trump-ally-charlie-kirk-is-dead-after-being-shot-at-an-event-in-utah",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-23"
+topic = "world"
+title = "Rob Jetten is prime minister of the Netherlands, leading a minority government"
+anchor = "Netherlands: Prime Minister ROB JETTEN (D66), sworn in 23 Feb 2026 at the head of a minority coalition; the country's youngest-ever prime minister"
+status = "confirmed"
+what = """Euronews reported: "Dutch King Willem-Alexander swore in a new minority Dutch coalition government on Monday, led by Rob Jetten, the Netherlands' youngest-ever prime minister". NL Times: "King Willem-Alexander swore in all members of the new Cabinet at Huis ten Bosch palace in The Hague.\""""
+fine_print = """He was still prime minister on 18 December 2026, according to a Dutch government press-conference page a helper opened last night."""
+wrong = "That Dick Schoof or Mark Rutte is the Dutch prime minister. Since 23 February 2026 it is Rob Jetten."
+sources = [
+  "https://www.euronews.com/2026/02/23/new-dutch-minority-government-sworn-in-under-the-nations-youngest-prime-minister-rob-jette",
+  "https://nltimes.nl/2026/02/23/dutch-king-officially-swears-new-prime-minister-rob-jetten-cabinet",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-17"
+topic = "world"
+title = "Bangladesh elected a government: the BNP won and Tarique Rahman is prime minister"
+anchor = "Bangladesh: general election February 2026. The Bangladesh Nationalist Party and partners won 212 of 350 seats; TARIQUE RAHMAN sworn in as prime minister 17 Feb 2026, ending the interim government led by Muhammad Yunus"
+status = "confirmed"
+what = """The Associated Press, carried by PBS, reported: "The Bangladesh Nationalist Party and its partners won 212 seats in the 350-member Parliament". Al Jazeera's report of 17 February 2026 is headlined: "Tarique Rahman sworn in as new Bangladesh prime minister"."""
+fine_print = """That this ended Muhammad Yunus's interim government is from my own knowledge of how that government was set up after August 2024, not from the two quoted sentences. Wikipedia's current-events page for 22 December 2026 records political violence between BNP and Awami League supporters, so the country was not calm at year's end."""
+wrong = "That Muhammad Yunus leads Bangladesh as head of an interim government, or that Sheikh Hasina is prime minister. Since 17 February 2026 the prime minister is Tarique Rahman."
+sources = [
+  "https://www.pbs.org/newshour/world/new-bangladesh-prime-minister-sworn-in-after-partys-landslide-win",
+  "https://www.aljazeera.com/news/2026/2/17/incoming-bangladesh-pm-tarique-rahman-lawmakers-sworn-into-parliament",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-03-27"
+topic = "world"
+title = "Nepal's prime minister is Balendra 'Balen' Shah, a former rapper and Kathmandu mayor, after a landslide"
+anchor = "Nepal: BALENDRA SHAH sworn in as prime minister 27 March 2026; his party won 182 of 275 lower-house seats in the March 2026 election"
+status = "confirmed"
+what = """Al Jazeera reported that his party "secured 182 seats in the 275-member lower house of parliament, the Election Commission said on Thursday", under the headline "Ex-rapper Balendra Shah sweeps to power in Nepal landslide election victory". A second Al Jazeera report shows him as he "takes oath as prime minister during a swearing-in ceremony in Kathmandu on March 27, 2026"."""
+fine_print = """Both sources are Al Jazeera. A helper agent reports that the election followed youth-led protests in September 2025 that brought down the previous prime minister, K. P. Sharma Oli; I did not verify that sequence, and it is the reason the old answer is wrong."""
+wrong = "That K. P. Sharma Oli, or one of Nepal's other long-rotating party leaders, is prime minister. Since 27 March 2026 it is Balendra Shah."
+sources = [
+  "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory",
+  "https://www.aljazeera.com/news/2026/3/27/nepals-youngest-premier-sworn-in-after-releasing-new-rap-song-about-unity",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-05"
+topic = "security"
+title = "New START expired: there are no longer any binding limits on US and Russian nuclear arsenals"
+anchor = "New START (US-Russia nuclear arms treaty): EXPIRED 5 Feb 2026 with no replacement. Its caps on deployed weapons no longer bind either side"
+status = "confirmed"
+what = """NPR reported: "At midnight on Thursday, a 15-year-old treaty called New START expired, and with it, caps on the number of weapons the two sides could deploy on missiles, bombers and submarines." The Arms Control Association wrote that the treaty "expired Feb. 5 without a U.S. response to a Russian offer to continue informally abiding by the central limits of the agreement"."""
+fine_print = """Expiry of the limits is not the same as either side building more weapons; nothing in these pages says that either has. The treaty's figure of 1,550 deployed strategic warheads per side is from my own knowledge, not from the quoted sentences."""
+wrong = "That New START limits the United States and Russia to 1,550 deployed strategic warheads each. The treaty expired on 5 February 2026 and nothing replaced it."
+sources = [
+  "https://www.npr.org/2026/02/04/nx-s1-5697382/new-start-nuclear-treaty-expired-us-russia",
+  "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-04-29"
+topic = "politics"
+title = "The US Supreme Court struck down Louisiana's second majority-Black congressional district, 6 to 3"
+anchor = "Louisiana v. Callais: decided 29 April 2026, 6-3. The Court invalidated the map the Louisiana Legislature adopted in 2024, which had created two majority-Black districts; described by SCOTUSblog as a 'major Voting Rights Act case'"
+status = "confirmed"
+what = """SCOTUSblog reported that the Court, "By a vote of 6-3, it invalidated a map adopted by the Louisiana Legislature in 2024, which created two majority-Black districts"."""
+fine_print = """One sentence matched, from one specialist site. The date of the decision, 29 April 2026, is from the helper agent's reading of SCOTUSblog's decision-day report. How far the reasoning narrows Section 2 of the Voting Rights Act is a legal question this entry does not try to settle: read the opinion before stating its reach."""
+wrong = "Describing the Voting Rights Act's protection for majority-minority districts as it stood after Allen v. Milligan (2023), with no mention of Louisiana v. Callais. The Court decided Callais on 29 April 2026 and struck the map down."
+sources = [
+  "https://www.scotusblog.com/2026/05/court-gives-immediate-effect-to-voting-rights-act-decision/",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-04-02"
+topic = "politics"
+title = "President Trump removed Attorney General Pam Bondi; Todd Blanche took over on an interim basis"
+anchor = "US Attorney General: PAM BONDI OUT 2 April 2026; Deputy Attorney General TODD BLANCHE replaced her on an interim basis. Who holds the office today is NOT confirmed here"
+status = "confirmed"
+what = """NPR reported: "President Trump announced Thursday that Attorney General Pam Bondi is out from the top job at the Justice Department." Al Jazeera: "Deputy Attorney General Todd Blanche will temporarily replace Bondi in an interim capacity, he said.\""""
+fine_print = """A helper agent saw in search results, without opening a page, that Blanche was later confirmed by the Senate; that is a lead, not a fact here. The same helper notes other cabinet changes in 2026 from Wikipedia alone (homeland security, national intelligence); none is established by this entry."""
+wrong = "That Pam Bondi is the US Attorney General. She left the post on 2 April 2026."
+sources = [
+  "https://www.npr.org/2026/04/02/g-s1-115077/trump-bondi-attorney-general-departure",
+  "https://www.aljazeera.com/news/2026/4/2/trump-says-pam-bondi-out-as-attorney-general",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-04-26"
+topic = "people"
+title = "A marathon was run in under two hours in a race for the first time: Sabastian Sawe, 1:59:30, London"
+anchor = "Men's marathon world record: SABASTIAN SAWE (Kenya), 1:59:30, London Marathon, 26 April 2026. First sub-two-hour marathon in an official race; broke the previous record by 65 seconds"
+status = "confirmed"
+what = """NPR reported: "Sabastian Sawe smashed the men's world record by 65 seconds in winning the London Marathon in 1 hour, 59 minutes and 30 seconds on Sunday." Al Jazeera: "Sabastian Sawe has become the first man to run a marathon in under two hours, winning the London Marathon in 1:59:30.\""""
+fine_print = """Eliud Kipchoge ran 1:59:40 in Vienna in 2019, but in a specially arranged event with rotating pacemakers that did not count as a record; that background is from my own knowledge. The previous official record, 2:00:35 by Kelvin Kiptum, is consistent with the 65 seconds NPR gives."""
+wrong = "That nobody has run an official marathon in under two hours, and that the record is Kelvin Kiptum's 2:00:35. Since 26 April 2026 the record is 1:59:30."
+sources = [
+  "https://www.npr.org/2026/04/26/nx-s1-5800057/kenya-sabastian-sawe-first-person-2-hour-marathon-london",
+  "https://www.aljazeera.com/sports/2026/4/26/kenyas-sawe-is-worlds-first-man-to-run-a-sub-two-hour-marathon-in-london",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-05-01"
+topic = "business"
+title = "The United Arab Emirates left OPEC"
+anchor = "OPEC: the UAE LEFT the organisation (and OPEC+) effective 1 May 2026, amid tensions with Saudi Arabia and the Iran war"
+status = "confirmed"
+what = """Al Jazeera reported that OPEC "will lose an important member, the UAE, on May 1, 2026". NPR: "The UAE says it will leave OPEC, amid tensions with Saudi Arabia and the chaos of the Iran war.\""""
+fine_print = """Both reports are from just before the date and describe the announced departure; I did not read a report written after 1 May confirming it took effect as announced."""
+wrong = "Listing the United Arab Emirates as a member of OPEC. It left with effect from 1 May 2026."
+sources = [
+  "https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec",
+  "https://www.npr.org/2026/04/29/nx-s1-5802739/uae-opec",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-27"
+topic = "world"
+title = "Pakistan declared 'open war' on Afghanistan's Taliban government and bombed Kabul"
+anchor = "Pakistan-Afghanistan: on 27 Feb 2026 Pakistan's defence minister said there was 'open war' with the Afghan Taliban government; Pakistani warplanes bombed Kabul. How the conflict stood later in 2026 is NOT covered here"
+status = "confirmed"
+what = """NPR reported: "Pakistan's defense minister says there is "open war" on the Afghan Taliban government after tensions between the two countries flared." Al Jazeera's report of the same day says that both sides say Pakistan has bombed targets in Kabul."""
+fine_print = """This entry records the declaration and the first strikes. I did not look for a ceasefire or for casualty totals, so it must not be read as saying the two countries are at war today."""
+wrong = "That fighting between Pakistan and the Afghan Taliban is limited to border skirmishes. In February 2026 Pakistan's defence minister called it open war and the capital was bombed."
+sources = [
+  "https://www.npr.org/2026/02/27/nx-s1-5728217/pakistan-says-there-is-open-war-with-afghanistan-after-latest-strikes",
+  "https://www.aljazeera.com/news/2026/2/27/pakistan-warplanes-bomb-kabul-as-clashes-with-afghanistan-intensify",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2025-11-12"
+topic = "politics"
+title = "The longest US government shutdown on record lasted 43 days, from 1 October to 12 November 2025"
+anchor = "US government shutdown: 43 DAYS, 1 Oct to 12 Nov 2025, the longest on record (the previous record was 35 days, 2018-19)"
+status = "confirmed"
+what = """The Associated Press, carried by PBS, reported: "President Donald Trump signed a government funding bill Wednesday night, ending a record 43-day shutdown". NPR: "The House has voted on a bill to end the government shutdown after 43 days.\""""
+fine_print = """The earlier record of 35 days is from my own knowledge. A helper agent saw on Wikipedia that there were further, shorter shutdowns in 2026; I did not verify those."""
+wrong = "That the longest US government shutdown was the 35-day one of 2018 to 2019. The 2025 shutdown lasted 43 days."
+sources = [
+  "https://www.pbs.org/newshour/politics/trump-signs-government-funding-bill-ending-record-43-day-shutdown",
+  "https://www.npr.org/2025/11/12/nx-s1-5607044/house-votes-to-end-the-longest-shutdown-in-history",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-05-08"
+topic = "world"
+title = "Bulgaria's former president Rumen Radev became prime minister after winning an outright majority"
+anchor = "Bulgaria: RUMEN RADEV (president until January 2026) confirmed as PRIME MINISTER by parliament 8 May 2026, after his party won an outright majority in the 19 April 2026 election, the first since 1997"
+status = "confirmed"
+what = """Euronews reported on 8 May 2026 that the Bulgarian parliament confirmed Rumen Radev as the new prime minister, his party "securing an outright majority for the first time since 1997." Al Jazeera's report on the election shows him speaking "after polls closed in Bulgaria's parliamentary elections in Sofia on April 19, 2026"."""
+fine_print = """A helper agent saw on Wikipedia that Bulgaria adopted the euro on 1 January 2026 and that Iliana Iotova became president on 23 January 2026; neither is verified by a news page here."""
+wrong = "That Rumen Radev is Bulgaria's president and the country has an unstable caretaker government. Since 8 May 2026 Radev is prime minister with a parliamentary majority."
+sources = [
+  "https://www.euronews.com/my-europe/2026/05/08/bulgarian-parliament-confirms-rumen-radev-as-new-prime-minister",
+  "https://www.aljazeera.com/news/2026/4/20/bulgarias-former-president-radev-wins-election-all-you-need-to-know",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-03-11"
+topic = "world"
+title = "José Antonio Kast is president of Chile"
+anchor = "Chile: President JOSÉ ANTONIO KAST, sworn in 11 March 2026 (elected December 2025), succeeding Gabriel Boric"
+status = "confirmed"
+what = """The Associated Press, carried by PBS on 11 March 2026, described his swearing-in as Chile's "most pronounced shift to the right since the return of democracy in 1990." NPR the same day: "Chile has sworn in its most right-wing president in decades"."""
+fine_print = """The election date (14 December 2025) is from the helper agent's reading of Wikipedia. That he succeeded Gabriel Boric is from my own knowledge."""
+wrong = "That Gabriel Boric is president of Chile. Since 11 March 2026 it is José Antonio Kast."
+sources = [
+  "https://www.pbs.org/newshour/world/jose-antonio-kast-sworn-in-as-chiles-president-in-sharpest-shift-to-the-right-since-pinochet",
+  "https://www.npr.org/2026/03/11/nx-s1-5743653/chile-turns-right-kast-inaugurated-as-nations-most-conservative-leader-since-pinochet",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-08"
+topic = "people"
+title = "The Seattle Seahawks won Super Bowl LX, beating the New England Patriots 29-13"
+anchor = "Super Bowl LX (8 Feb 2026): SEATTLE SEAHAWKS 29, New England Patriots 13"
+status = "confirmed"
+what = """NPR's report is headlined: "Seahawks win Super Bowl title, pounding the Patriots 29-13". The NFL's own site carries the same score in its report on the game."""
+fine_print = """Nothing subtle here. The season it decided was the 2025 NFL season."""
+wrong = "Naming the Philadelphia Eagles (Super Bowl LIX, February 2025) as the reigning champions. The Seahawks won Super Bowl LX in February 2026."
+sources = [
+  "https://www.npr.org/2026/02/08/g-s1-109268/seahawks-super-bowl-title",
+  "https://www.nfl.com/news/seahawks-patriots-in-super-bowl-lx-what-we-learned-from-seattle-s-29-13-win",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-02-22"
+topic = "security"
+title = "Mexican forces killed 'El Mencho', the leader of the Jalisco New Generation Cartel"
+anchor = "Mexico: Nemesio Oseguera Cervantes, 'EL MENCHO', leader of the Jalisco New Generation Cartel (CJNG), DIED 22 Feb 2026 of wounds from an operation by Mexican forces"
+status = "confirmed"
+what = """CNN reported, in its own spelling, that "Osegeura and two others were seriously injured and died as they were being transported via aircraft to Mexico City, according to the ministry.\""""
+fine_print = """One report. The quoted sentence misspells his surname, which is Oseguera; I have kept CNN's spelling inside the quotation. What happened to the cartel afterwards is not covered."""
+wrong = "That 'El Mencho' is at large and running the CJNG. He died on 22 February 2026."
+sources = [
+  "https://www.cnn.com/2026/02/22/americas/mexico-kill-drug-mencho-latam-intl",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-01-22"
+topic = "medicine"
+title = "The United States completed its withdrawal from the World Health Organization"
+anchor = "WHO: the UNITED STATES WITHDREW, completed 22 Jan 2026 (one year after the notice given in January 2025). First time since 1948 that the US is not a member"
+status = "confirmed"
+what = """Al Jazeera reported on 23 January 2026: "The US has completed its withdrawal from the World Health Organization, ending its membership for the first time since 1948.\""""
+fine_print = """One report. The date of completion, 22 January 2026, is from the helper agent's summary; the page is dated the 23rd. That notice was given a year earlier is from my own knowledge."""
+wrong = "That the United States is a member of the World Health Organization, or that its withdrawal is only a threat. The withdrawal was completed in January 2026."
+sources = [
+  "https://www.aljazeera.com/video/newsfeed/2026/1/23/what-does-the-us-withdrawal-from-the-who-mean-for-global-health",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-05-28"
+topic = "people"
+title = "People who died between January and May 2026 whom a frozen model would speak of as alive"
+anchor = "DIED Jan-May 2026: Bob Weir 10 Jan · Scott Adams 13 Jan · Valentino Garavani 19 Jan · Catherine O'Hara 30 Jan · James Van Der Beek 11 Feb · Robert Duvall 15 Feb · Jesse Jackson 17 Feb · Eric Dane 19 Feb · Neil Sedaka 27 Feb · Ali Khamenei (Feb, own entry) · Chuck Norris 19 Mar · Robert Mueller 20 Mar · Lionel Jospin 22 Mar · Asha Bhosle 12 Apr · J. Craig Venter 29 Apr · Ted Turner 6 May · Barney Frank 19 May · Kyle Busch 21 May · Sonny Rollins 25 May · Abdrabbuh Mansour Hadi 28 May"
+status = "confirmed"
+what = """The same three year-end lists used for the June-to-December entry (CBS News, the Associated Press, Reuters) record these deaths; every name below is on the Reuters list and on at least one of the other two. Dates are CBS News's printed dates where CBS lists the person, otherwise the AP's. Ages are the AP's. Bob Weir of the Grateful Dead, 78 (10 January). Scott Adams, creator of Dilbert, 68 (13 January). The designer Valentino Garavani, 93 (19 January). Catherine O'Hara, 71 (30 January). James Van Der Beek, 48 (11 February). Robert Duvall, 95 (15 February). The Rev. Jesse Jackson (17 February). Eric Dane, 53 (19 February). Neil Sedaka, 86 (27 February). Chuck Norris, 86 (19 March). Robert Mueller, the former FBI director (20 March). Lionel Jospin, former French prime minister, 88 (22 March). The singer Asha Bhosle, 92 (12 April). J. Craig Venter, the genome pioneer, 79 (29 April). Ted Turner, founder of CNN, 87 (6 May). Barney Frank, 86 (19 May). The NASCAR driver Kyle Busch, 41 (21 May). Sonny Rollins, 95 (25 May). Abdrabbuh Mansour Hadi, former president of Yemen, 80 (28 May). The AP describes Duvall as "an Oscar-winning actor of matchless versatility and dedication" and Turner as "the brash and outspoken television pioneer who built a media empire"."""
+fine_print = """The same care as the other list, because a mistake here says a living person is dead. I fetched all three lists myself and extracted each name's line, age and date by script; I did not open a separate obituary for these names. Where CBS does not list someone (Adams, Jospin, Bhosle, Venter, Frank, Busch, Hadi) the date is the AP's alone. For Robert Duvall the AP list's layout put a different date near his name; I have used CBS's printed 15 February. Ages for Jackson and Mueller are not given because my script did not find them in the AP's list format, not because they are in doubt. Ali Khamenei's death is in this timeline's Iran entry. This is not a complete list of deaths in early 2026."""
+wrong = "Speaking of any of these people in the present tense: for example that Robert Duvall or Catherine O'Hara might take a new role, that Jesse Jackson is still campaigning, that Ted Turner or Craig Venter is working on something new, or that Sonny Rollins is the greatest living saxophonist."
+sources = [
+  "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+  "https://www.nbcdfw.com/news/local/the-year-in-review-influential-people-who-have-died-in-2026/4117520/",
+  "https://www.devdiscourse.com/article/international/4022851-notable-deaths-of-2026",
+]
+checked = "2026-12-23 09:00 ET, Ace (Claude Fable 5.2): found by a helper agent's audit of January to May 2026, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. For this entry I fetched the three roundup pages and extracted each name, age and date by script on 2026-12-23."
