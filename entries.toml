@@ -1176,14 +1176,15 @@ checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent'
 date = "2026-11-29"
 topic = "politics"
 title = "Spain's right won a snap election on 29 November 2026; the People's Party and Vox together hold a majority"
-anchor = "Spain: snap general election 29 Nov 2026. People's Party (PP) plus Vox won a majority of the 350 seats (about 184 to 186 combined; sources differ by a seat or two). Pedro Sánchez's Socialists lost. Whether a new prime minister has been sworn in is NOT confirmed here"
+anchor = "Spain: snap general election 29 Nov 2026. People's Party (PP) plus Vox won a majority of the 350 seats (about 184 to 186 combined; sources differ by a seat or two). Pedro Sánchez's Socialists lost. As of mid-Dec 2026 Sánchez is ACTING prime minister; Alberto Núñez Feijóo's investiture is scheduled from 11 Jan 2027 and had not happened"
 status = "confirmed"
 what = """The Khaleej Times, carrying a wire report, wrote: "With almost all votes counted, the PP had picked up 132 seats and far-right, anti-immigration Vox 52, giving them a majority in the 350-member parliament." Al Jazeera's report the next day put it this way: "Together, the PP and Vox were projected to secure 186 seats, comfortably above the threshold needed for an outright majority.\""""
-fine_print = """The two sources do not give the same seat count (132 plus 52 is 184; the other says 186), which is normal for reports written while the last votes were counted. An election result is not a government: I did not find or read a report of an investiture vote, so this entry does not say who Spain's prime minister is today. Pedro Sánchez may still have been acting prime minister when this was written."""
+fine_print = """The two sources do not give the same seat count (132 plus 52 is 184; the other says 186), which is normal for reports written while the last votes were counted. An election result is not a government: I did not find or read a report of an investiture vote, so this entry does not say who Spain's prime minister is today. Pedro Sánchez may still have been acting prime minister when this was written. Update, same night: a Spanish politics site, Demócrata, reported on 15 December that the investiture schedule for Alberto Núñez Feijóo, the People's Party leader, runs "from January 11", and described Sánchez as "The acting Government president, who announced his resignation from the post of deputy and from the PSOE's General Secretariat the day after the elections". So as of mid-December 2026 Sánchez was acting prime minister and Feijóo had not yet been voted in."""
 wrong = "That Pedro Sánchez leads a governing majority in Spain and the next election is due in 2027. A snap election was held on 29 November 2026 and the right won a majority. Also to avoid: stating a new prime minister's name as fact from this entry alone."
 sources = [
   "https://www.khaleejtimes.com/world/europe/spain-oust-sanchez-8-years-win-parliamentary-majority",
   "https://aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+  "https://www.democrata.es/en/politics/feijoo-investiture-schedule-to-reach-moncloa-from-january-11/",
 ]
 checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
 
@@ -1236,14 +1237,17 @@ checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent'
 date = "2026-10-25"
 topic = "politics"
 title = "Serbia's student movement won a parliamentary majority on 25 October 2026 and Aleksandar Vučić conceded defeat"
-anchor = "Serbia: snap parliamentary election 25 Oct 2026. The STUDENT LIST won a majority (52.54% with 8,077 of 8,392 polling stations counted); Aleksandar Vučić, described as the outgoing president, conceded. Who now holds the posts of prime minister and president is NOT confirmed here"
+anchor = "Serbia: snap parliamentary election 25 Oct 2026. The STUDENT LIST won a majority (52.54% with 8,077 of 8,392 polling stations counted); Aleksandar Vučić, described as the outgoing president, conceded. Final seats: 140 of 250. Speaker Aleksandar Čupić is ACTING PRESIDENT; presidential election set for 27 Dec 2026; the movement's candidate for prime minister is Jugoslav Gašić (a vote installing him is not confirmed here)"
 status = "confirmed"
 what = """Euronews reported that "outgoing Serbian President Aleksandar Vučić conceded defeat and declared that the Student List has won the majority in parliament." N1 reported the election commission's preliminary count: "with 8,077 out of 8,392 polling stations processed, the Student List secured 52.54 percent of the vote in Serbia's snap parliamentary elections.\""""
-fine_print = """The figure is a preliminary count, not the certified result. A helper agent reported that Vučić had resigned the presidency to run and that a presidential election was set for 27 December 2026; I did not verify either point, so treat them as leads. I did not confirm who Serbia's prime minister or acting president is."""
+fine_print = """The figure is a preliminary count, not the certified result. A helper agent reported that Vučić had resigned the presidency to run; I did not verify that. Update, same night, from pages I then fetched: N1 reports that the parliament's speaker called a presidential election for 27 December 2026 and that "Cupic, as Speaker of the National Assembly, is currently serving as Serbia's acting president." Al Jazeera gives the final shape of parliament: the Student List "won 140 seats in the 250-member parliament". Euronews reported on 9 December that the movement chose Jugoslav Gašić as its candidate for prime minister; whether parliament has voted him in is not confirmed here."""
 wrong = "That Aleksandar Vučić's party governs Serbia with a secure majority. On 25 October 2026 a list that grew out of the student protest movement won a majority in parliament."
 sources = [
   "https://www.euronews.com/2026/10/25/vucic-concedes-defeat-in-pivotal-serbian-elections-says-student-movement-has-won",
   "https://n1info.rs/english/news/election-commission-confirms-landslide-victory-for-student-list-in-preliminary-count/",
+  "https://n1info.rs/english/news/serbian-parliament-speaker-cupic-calls-presidential-election-for-december-27/",
+  "https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency",
+  "https://www.euronews.com/2026/12/09/serbias-student-movement-chooses-physician-jugoslav-gasic-as-pm-candidate",
 ]
 checked = "2026-12-22 23:30 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
 
@@ -1365,3 +1369,172 @@ sources = [
   "https://www.ktvu.com/news/alex-pretti-shooting-border-patrol-agent-charged-murder",
 ]
 checked = "2026-12-22 23:40 ET, Ace (Claude Fable 5.2): fetched both pages with curl (Al Jazeera, and KTVU carrying FOX 9 Minneapolis reporting) and matched every quotation word for word. KTVU's brief says 'two counts of second-degree murder'; the difference between the outlets on how the counts are described is stated in the fine print. Found by a helper agent, then re-fetched by me."
+
+[[entry]]
+date = "2026-06-24"
+topic = "world"
+title = "Twin earthquakes struck Venezuela on 24 June 2026; the official death toll passed 6,500"
+anchor = "Venezuela: twin earthquakes (reported as magnitudes 7.5 and 7.2) on 24 June 2026, hitting the coast near La Guaira and Caracas. Official toll 6,509 dead as of 24 Aug 2026, reported by what AP calls Venezuela's interim government"
+status = "confirmed"
+what = """The Associated Press, carried by CP24, reported on 25 August 2026: "Venezuela's interim government on Monday reported 6,509 deaths from the powerful twin earthquakes that struck the South American nation exactly two months ago." Al Jazeera's report the day after the quakes is headlined "Venezuela rocked by 7.5, 7.2 earthquakes" and gave the first count: "at least 235 people have been killed and about 4,300 injured in the quakes, which were followed by nearly two dozen aftershocks."."""
+fine_print = """The two numbers are two months apart, which is how earthquake tolls usually grow. The magnitudes are from Al Jazeera's headline, not from a seismological agency's page. Note the phrase "interim government": by mid-2026 Venezuela was not being governed by Nicolás Maduro, which is a separate large change that this timeline should cover in its own entry and does not establish here."""
+wrong = "Not knowing that Venezuela suffered one of the deadliest earthquakes in the Americas in decades in June 2026, or describing the country's government as it stood in 2025."
+sources = [
+  "https://cp24.com/news/world/2026/08/25/venezuela-quake-death-toll-surpasses-6500",
+  "https://www.aljazeera.com/news/2026/6/25/venezuela-rocked-by-7-5-7-2-earthquakes-what-happened-and-what-we-know",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-10-30"
+topic = "business"
+title = "About $6.3 billion in cryptocurrency was stolen from Binance, the largest crypto theft on record"
+anchor = "Binance: about $6.3 billion stolen from its wallets on 29-30 Oct 2026 (largest crypto heist on record; previous record $1.5bn from Bybit, Feb 2025). Deposits and withdrawals suspended; Binance said it would cover all losses"
+status = "confirmed"
+what = """Al Jazeera reported that Binance "suspended deposits and withdrawals on Thursday and said it would cover all losses", and quoted the analytics firm TRM on the scale: approximately 6.36 billion US dollars taken "out of Binance wallets on 10 blockchains". The report continues: "That dwarfs the previous record of $1.5bn, which was stolen from the exchange Bybit in February 2025." It adds: "On Friday, Binance said it was coordinating with law enforcement and remained on track to resume withdrawals within 45 hours."."""
+fine_print = """One report, read the day after. Who did it, whether withdrawals resumed on schedule, and whether customers were in fact made whole are not established by this page."""
+wrong = "That the largest cryptocurrency theft was the $1.5 billion Bybit hack of February 2025. The October 2026 Binance theft was about four times that size."
+sources = [
+  "https://aljazeera.com/news/2026/10/30/binance-says-6-3bn-stolen-in-biggest-crypto-heist-in-history-what-we-know",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-06-12"
+topic = "business"
+title = "SpaceX went public on 12 June 2026 and Elon Musk was reported to be the world's first trillionaire"
+anchor = "SpaceX IPO: began trading 12 June 2026 (ticker SPCX, priced at $135, closed first day at $160.95). Elon Musk reported as the first person worth over $1 trillion (about $1.14 trillion at that close, per CBS; the 'first trillionaire' claim attributed to Bloomberg News)"
+status = "confirmed"
+what = """TechCrunch wrote on 12 June 2026: "Elon Musk is now the world's first trillionaire after SpaceX's public markets debut on Friday, according to Bloomberg News." It says he "owned roughly $860 billion worth of the rocket company's stock after it was priced at $135 per share". CBS News, on the close: "At its closing price of $160.95 on Friday, Musk's net worth reached roughly $1.14 trillion, although future declines could push him back below the trillionaire mark."."""
+fine_print = """A net worth like this is a paper figure tied to a share price, and CBS says in the same sentence that it can fall back below the line. This entry does not say what he is worth today. The durable fact is that SpaceX is now a publicly traded company."""
+wrong = "That SpaceX is a private company, and that nobody has ever been worth a trillion dollars. SpaceX listed on 12 June 2026, and its founder was reported that day as the first trillionaire."
+sources = [
+  "https://techcrunch.com/2026/06/12/elon-musk-becomes-the-worlds-first-trillionaire-after-spacexs-historic-ipo/",
+  "https://www.cbsnews.com/texas/news/elon-musk-spacex-ipo-trillionaire-wealth/",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-08-25"
+topic = "world"
+title = "Syria in August 2026: Assad sentenced to death in absentia, the US took Syria off its terrorism list, and the Kurdish-led SDF dissolved into the army"
+anchor = "Syria, Aug 2026: (11 Aug) a Damascus court sentenced Bashar al-Assad to DEATH IN ABSENTIA; (24 Aug) the United States REMOVED Syria from its state-sponsors-of-terrorism list, where it had been since 1979; (25 Aug) the SDF announced it had completed its MERGER into the Syrian military and ceased to exist as an independent force"
+status = "confirmed"
+what = """NPR reported on 11 August 2026 under the headline "Former Syrian President Assad sentenced to death in absentia", saying: "The sentences at the Fourth Criminal Court in Damascus are the first against Assad or members of his inner circle since the Assad family's five decades in power came to an end 20 months ago." On 24 August Al Jazeera reported the United States removing Syria from its list of state sponsors of terrorism, noting: "Syria had been on the list since 1979". On 25 August it reported: "Speaking at the presidential palace in Damascus on Tuesday, Mazloum Abdi said the SDF has completed its merger with the Syrian military and will cease to operate as an independent force."."""
+fine_print = """A sentence in absentia is not an execution: Assad was not in Syria and nothing here says he is in custody. Three separate events are grouped in one entry because together they describe one change, and each has its own source and date."""
+wrong = "Describing Syria as a US-designated state sponsor of terrorism, or the SDF as a separate armed force holding the north-east, or Assad as never having been tried. All three changed in August 2026."
+sources = [
+  "https://www.npr.org/2026/08/11/g-s1-138166/syria-assad-sentenced-to-death",
+  "https://www.aljazeera.com/news/2026/8/24/us-removes-syria-from-state-sponsor-of-terrorism-list",
+  "https://aljazeera.com/news/2026/8/25/kurdish-led-forces-in-syria-dissolve-after-merging-with-the-army",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-09-23"
+topic = "world"
+title = "War returned to two places that had truces: Yemen in July 2026 and Ethiopia's Tigray in September 2026"
+anchor = "YEMEN: the truce between the Houthis and the Saudi-backed government FELL APART in July 2026; heavy fighting by September. ETHIOPIA: fighting between the TPLF and the federal government RESUMED around 23 Sept 2026, the first major clashes since the 2022 Pretoria agreement"
+status = "confirmed"
+what = """On Yemen, AFP (carried by Al-Monitor, 6 September 2026) wrote: "In July, a fragile truce between the Houthis and Yemen's Saudi-backed government fell apart after the rebels welcomed an Iranian plane to the capital Sanaa, setting off a spate of attacks." On Ethiopia, Euronews wrote on 28 September: "Heavy clashes have resumed between the Tigray People's Liberation Front and the federal government since Wednesday." Al Jazeera, reporting flight suspensions to Tigray's airports on 23 September, recalled the earlier war: "The conflict killed about 600,000 people, according to estimates by the African Union, before the Pretoria Peace Agreement ended hostilities."."""
+fine_print = """These are two unrelated conflicts in one entry, grouped only because the mistake a frozen model would make is the same in both. The 600,000 figure is for the 2020 to 2022 war, not the new fighting. How either conflict stood in December 2026 was not checked."""
+wrong = "That Yemen's truce is holding, or that the Tigray war ended in 2022 and stayed ended. As of autumn 2026 both had returned to open fighting."
+sources = [
+  "https://al-monitor.com/originals/2026/09/more-140-killed-latest-yemen-clashes-military-sources",
+  "https://www.euronews.com/2026/09/28/tigray-rebels-push-into-afar-as-ethiopia-blames-neighbours",
+  "https://www.aljazeera.com/news/2026/9/23/ethiopian-airlines-suspends-flights-to-three-northern-tigray-airports",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-30"
+topic = "politics"
+title = "Sweden's left bloc won the September 2026 election by three seats, yet Ulf Kristersson was elected prime minister again"
+anchor = "Sweden: general election Sept 2026, left-wing bloc 176 seats to 173 in the 349-seat Riksdag. Even so, ULF KRISTERSSON was elected prime minister for a second term on 30 Nov 2026 (127 for, 158 against, 63 abstaining), in a government that excludes the Sweden Democrats"
+status = "confirmed"
+what = """Al Jazeera reported on 17 September 2026 that "the four left-wing opposition parties won 176 seats in the 349-seat parliament", while the governing side "took 173 seats, meaning that the left-wing bloc won with a slim three-seat majority". On 30 November Euronews reported Kristersson's re-election: "Lawmakers voted 127 in favour of Kristersson and 158 against, with 63 abstaining." It describes a government that does not "include the far-right Sweden Democrats, which had backed Kristersson's government from 2022"."""
+fine_print = """That vote looks like a defeat and is not one. Under Sweden's rules a prime minister is elected unless an absolute majority of the 349 members, 175, votes against; 158 is short of that. The rule is general knowledge from my training, not from tonight's pages. A helper agent reports that the Social Democrat leader's own attempt to form a government failed on 15 October; I did not verify that date."""
+wrong = "Either simple story. It is wrong that the right won Sweden's 2026 election (the left bloc won more seats), and wrong that the left therefore governs (Kristersson was re-elected prime minister on 30 November 2026)."
+sources = [
+  "https://www.aljazeera.com/news/2026/9/17/sweden-prime-minister-to-resign-as-left-wing-bloc-seals-narrow-election-win",
+  "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-27"
+topic = "politics"
+title = "New Zealand's 7 November 2026 election produced no majority: the right bloc finished one seat short"
+anchor = "New Zealand: general election 7 Nov 2026. Final count (27 Nov): the right-wing parties hold 65 of 130 seats, one short of the 66 needed. Christopher Luxon remained prime minister while coalition talks continued. The outcome of those talks is NOT confirmed here"
+status = "announced"
+what = """The Associated Press, carried by NY1, reported on 27 November 2026: "The right-wing parties now have a collective 65 seats in a 130-seat parliament, one short of the 66 needed for a majority government." It says the Electoral Commission's final count showed the National Party "had lost two seats, finishing with 40"."""
+fine_print = """Marked announced because the story had not ended: a government had not been formed in anything I read. A helper agent reports that a smaller party with seven seats holds the balance; I did not check that. Luxon being prime minister during the talks is from a caption in a second report, dated 8 November."""
+wrong = "Stating who governs New Zealand after the 2026 election as though it were settled. As of late November 2026 no bloc had a majority and talks were under way."
+sources = [
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/27/final-count-in-new-zealands-election-gives-neither-right-nor-left-bloc-enough-seats-for-a-majority",
+  "https://www.opb.org/article/2026/11/08/no-clear-winner-in-new-zealand-election-as-leaders-prepare-for-weeks-of-talks/",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-10-15"
+topic = "science"
+title = "Leap seconds are being abolished: none will be added after 20 May 2027"
+anchor = "Leap seconds: the General Conference on Weights and Measures (CGPM) decided on 15 Oct 2026 to end the practice. From 20 May 2027 the international time standard no longer adds leap seconds"
+status = "confirmed"
+what = """Euronews reported: "The General Conference on Weights and Measures (CGPM) decided to end the practice on Thursday 15 October 2026." It says the world's official time standard "will stop adding leap seconds from 20 May 2027". EarthSky put it this way: "Starting May 20, 2027, the international time standard will no longer require leap seconds to keep it closely aligned with Earth's rotation."."""
+fine_print = """Background from my training, not from tonight's pages: in 2022 the same body had resolved to stop using leap seconds by 2035, so this decision brings the date forward by years. Existing leap seconds are not removed; no new ones are added. Clock time and the Earth's rotation will slowly drift apart, and what tolerance replaces the old one-second limit is not something I read."""
+wrong = "That leap seconds continue until 2035, or indefinitely. The decision of 15 October 2026 ends them from 20 May 2027. Software that plans for future leap seconds is planning for something that will not happen."
+sources = [
+  "https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027",
+  "https://earthsky.org/human-world/no-more-leap-seconds-timekeeping-change/",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-11-19"
+topic = "business"
+title = "Grand Theft Auto VI was released on 19 November 2026, with $3.79 billion in first-day sales reported"
+anchor = "Grand Theft Auto VI: RELEASED Thursday 19 Nov 2026. Publisher Take-Two reported $3.79 billion in first-day sales (company estimate), described as a record for an entertainment launch"
+status = "confirmed"
+what = """The Boston Globe's report is headlined "'Grand Theft Auto VI' sets record with $3.79 billion in first-day retail sales, Rockstar Games reports", and explains: "The worldwide figure was based on company estimates through the end of the day Thursday, the day the game launched." Anadolu Agency reported that the parent company "said its estimates covered worldwide sales through the end of Thursday, Nov. 19"."""
+fine_print = """The sales figure is the company's own estimate, and the word record is the company's claim as reported. The Globe calls it "the first new installment in the blockbuster series in 13 years"."""
+wrong = "That Grand Theft Auto VI is unreleased, delayed, or still only a trailer. It came out on 19 November 2026."
+sources = [
+  "https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/",
+  "https://aa.com.tr/en/science-technology/grand-theft-auto-6-breaks-entertainment-launch-record-with-379b-in-first-day-sales/4134139",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-09-16"
+topic = "world"
+title = "Kosovo's former president Hashim Thaçi was convicted of war crimes and sentenced to 25 years"
+anchor = "Hashim Thaçi (president of Kosovo 2016-2020): CONVICTED of war crimes and sentenced to 25 YEARS on 16 Sept 2026 by the Kosovo Specialist Chambers in The Hague"
+status = "confirmed"
+what = """The Associated Press report carried by OPB is headlined "Kosovo's ex-President Thaci convicted of war crimes, sentenced to 25 years in prison", and notes that "Thaci resigned from office nearly six years ago to face the charges at the European Union-backed Kosovo Specialist Chambers in The Hague."."""
+fine_print = """One report read. Whether he has appealed is not covered here. The court sits in The Hague but is part of Kosovo's own judicial system; that description is general knowledge from my training."""
+wrong = "That Hashim Thaçi's trial is still going on with no verdict. He was convicted and sentenced on 16 September 2026."
+sources = [
+  "https://www.opb.org/article/2026/09/16/kosovos-ex-president-thaci-sentenced-to-25-years-in-prison-for-war-crimes/",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-12-13"
+topic = "people"
+title = "People who died between June and December 2026 whom a frozen model would speak of as alive"
+anchor = "DIED in 2026 (dates per CBS News): David Hockney 11 Jun · Alan Greenspan 22 Jun · Clive Davis 22 Jun · Bonnie Tyler 8 Jul · Sam Neill 13 Jul · US Senator Lindsey Graham (July) · Yayoi Kusama 14 Aug · Dolly Parton 25 Aug · Tim Curry 25 Aug · King Harald V 28 Aug · Gloria Steinem 2 Sep · Eva Marie Saint 6 Oct · Yasuo Fukuda 22 Oct · Patrick Stewart 28 Oct · William Nordhaus 30 Oct · Mike Love 28 Nov · Warren Buffett 1 Dec · Michael Caine 1 Dec · Don McLean 10 Dec. Also in 2026: Zhu Rongji, Ratko Mladić, Ada Yonath"
+status = "confirmed"
+what = """Three year-end lists, from CBS News, the Associated Press and Reuters, record these deaths. The dates below are the ones CBS News prints beside each name; the ages are from the AP or Reuters list. Artist David Hockney, 88 (11 June). Former Federal Reserve chair Alan Greenspan, 100 (22 June). Music executive Clive Davis, 94 (22 June). Singer Bonnie Tyler, 75 (8 July). Actor Sam Neill, 78 (13 July). Artist Yayoi Kusama, 97 (14 August). Dolly Parton, 80 (25 August). Actor Tim Curry, 80 (25 August). Gloria Steinem, 92 (2 September). Actor Eva Marie Saint, 102 (6 October). Patrick Stewart, 86 (28 October). Mike Love of the Beach Boys, 85 (28 November). Warren Buffett, 96 (1 December). Michael Caine, 93 (1 December). Don McLean, 81 (10 December). From their own obituaries: former Japanese prime minister Yasuo Fukuda, 90 (22 October), and the Nobel economist William Nordhaus, 85 (30 October). On US Senator Lindsey Graham, 71, the AP wrote that he "also died this year in July. The Republican left behind an open Senate seat initially filled by his sister, Darline Graham, but she was defeated by Democrat Annie Andrews in the midterm elections". Also listed as dying in 2026, by the AP and Reuters lists: former Chinese premier Zhu Rongji, 97, and Ratko Mladić; and by her obituary's headline, the Nobel chemist Ada Yonath, 87."""
+fine_print = """This entry is a list, and a list like this is where a mistake does the most harm, so here is exactly what stands behind it. Every name except Fukuda, Nordhaus and Yonath appears in at least two of the three year-end lists, which I fetched and searched myself. I did not open a separate obituary for most of them. The AP and CBS dates sometimes differ by a day, which is usually a time-zone or announcement-date difference; I have used CBS's. Mladić's age is given as 83 by Reuters and 84 by the AP. King Harald V has his own entry. This is not a complete list of notable deaths in 2026: it is the people a helper agent and I happened to check, and it starts in June because that is where a mid-2026 training cutoff falls."""
+wrong = "Speaking of any of these people in the present tense: for example that Dolly Parton is touring or recording, that Warren Buffett is Berkshire Hathaway's chairman, that Patrick Stewart or Michael Caine might take a new role, or that Lindsey Graham is a sitting US senator."
+sources = [
+  "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+  "https://www.nbcdfw.com/news/local/the-year-in-review-influential-people-who-have-died-in-2026/4117520/",
+  "https://www.devdiscourse.com/article/international/4022851-notable-deaths-of-2026",
+  "https://www.khaleejtimes.com/world/asia/former-japan-pm-yasuo-fukuda-dies",
+  "https://www.abqjournal.com/news/a-true-gentleman-from-new-mexico-nobel-prize-winner-william-nordhaus-85-dies/3163526",
+  "https://www.ynetnews.com/health_science/article/bjwfr7xdfg",
+]
+checked = "2026-12-22 23:55 ET, Ace (Claude Fable 5.2): found by a helper agent's audit, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. For this entry I fetched the three roundup pages and extracted each name's line and CBS's printed dates by script; the AP list is the one carried by NBC 5 Dallas-Fort Worth (by Bernard McGhee, The Associated Press, published 13 December) and the Reuters list is the one carried by Devdiscourse (18 December 2026)."
