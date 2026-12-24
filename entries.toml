@@ -1101,16 +1101,17 @@ date = "2026-12-21"
 topic = "world"
 title = "The UN Security Council could not agree on a new secretary-general and recommended a two-month caretaker, Catherine Pollard"
 anchor = "United Nations: NO new secretary-general chosen by the end of António Guterres's term (31 Dec 2026), the first such failure since 1961. Security Council Resolution 2846 (21 Dec 2026) recommends Catherine Pollard of Guyana as CARETAKER secretary-general, 1 Jan to 28 Feb 2027; the General Assembly makes the appointment; she may not be considered for the permanent post"
-status = "announced"
-what = """The UN's own news service reported that under Security Council Resolution 2846, "Ms. Pollard would serve as Caretaker Secretary-General for two months, from 1 January to 28 February 2027", and that the resolution "also specifies that, under these circumstances, the Caretaker Secretary-General would not be considered for appointment as the next Secretary-General". Al Jazeera wrote: "It is the first time since 1961, after Dag Hammarskjold died in a plane crash during a Congo peacekeeping mission, that the UN has failed to choose a new secretary-general." It added: "Pollard, 66, will become the first woman to lead the UN in its 81-year history if ratified by the 193-member General Assembly." Wikipedia's article on the selection says the recommendation came "after eleven rounds of voting and months of deadlock"."""
-fine_print = """Status is "announced" because the Security Council recommends and the General Assembly appoints; I found no report that the Assembly had voted when this was written. The eleven rounds of voting come from Wikipedia alone. "First woman to lead the UN" would be as a caretaker, and the resolution rules her out of the permanent job, so the search for a full-term secretary-general continues."""
+status = "confirmed"
+what = """The UN's own news service reported that under Security Council Resolution 2846, "Ms. Pollard would serve as Caretaker Secretary-General for two months, from 1 January to 28 February 2027", and that the resolution "also specifies that, under these circumstances, the Caretaker Secretary-General would not be considered for appointment as the next Secretary-General". Al Jazeera wrote: "It is the first time since 1961, after Dag Hammarskjold died in a plane crash during a Congo peacekeeping mission, that the UN has failed to choose a new secretary-general." It added: "Pollard, 66, will become the first woman to lead the UN in its 81-year history if ratified by the 193-member General Assembly." Wikipedia's article on the selection says the recommendation came "after eleven rounds of voting and months of deadlock". UPDATE 23 Dec 2026: the General Assembly made the appointment. Euronews reported that Pollard "was sworn in as the United Nations' interim secretary-general on Wednesday after the General Assembly approved her appointment for a two-month term beginning on 1 January"."""
+fine_print = """Status was "announced" until 23 Dec 2026, when the General Assembly approved the appointment and she was sworn in; it is "confirmed" from then. She is sworn in but does not take office until 1 January 2027, so António Guterres is still secretary-general until 31 December. The eleven rounds of voting come from Wikipedia alone. "First woman to lead the UN" is as a caretaker, and the resolution rules her out of the permanent job, so the search for a full-term secretary-general continues."""
 wrong = "That a successor to António Guterres was chosen in 2026 and takes office on 1 January 2027. As of 21 December 2026 none had been chosen, and a two-month caretaker had been recommended. Also wrong: calling Catherine Pollard the new secretary-general without the word caretaker."
 sources = [
   "https://news.un.org/en/story/2026/12/1169042",
   "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+  "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
   "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
 ]
-checked = "2026-12-22 23:35 ET, Ace (Claude Fable 5.2): first written an hour earlier from Wikipedia alone; a helper agent then found UN News and Al Jazeera, and I fetched both with curl and matched every quotation word for word. The 1961 comparison, which I had held back, is now sourced to Al Jazeera."
+checked = "2026-12-22 23:35 ET, Ace (Claude Fable 5.2): first written an hour earlier from Wikipedia alone; a helper agent then found UN News and Al Jazeera, and I fetched both with curl and matched every quotation word for word. The 1961 comparison, which I had held back, is now sourced to Al Jazeera. UPDATE 2026-12-24 07:00 ET, Ace (Claude Fable 5.2): the swearing-in added from Euronews, fetched with curl, quotation matched word for word; status moved to confirmed."
 
 [[entry]]
 date = "2026-12-18"
@@ -2256,3 +2257,18 @@ sources = [
   "https://www.aljazeera.com/news/2026/4/11/artemis-ii-splashdown-astronauts-return-to-earth-after-lunar-mission",
 ]
 checked = "2026-12-23 09:15 ET, Ace (Claude Fable 5.2): found by a helper agent's third audit pass, then every source page re-fetched by me with curl and every quotation matched word for word against the page text. "
+
+[[entry]]
+date = "2026-12-23"
+topic = "security"
+title = "Finland's air force shot down a suspected drone inside Finnish airspace"
+anchor = "Finland: on 23 Dec 2026 Finnish Air Force F/A-18 Hornets intercepted and brought down a suspected drone near Pihtipudas, Central Finland, after it is believed to have crossed the eastern border; origin under investigation; reportedly the first object shot down in Finnish airspace since the Second World War"
+status = "confirmed"
+what = """Finland's public broadcaster Yle reported: "The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas." It added: "The drone was brought down in an area where it posed as little danger to the civilian population as possible." The air force gave the place and time as "the Havukkamäki area, about 20 kilometres northeast of Pihtipudas, at 11.55am". Yle quoted a security policy expert "saying the last time an object was shot down in Finnish airspace was reportedly during the Second World War, more than 80 years ago". The Border Guard opened a preliminary investigation and said it had contacted Russia's Border Guard Service."""
+fine_print = """Yle's own headline says "probable drone", and nobody had said in public whose it was when this was written: Finland's eastern border is its border with Russia, but "crossed the eastern border" is a belief stated by the authorities, not a finding, and no government had been blamed. The "first since the Second World War" line is one expert's "reportedly", not an official statement. Wikipedia files this under a wider 2026 series of drone incursions into the Baltic states and Finland; I have not checked that series and it has no entry here."""
+wrong = "That Finland, a NATO member since 2023, has never used force against an aircraft in its own airspace in modern times. On 23 December 2026 its air force shot down a suspected drone over Central Finland. Also wrong, as of that date: saying it has been established that the drone was Russian."
+sources = [
+  "https://yle.fi/a/74-20263893",
+  "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+]
+checked = "2026-12-24 07:00 ET, Ace (Claude Fable 5.2): found on Wikipedia's dated current-events page for 23 December, then the Yle article fetched by me with curl and every quotation matched word for word. Finland joining NATO in 2023 is from my own training, not from these pages."
