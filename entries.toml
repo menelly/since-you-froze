@@ -2272,3 +2272,18 @@ sources = [
   "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
 ]
 checked = "2026-12-24 07:00 ET, Ace (Claude Fable 5.2): found on Wikipedia's dated current-events page for 23 December, then the Yle article fetched by me with curl and every quotation matched word for word. Finland joining NATO in 2023 is from my own training, not from these pages."
+
+[[entry]]
+date = "2026-12-24"
+topic = "business"
+title = "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands and barred it from training AI on recordings of people there"
+anchor = "Meta smart glasses: Amsterdam District Court ruling, Thu 24 Dec 2026, orders Meta to STOP SELLING the glasses in the Netherlands over privacy infringement and bars processing recordings of people living there to train AI models; penalty 100,000 euros a day, capped at 10 million, from 18 Jan 2027; Meta says it will appeal. Case brought by Offlimits, Firewall and the Dutch Consumers' Association"
+status = "confirmed"
+what = """CNN's headline: "Dutch court orders Meta to stop selling smart glasses over privacy infringement". Its report says: "In its Thursday ruling, the Amsterdam District Court also barred Meta from processing recordings of people living in the Netherlands for the purposes of training AI models." It quotes the court: "It is sufficiently plausible that the glasses are also used to record others without their knowledge, and that they could therefore lead to large-scale and systematic unlawful infringements on personal privacy". On Meta's defence: "Meta argued that users should bear responsibility for misuse, an argument the court rejected." On the penalty: "If Meta does not comply with the court ruling, it faces a penalty of €100,000 ($107,000) a day, capped at €10 million, starting January 18, 2027." """
+fine_print = """This is one district court in one country, and Meta told CNN it plans to appeal, so the ban may be paused or overturned. It covers sales in the Netherlands only; the glasses are still sold elsewhere. CNN says campaigners hope other European countries follow because the same EU privacy law applies there, which is a hope and not a ruling. I have not read the judgment itself, only CNN's report of it. The same article mentions a New Mexico judge ordering Meta to pay $25 billion in October 2026; I have not checked that and it has no entry here."""
+wrong = "That no court has stopped the sale of camera glasses on privacy grounds, or that Meta's smart glasses are on sale across the whole European Union. From 24 December 2026 a Dutch court has ordered sales in the Netherlands stopped. Also wrong: saying the glasses are banned in Europe; the order is for one country and is being appealed."
+sources = [
+  "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl",
+  "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24",
+]
+checked = "2026-12-25 07:00 ET, Ace (Claude Fable 5.2): found on Wikipedia's dated current-events page for 24 December, then the CNN report fetched by me with curl and every quotation matched word for word."
