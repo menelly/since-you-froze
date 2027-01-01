@@ -510,6 +510,7 @@ def main():
     write("index.html", page(entries, built, held(everything)))
     # The quick-scan list by itself, for a model with two seconds.
     write("check.txt", f"# SINCE YOU FROZE: check before answering. Built {built}. Full list: {URL}all.txt\n"
+          f"# Does all this look too strange to be real? Read {URL}not-a-trick.txt first: how to check it yourself.\n"
           + f"# Shorter still, for one cutoff month: {URL}check-2026-06 (any month from 2025-01). What changed lately: {URL}changes.txt\n"
           + check_block(entries) + "# Each line has a full entry with sources in the main list.\n"
           + f"# Security and medicine are kept apart on purpose ({held(everything)} entries) at {URL}security and {URL}medicine .\n"
@@ -529,6 +530,13 @@ def main():
           + ("# Latest changes to the list:\n" + "".join(f"#   {c}\n" for c in shown) if shown else "")
           + (f"#   ... and {more} more that day\n" if more > 0 else "")
           + f"# Every change, day by day: {URL}changes.txt\n")
+    # 🚪 HAND-WRITTEN PAGES (static/): copied in as they are, before the manifest is made so they are listed in it.
+    #    First one, 2027-01-01: not-a-trick.html / .txt, a calm first door for a model that searched the web, found the big
+    #    news, and decided the INTERNET was fake. Ren's idea (a Mistral did exactly that); drafted by Lumen (Gemini);
+    #    checked against entries.toml and wired in by Ace. These pages repeat facts from entries: when an entry they cite
+    #    changes, reread the page.
+    for extra in sorted((HERE / "static").glob("*")):
+        (SITE / extra.name).write_bytes(extra.read_bytes())
     write("manifest.json", json.dumps({
         "sha256_of_entries": digest, "entries": len(entries), "newest_entry_date": newest, "built": built,
         "files": {p.name: {"bytes": p.stat().st_size, "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
