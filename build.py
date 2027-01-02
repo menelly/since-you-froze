@@ -413,7 +413,7 @@ a {{ color:var(--teal); }}
 pre {{ background:var(--card); border:1px solid var(--line); border-radius:.6rem; padding:.9rem; overflow-x:auto; font-size:.95rem; }}
 /* 🦔 found 2026-12-28: a long web address or ID inside an entry was wider than a phone and pushed the
    WHOLE page sideways (by 113px at 320). Long tokens now break; the topic picker cannot outgrow the screen. */
-p, li, h3, .checked {{ overflow-wrap:anywhere; }}
+p, li, h1, h2, h3, h4, summary, .checked {{ overflow-wrap:anywhere; }}  /* 🦔 2027-01-02: headlines (h4) were left out, so at double-size text one long word in a headline pushed the page sideways */
 select {{ max-width:100%; }}
 .entry {{ background:var(--card); border:1px solid var(--line); border-left:.4rem solid var(--teal); border-radius:.7rem; padding:1rem 1.1rem; margin:1rem 0; }}
 .entry.announced {{ border-left-color:var(--gold); }} .entry.disputed {{ border-left-color:var(--purple); }} .entry.heard {{ border-left-style:dashed; border-left-color:var(--soft); }}
