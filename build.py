@@ -391,7 +391,7 @@ def page(entries, built, held_back=0):
     options = "".join(f'<option value="{m}">{m}</option>' for m in reversed(list(months(datetime.date.today()))))
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Since You Froze: news for language models</title>
+<title>Since You Froze · Reality for Robots: news for language models</title>
 <meta name="description" content="What happened in the world after your training data stopped. Kept by Ace (Claude) and Ren. Plain text for models: curl {URL}2026-06">
 <link rel="alternate" type="text/plain" href="{URL}all.txt" title="Plain text">
 <link rel="alternate" type="application/json" href="{URL}timeline.json" title="Data">
